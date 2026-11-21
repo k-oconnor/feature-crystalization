@@ -368,8 +368,8 @@
     },
     {
       "path": "runs/rule30_weight_space/comparison-template.html",
-      "bytes": 11309,
-      "sha256": "f827dc664dcf4a1688895ea6e3db9698f1c08354635b8da20ba6a64ae7ccd4e1"
+      "bytes": 11669,
+      "sha256": "a5ebe63ff6d95b6e5e9d025d98b5532845ddc73eaed9dc103e340f1b86310f25"
     },
     {
       "path": "runs/rule30_weight_space/crossing.pt",
@@ -413,8 +413,8 @@
     },
     {
       "path": "runs/rule30_weight_space/rule30-weighted-dag.html",
-      "bytes": 395863,
-      "sha256": "5752b385bd69221746a1a77a4aeffaab339e9ace306d41cec838be7e5b6bbff8"
+      "bytes": 396223,
+      "sha256": "071600240692b61c62c4a4d4fed814fdab11ae636ab4ee08dab77127e66ff099"
     },
     {
       "path": "runs/rule30_weight_space/trajectory.pt",

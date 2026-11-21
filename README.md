@@ -31,6 +31,8 @@ The selected MLP replay first reaches perfect training and a positive all-length
 
 ## 1. The task: whole sequences, local teacher
 
+We use **Wolfram's elementary cellular automaton Rule 30**. The cellular-automaton setting builds on Stephen Wolfram's [*Statistical mechanics of cellular automata* (1983)](https://doi.org/10.1103/RevModPhys.55.601); the specific rule and its behavior are described in [*A New Kind of Science* (2002), p. 27](https://www.wolframscience.com/nks/p27--how-do-simple-programs-behave/). The later Žunkovič–Ilievski paper motivates our learning experiment. Our contribution here concerns learning, extracting, and certifying the computation—not introducing Rule 30.
+
 For a binary sequence $x_1,\ldots,x_T$, the target is
 
 $$y_i=x_{i-1}\;\mathrm{XOR}\;(x_i\;\mathrm{OR}\;x_{i+1}),\qquad x_0=x_{T+1}=0.$$
@@ -230,6 +232,9 @@ The search requires three consecutive perfect train/screen evaluations 250 updat
 The repository retains selected checkpoints, certificates, compact logs, and figures. Large sweep archives, the local virtual environment, external reference checkouts, and bulk original-model checkpoints are excluded. Scripts that dissect those omitted original-model checkpoints require regenerating the source runs. See [the tracked evidence inventory](docs/evidence.json) for hashes and file sizes.
 
 ## References and attribution
+
+- Stephen Wolfram, [*Statistical mechanics of cellular automata*](https://doi.org/10.1103/RevModPhys.55.601), *Reviews of Modern Physics* **55**, 601–644 (1983). Foundational analysis of elementary cellular automata.
+- Stephen Wolfram, [*A New Kind of Science*](https://www.wolframscience.com/nks/p27--how-do-simple-programs-behave/), Wolfram Media (2002), p. 27. Rule 30 and the emergence of complex behavior from a simple local update rule.
 
 - Bojan Žunkovič and Enej Ilievski, [*Grokking phase transitions in learning local rules with gradient descent*](https://jmlr.org/papers/v25/22-1228.html), JMLR 25(199), 2024. This work motivates the Rule30 sequence task; our restricted recurrent logic network is an architecture adaptation, not a reproduction of their tensor-network model.
 - [Centaur Institute NRN](https://github.com/centaurinstitute/nrn): upstream signed weighted Lukasiewicz gate semantics. The restricted implementation removes connectivity search and supervised initialization and uses dense matrix operations. The optional equivalence test compares forward computations and straight-through gradients with upstream blocks; the main runs instead use true clamp gradients.
