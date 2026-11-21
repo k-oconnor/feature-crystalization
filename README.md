@@ -18,7 +18,7 @@ Select neighborhood **100**, then compare updates **509**, **510**, and **1,250*
 
 For a binary sequence $x_1,\ldots,x_T$, the target is
 
-$$y_i=x_{i-1}\;\operatorname{XOR}\;(x_i\;\operatorname{OR}\;x_{i+1}),\qquad x_0=x_{T+1}=0.$$
+$$y_i=x_{i-1}\;\mathrm{XOR}\;(x_i\;\mathrm{OR}\;x_{i+1}),\qquad x_0=x_{T+1}=0.$$
 
 The model predicts **one binary output per position after one CA update**. It does not predict real-valued sums, a sequence-level class, or an entire future spacetime diagram. Its continuous outputs are thresholded at $1/2$.
 
@@ -30,15 +30,15 @@ The model receives the **whole sequence**, not a supplied three-bit neighborhood
 
 The central implementation is [SequenceLogic](sequence_rule30.py), built from [RestrictedNRN](restricted_nrn.py). It uses signed weighted Lukasiewicz AND/OR operations with fixed dense connectivity. There is **no MIC initialization, pruning, growth, or connectivity search**. The main experiments use the true clamp derivative, not a straight-through estimator. Weights are trainable real numbers; they are not constrained to $[0,1]$.
 
-Let $\operatorname{clip}(z)=\min(1,\max(0,z))$. A signed edge weight selects a literal:
+Let $\mathrm{clip}(z)=\min(1,\max(0,z))$. A signed edge weight selects a literal:
 
 $$\ell(x;w)=\begin{cases}x,&w\geq0,\\1-x,&w<0.\end{cases}$$
 
 For inputs in $[0,1]$, a weighted AND clause and a weighted OR head compute
 
-$$\operatorname{AND}_{w}(x)=\operatorname{clip}\left(1-\sum_j |w_j|[1-\ell(x_j;w_j)]\right),$$
+$$\mathrm{AND}_{w}(x)=\mathrm{clip}\left(1-\sum_j |w_j|[1-\ell(x_j;w_j)]\right),$$
 
-$$\operatorname{OR}_{v}(h)=\operatorname{clip}\left(\sum_k |v_k|\ell(h_k;v_k)\right).$$
+$$\mathrm{OR}_{v}(h)=\mathrm{clip}\left(\sum_k |v_k|\ell(h_k;v_k)\right).$$
 
 A negative edge means **use the complemented input**, not simply subtract an activation. Weight magnitude determines the literal's contribution. Zero-weight edges contribute nothing. There are no separately learned biases in these logic blocks; the constants come from the gate definitions.
 
@@ -46,7 +46,7 @@ A negative edge means **use the complemented input**, not simply subtract an act
 
 The minimum model has one state coordinate and one encoder clause. With incoming bit $b$ and old state $h$, it computes
 
-$$a=\operatorname{AND}_{(e_b,e_h)}(b,h),\qquad E(b,h)=\operatorname{OR}_{(e_o)}(a).$$
+$$a=\mathrm{AND}_{(e_b,e_h)}(b,h),\qquad E(b,h)=\mathrm{OR}_{(e_o)}(a).$$
 
 The **same three weights** are shared at every position and in both scan directions. Define states that exclude the current bit:
 
@@ -58,9 +58,9 @@ The decoder receives $(l_i,x_i,r_i)$. Before learning, those states may depend o
 
 Two clauses each take three inputs, followed by a two-input OR head:
 
-$$A_i=\operatorname{AND}_{w_A}(l_i,x_i,r_i),\quad B_i=\operatorname{AND}_{w_B}(l_i,x_i,r_i),$$
+$$A_i=\mathrm{AND}_{w_A}(l_i,x_i,r_i),\quad B_i=\mathrm{AND}_{w_B}(l_i,x_i,r_i),$$
 
-$$p_i=\operatorname{OR}_{(v_A,v_B)}(A_i,B_i),\qquad \hat y_i=\mathbf1[p_i\geq1/2].$$
+$$p_i=\mathrm{OR}_{(v_A,v_B)}(A_i,B_i),\qquad \hat y_i=\mathbf{1}[p_i\geq1/2].$$
 
 The count is **3 encoder + 6 clause-input + 2 head = 11 trainable parameters**. Sharing makes that count independent of sequence length. The recurrent definition becomes an acyclic computation graph when unrolled on a finite sequence. Once exact neighboring-bit memory is certified, each output admits the smaller local DAG below.
 
@@ -91,7 +91,7 @@ head weight      1.100912333
 
 All three weights are positive, so
 
-$$a=\operatorname{clip}(1-1.027559757(1-b)-0.080677301(1-h)),\quad E(b,h)=\operatorname{clip}(1.100912333a).$$
+$$a=\mathrm{clip}(1-1.027559757(1-b)-0.080677301(1-h)),\quad E(b,h)=\mathrm{clip}(1.100912333a).$$
 
 If $b=0$, the clause preactivation is negative for every $h\in[0,1]$, giving $E=0$. If $b=1$, the clause is at least approximately $0.919323$; multiplying by the head weight already exceeds one, giving $E=1$. Thus **$E(b,h)=b$ for every old state**. The encoder has learned to discard history, even though its history edge is not zero. Saturation makes that edge functionally irrelevant on the certified domain.
 
@@ -107,15 +107,15 @@ Output head       +1.000362635    +1.999586821
 
 Substituting the signs into the gate definitions gives the extracted computation:
 
-$$A=\operatorname{clip}(1-1.008282423(1-L)-1.004533410C-1.004664421R),$$
+$$A=\mathrm{clip}(1-1.008282423(1-L)-1.004533410C-1.004664421R),$$
 
-$$B=\operatorname{clip}(1-1.013090730L-0.499975890(1-C)-0.499958217(1-R)),$$
+$$B=\mathrm{clip}(1-1.013090730L-0.499975890(1-C)-0.499958217(1-R)),$$
 
-$$p=\operatorname{clip}(1.000362635A+1.999586821B).$$
+$$p=\mathrm{clip}(1.000362635A+1.999586821B).$$
 
 These expressions—not just edge signs—describe the weighted DAG. Its useful idealization is
 
-$$A\approx\operatorname{clip}(L-C-R),\quad B\approx\operatorname{clip}((C+R)/2-L),\quad p\approx\operatorname{clip}(A+2B).$$
+$$A\approx\mathrm{clip}(L-C-R),\quad B\approx\mathrm{clip}((C+R)/2-L),\quad p\approx\mathrm{clip}(A+2B).$$
 
 The approximation signs matter: the learned real-valued network is not exactly the rounded ideal circuit. Its **thresholded Boolean function** is exactly Rule 30 under the certificate's semantics.
 
@@ -164,7 +164,7 @@ The **11-parameter logic / 16-parameter MLP minima** are specific to the tested 
 
 $$N_{logic}=e(2s+1)+d(2s+2),\qquad N_{MLP}=e(2s+2)+d(2s+3)+s+1.$$
 
-With $s,e\geq1,d\geq2$, the lower bounds are 11 and 16, attained by learned certified models. This is not a lower bound over arbitrary circuits, sparse architectures, or different gate libraries. The distilled Boolean expression $L\operatorname{XOR}(C\operatorname{OR}R)$ uses two gates if XOR and OR are allowed primitives; that is a different notion of minimality.
+With $s,e\geq1,d\geq2$, the lower bounds are 11 and 16, attained by learned certified models. This is not a lower bound over arbitrary circuits, sparse architectures, or different gate libraries. The distilled Boolean expression $L\mathrm{XOR}(C\mathrm{OR}R)$ uses two gates if XOR and OR are allowed primitives; that is a different notion of minimality.
 
 The original **99,992-parameter logic model** reaches perfect train and fixed million-bit accuracy at update 500 in the resolved transition bracket. Its final update is about 0.113% of the weight-vector norm, comparable to neighboring updates. The 11-parameter replay reaches perfection at update 510; these are different runs and must not be conflated. The replay agrees with its original batched search checkpoint at update 1,250 to within $1.2\times10^{-7}$ per weight, not bitwise identity.
 
