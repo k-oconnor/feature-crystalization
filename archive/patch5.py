@@ -1,0 +1,8 @@
+s=open("archive/bandit_run.py").read()
+s=s.replace('def make_data(n,k,ntrain):','def labels(allx,task,k):\n    if task=="parity": return (allx[:,:k].sum(1)%2)\n    a=lambda i:allx[:,i]\n    return torch.clamp(a(0)*a(1)*a(2)+a(3)*(1-a(4))*a(5),max=1)  # (x0&x1&x2)|(x3&~x4&x5)\n\ndef make_data(n,k,ntrain,task="parity"):')
+s=s.replace('perm=torch.randperm(2**n,generator=g); y=(allx[:,:k].sum(1)%2)','perm=torch.randperm(2**n,generator=g); y=labels(allx,task,k)')
+s=s.replace('make_data(n,k,c["ntrain"])','make_data(n,k,c["ntrain"],c.get("task","parity"))')
+open("archive/bandit_run.py","w").write(s)
+s=open("archive/sweep4.py").read()
+s=s.replace('c=dict(BASE)\n','c=dict(BASE,task="dnf")\n').replace('prune_every=r.choice([25,50,100,250])','prune_every=r.choice([0,0,50,100,250])').replace("runs/s4.jsonl","runs/s5.jsonl").replace("1000+i","5000+i")
+open("archive/sweep5.py","w").write(s)

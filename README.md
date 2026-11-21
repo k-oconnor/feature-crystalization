@@ -6,6 +6,19 @@ An 11-parameter recurrent logic network learns a one-step Rule 30 update from wh
 
 This is a study of representation learning and circuit formation. **These runs do not establish delayed grokking:** training and length-generalization accuracy become perfect together. The original grokking task motivated the experiment; the architecture and observed learning dynamics differ.
 
+## Repository guide
+
+- [models/](models/) — weighted logic gates and recurrent logic/MLP architectures.
+- [experiments/](experiments/) — training, initialization sweeps, and transition replay.
+- [analysis/](analysis/) — exact certificates, extracted circuits, and weight-space analysis.
+- [tests/](tests/) — executable model and certificate checks.
+- [tools/](tools/) — dataset preparation, interactive DAG generation, and evidence inventory.
+- [docs/](docs/) — standalone interactive DAG and supporting documentation.
+- [runs/](runs/) — selected frozen checkpoints, results, and figures.
+- [archive/](archive/) — earlier exploratory scripts and upstream-NRN diagnostics.
+
+Run commands from the repository root using `python -m package.module`; no editable installation is required. The reproduction commands below use this layout.
+
 ![Weight trajectory, margins, and perturbation probes](runs/rule30_weight_space/weight_space.png)
 
 ## Explore the extracted DAG
@@ -28,7 +41,7 @@ The model receives the **whole sequence**, not a supplied three-bit neighborhood
 
 ## 2. The model: a shared recurrent encoder and a weighted decoder
 
-The central implementation is [SequenceLogic](sequence_rule30.py), built from [RestrictedNRN](restricted_nrn.py). It uses signed weighted Lukasiewicz AND/OR operations with fixed dense connectivity. There is **no MIC initialization, pruning, growth, or connectivity search**. The main experiments use the true clamp derivative, not a straight-through estimator. Weights are trainable real numbers; they are not constrained to $[0,1]$.
+The central implementation is [SequenceLogic](models/sequence_rule30.py), built from [RestrictedNRN](models/restricted_nrn.py). It uses signed weighted Lukasiewicz AND/OR operations with fixed dense connectivity. There is **no MIC initialization, pruning, growth, or connectivity search**. The main experiments use the true clamp derivative, not a straight-through estimator. Weights are trainable real numbers; they are not constrained to $[0,1]$.
 
 Let $\mathrm{clip}(z)=\min(1,\max(0,z))$. A signed edge weight selects a literal:
 
@@ -156,7 +169,7 @@ The final accuracy jump is a readout threshold crossing. The representation was 
 
 ## 5. What is proved, and what is measured
 
-[symbolic_distillation.py](symbolic_distillation.py) converts stored weights into exact dyadic rationals, bounds the encoder over every old state in $[0,1]$, then propagates those bounds through the decoder. It checks 18 cases: left absent/0/1, center 0/1, and right absent/0/1. The output signs determine a truth table, which is then checked symbolically against Rule 30. Missing neighbors are separately checked against zero-boundary semantics.
+[symbolic_distillation.py](analysis/symbolic_distillation.py) converts stored weights into exact dyadic rationals, bounds the encoder over every old state in $[0,1]$, then propagates those bounds through the decoder. It checks 18 cases: left absent/0/1, center 0/1, and right absent/0/1. The output signs determine a truth table, which is then checked symbolically against Rule 30. Missing neighbors are separately checked against zero-boundary semantics.
 
 This proves the selected model's thresholded function for **every finite nonempty binary sequence** in real arithmetic with the exact stored weights. It is not a proof-assistant formalization or a guarantee about every floating-point execution. Independent numerical checks enumerate all strings of lengths 1–12, and selected runs receive million-bit validations.
 
@@ -180,17 +193,17 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 
 # Verify the supplied learned Rule30 checkpoints and interventions.
-python symbolic_distillation.py
-python test_symbolic_distillation.py
-python test_sequence_rule30.py
-python test_sequence_mlp.py
-python test_rule30_weight_space.py
+python -m analysis.symbolic_distillation
+python -m tests.test_symbolic_distillation
+python -m tests.test_sequence_rule30
+python -m tests.test_sequence_mlp
+python -m tests.test_rule30_weight_space
 
 # Retrain the selected 11-parameter trajectory; freeze every update.
-python explore_rule30_weights.py
-python rule30_weight_mechanism.py
-python test_rule30_weight_space.py
-python build_rule30_dag.py
+python -m analysis.explore_rule30_weights
+python -m analysis.rule30_weight_mechanism
+python -m tests.test_rule30_weight_space
+python -m tools.build_rule30_dag
 ```
 
 The analysis scripts regenerate their named output files under `runs/rule30_weight_space/`. The bundled checkpoints and results permit verification without retraining. `build_rule30_dag.py` writes both an inline fragment and the self-contained browser version under `docs/`, with no external resources or server required.
@@ -198,8 +211,8 @@ The analysis scripts regenerate their named output files under `runs/rule30_weig
 To run a new initialization sweep, first generate the fixed datasets, then choose a new output directory:
 
 ```bash
-python prepare_sequence_data.py
-python search_minimal_sequence.py --rule 30 --kind logic --state 1 --encoder 1 --decoder 2 --seeds 32 --inits positive0.25,positive0.5,positive1 --steps 5000 --out runs/my_rule30_sweep
+python -m tools.prepare_sequence_data
+python -m experiments.search_minimal_sequence --rule 30 --kind logic --state 1 --encoder 1 --decoder 2 --seeds 32 --inits positive0.25,positive0.5,positive1 --steps 5000 --out runs/my_rule30_sweep
 ```
 
 The search requires three consecutive perfect train/screen evaluations 250 updates apart, then fixed and fresh million-bit validation. Use `--resume` with the same configuration and a larger `--steps` budget to continue. The main CA experiments use the local restricted implementation and do **not** require installing `centaur-nrn`. The optional upstream-equivalence test, `test_restricted_nrn.py`, does require that package.
