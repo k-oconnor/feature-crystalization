@@ -1,0 +1,115 @@
+SYMBOLIC DISTILLATION AND MINIMALITY
+
+Precisely stated result
+For the two frozen checkpoints certified_logic.pt (11 parameters) and
+certified_mlp.pt (16 parameters), interpret each stored IEEE weight as its exact
+dyadic rational value. In the real-arithmetic network, for every finite nonempty
+binary sequence with zero initial states and open zero boundaries, thresholding
+each output at 1/2 gives exactly:
+
+    f(L,C,R) = L XOR (C OR R).
+
+This is a claim about the binary input/output function. It is not a claim that
+all raw outputs equal0 or1, nor that the MLP's continuous hidden state is Boolean.
+The MLP state is abstracted to certified intervals associated with the last bit.
+
+Exact-arithmetic certificate
+symbolic_distillation.py loads the frozen checkpoint files directly, records
+their SHA256 hashes, and converts every weight to an exact Fraction. No rounded
+display equation or teacher label is used to infer the truth-table entries.
+
+For a>=0, let t_k=a^k/k! and S_N=sum(k=0..N)t_k. With N+2>a,
+
+    S_N <= exp(a) <= S_N + t_(N+1)/(1-a/(N+2)).
+
+Reason: each successive tail-term ratio is at most a/(N+2), so the positive tail
+is bounded by a geometric series. For negative arguments invert the bounds.
+Apply sigmoid(x)=1/(1+exp(-x)), reversing the denominator bounds as needed.
+All sums, products, comparisons and divisions use exact rational arithmetic.
+N=40 is sufficient for these checkpoints. Intervals are then widened, using
+floor/ceiling in exact arithmetic, to rational endpoints with denominator10^6.
+
+Encoder invariant
+Every old hidden state lies in [0,1], by the encoder's clamp or sigmoid.
+For each bit, bound the next hidden state over the entire old-state interval:
+
+  Logic: bit0 -> [0,0]; bit1 -> [1,1].
+  MLP:   bit0 -> [0.031982,0.031983]; bit1 -> [0.990863,0.990866].
+
+These are exact rational enclosures, not rounded estimates. This supplies an
+inductive abstraction valid after any number of scanned cells in either direction.
+Missing neighbors use the initial state0, which is treated separately.
+
+Decoder decision certificate
+Propagate the encoder bounds through the decoder for all18 cases:
+(left absent/0/1) x (center0/1) x (right absent/0/1).
+For logic, certify the sign of output-1/2. For MLP, certify the sign of the
+pre-sigmoid logit, since sigmoid(v)>=1/2 iff v>=0. Every interval lies strictly
+above or below zero. Thus each case has one fixed Boolean output for all histories.
+All boundary outputs match the corresponding interior case with a missing bit0.
+
+The independently inferred interior truth table, in000..111 order, is:
+    0 1 1 1 1 0 0 0.
+
+Symbolic extraction
+The positive minterms are001,010,011,100. Boolean minimization gives:
+
+    (~L & C) | (~L & R) | (L & ~C & ~R)
+      = (~L & (C | R)) | (L & ~(C | R))
+      = L XOR (C OR R).
+
+The script checks symbolic equivalence after extraction and emits a standalone
+distilled_rule30.py with local_rule() and whole-sequence update(). Its function
+is shared by both learned models, despite their different hidden representations.
+
+Minimality of the neural architectures
+Let s>=1 be state width, e>=1 encoder hidden width, and d>=1 decoder hidden width.
+For the fully trainable dense families implemented in this project:
+
+    P_logic = e(2s+1) + d(2s+2)
+    P_MLP   = e(2s+2) + d(2s+3) + s + 1.
+
+No nonzero context can be represented with s=0, and e=0 makes the encoder
+independent of its input. A single decoder unit (d=1) is monotone in the current
+bit C with one fixed direction. The other decoder inputs come from scans that
+exclude C, so they remain unchanged when only C changes.
+
+For logic d=1, the composed weighted AND, signed OR and clamps have a fixed
+monotonic direction in C (possibly constant), determined by the fixed weights.
+For MLP d=1, sigmoid(v*ReLU(w_C*C+b(context))+b_out) is likewise monotone in C.
+But Rule30 requires BOTH directions:
+
+    L=0,R=0: f(0,0,0)=0 < f(0,1,0)=1.
+    L=1,R=0: f(1,0,0)=1 > f(1,1,0)=0.
+
+Therefore d>=2. Both parameter formulas increase with positive widths, so
+s=e=1,d=2 yields the lower bounds11 and16. The trained, certified models attain
+them. This proves representational minima in these families, not that every
+random initialization learns the minimal model.
+
+Minimality of the distilled Boolean circuit
+If two-input OR and XOR are permitted primitive gates, compute:
+    t = OR(C,R)
+    y = XOR(L,t).
+This uses two gates. All three inputs are essential (witnesses are recorded in
+the certificate), while one two-input gate can depend on at most two original
+inputs. At least two gates are necessary, so this circuit is minimal in that
+gate library. This claim does NOT count XOR as free if another library excludes it.
+In ordinary AND/OR/NOT disjunctive normal form, the expression above has three
+conjunction terms; this is different from two weighted soft clauses or two gates.
+
+Scope and trust
+This replaces the previous float64 interval check with exact rational interval
+computation, including a rigorous exponential-tail enclosure. It is a mathematical
+certificate checked by ordinary Python arithmetic and symbolic logic, not a Lean/
+Coq/Isabelle proof-assistant formalization. It certifies real-arithmetic network
+semantics using stored weights; implementation-specific floating-point operations
+are separately tested rather than universally verified. No architecture outside
+the stated dense families is claimed to need11/16 parameters. Fixed/sparse weights,
+different activations, skip connections or gate libraries change the counting.
+
+Reproduce
+  .\venv\Scripts\python.exe symbolic_distillation.py
+  .\venv\Scripts\python.exe test_symbolic_distillation.py
+The JSON certificate includes every exact weight and interval, all18 cases per
+model, inferred minterms, symbolic forms, input-essentiality witnesses and hashes.

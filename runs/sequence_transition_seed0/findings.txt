@@ -1,0 +1,64 @@
+Rule-30 transition dissection: seed 0
+
+Setup
+99,992-parameter shared recurrent logic encoder and logic decoder. Fixed dense
+signed Lukasiewicz gates, true clamp gradients; no MIC, pruning, or growth.
+All 256 length-8 strings are training examples, with open-zero boundaries.
+Adam learning rate 0.0001, batch 128, two optimizer updates per epoch.
+Monitoring set: fixed 1,000 length-1,000 sequences (one million output bits).
+This reproduces our logic architecture adaptation, not the paper's architecture.
+
+Localization
+Replayed from initialization at intervals of 100 updates, then 10, then 1.
+Overlapping checkpoints match the earlier saved model parameters exactly.
+At updates 497, 498, 499, 500 the monitoring error counts are respectively
+124857, 62407, 68, 0. Training errors are 192, 112, 16, 0 out of 2048 bits.
+Both reach perfect classification at update 500 (epoch 250) in this bracket.
+Later measured checkpoints through update 800 remain perfect. A new, independent
+million-bit sample at update 500 also has zero errors. The minimum classification
+margin increases from -0.00083348 at update 499 to +0.00157642 at update 500.
+These are finite-set observations, not universal verification of the recurrent model.
+Earlier unsampled transient perfection is not excluded by coarse checkpoints.
+
+Causal interventions
+Encoder 499 + decoder 500: zero errors on the fixed million-bit set.
+Encoder 500 + decoder 499: 68 errors on that same set.
+Thus the last decoder update suffices for this crossing with the earlier frozen
+representation; the encoder update alone does not. This does not establish that
+representation learning was unnecessary earlier: swaps between 400 and 800 fail.
+Mean absolute feature change across 499->500 is 0.0002485 on 12,800 probe cells.
+
+Resetting each recurrent context to use only its immediate neighboring bit at
+step 500 retains zero errors on those 12,800 probe cells. We additionally enumerate
+all 18 possible (left absent/0/1, center 0/1, right absent/0/1) cases for this modified
+local circuit: all classify correctly. At step 499, 17/18 are correct; the failed
+case is 100, prediction 0.49999329. Absent neighbors use a zero hidden state, not an
+extra encoded zero token. For the localized circuit, enumeration covers every
+possible binary neighborhood and boundary condition, independent of sequence length.
+Its thresholded interior truth table is 000->0, 001->1, 010->1, 011->1,
+100->1, 101->0, 110->0, 111->0, equivalently L XOR (C OR R).
+This functional Boolean description does not mean the trained network has been
+reduced to three native clauses or that the original recurrent model is exactly local.
+
+At step 500 all 1452 decoder head weights are nonzero (1327 positive, 125 negative).
+Removing the single clause with the largest average head contribution causes all
+256 counterfactual 100 examples to fail. At step 800 removal of the top 50 causes
+no errors on that diagnostic set. The early circuit has a narrow margin; subsequent
+learning strengthens margins and ablation tolerance. This ranking is diagnostic,
+not a search for a minimal circuit. Ablation removes nonnegative literal contribution
+and hence can lower predictions independently of a clause's semantic specificity.
+
+Conclusion
+The observed last accuracy jump is consistent with gradual soft-output changes
+crossing 0.5, chiefly through the decoder at the final update. Perfect train and
+long-sequence classification coincide; this run provides no delayed-generalization
+gap at the perfect-classification threshold. Findings are specific to this seed.
+
+Artifacts and reproduction
+sequence_transition.py: coarse/fine/unit deterministic replays; refuses to overwrite
+existing stage folders. Each checkpoint saves model, optimizer, training RNG and
+fixed-probe representations. Raw observations are in each stage's metrics.jsonl.
+dissect_sequence_transition.py: swaps, context interventions, local enumeration,
+counterfactual neighborhoods, clause ablations, weight and representation changes.
+plot_sequence_transition.py: exports transition.png and transition.pdf.
+summary.json and mechanism.json contain machine-readable measurements.

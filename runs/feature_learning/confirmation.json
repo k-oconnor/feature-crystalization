@@ -1,0 +1,110 @@
+[
+  {
+    "kind": "logic",
+    "seed": 0,
+    "examples": 65536,
+    "probe_per_feature": [
+      0.9999237060546875,
+      1.0,
+      1.0
+    ],
+    "probe_accuracy": 0.9999745686848959,
+    "pretrain_task_per_output": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "nuisance_probe_flip_rate": 5.5948893229166664e-05,
+    "nuisance_task_flip_rate": 0.0
+  },
+  {
+    "kind": "logic",
+    "seed": 1,
+    "examples": 65536,
+    "probe_per_feature": [
+      1.0,
+      0.9501800537109375,
+      1.0
+    ],
+    "probe_accuracy": 0.9833933512369791,
+    "pretrain_task_per_output": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "nuisance_probe_flip_rate": 0.0075225830078125,
+    "nuisance_task_flip_rate": 0.0
+  },
+  {
+    "kind": "logic",
+    "seed": 2,
+    "examples": 65536,
+    "probe_per_feature": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "probe_accuracy": 1.0,
+    "pretrain_task_per_output": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "nuisance_probe_flip_rate": 0.0,
+    "nuisance_task_flip_rate": 0.0
+  },
+  {
+    "kind": "mlp",
+    "seed": 0,
+    "examples": 65536,
+    "probe_per_feature": [
+      0.9999542236328125,
+      0.99993896484375,
+      0.9999847412109375
+    ],
+    "probe_accuracy": 0.9999593098958334,
+    "pretrain_task_per_output": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "nuisance_probe_flip_rate": 8.138020833333333e-05,
+    "nuisance_task_flip_rate": 0.0
+  },
+  {
+    "kind": "mlp",
+    "seed": 1,
+    "examples": 65536,
+    "probe_per_feature": [
+      1.0,
+      0.9997711181640625,
+      0.99981689453125
+    ],
+    "probe_accuracy": 0.9998626708984375,
+    "pretrain_task_per_output": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "nuisance_probe_flip_rate": 0.0003255208333333333,
+    "nuisance_task_flip_rate": 0.0
+  },
+  {
+    "kind": "mlp",
+    "seed": 2,
+    "examples": 65536,
+    "probe_per_feature": [
+      1.0,
+      0.999908447265625,
+      1.0
+    ],
+    "probe_accuracy": 0.999969482421875,
+    "pretrain_task_per_output": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "nuisance_probe_flip_rate": 5.5948893229166664e-05,
+    "nuisance_task_flip_rate": 0.0
+  }
+]

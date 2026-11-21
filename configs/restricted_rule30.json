@@ -1,0 +1,16 @@
+{
+  "seed": 1,
+  "data_seed": 1235,
+  "ntrain": 1024,
+  "inputs": 39,
+  "clauses": 2500,
+  "clause_scale": 0.06,
+  "head_mass": 1.0,
+  "straight_through": false,
+  "lr": 0.0001,
+  "wd": 0.0,
+  "steps": 10000,
+  "checkpoint_every": 1000,
+  "test": true,
+  "out": "runs/restricted_reproduction"
+}

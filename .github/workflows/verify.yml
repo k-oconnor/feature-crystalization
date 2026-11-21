@@ -1,0 +1,23 @@
+name: Verify learned circuits
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  certificates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+          cache: pip
+      - run: python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: python -m pip install -r requirements.txt
+      - name: Check models and exact certificates
+        run: |
+          python test_sequence_rule30.py
+          python test_sequence_mlp.py
+          python test_symbolic_distillation.py
+          python test_rule30_weight_space.py
+      - name: Rebuild the interactive DAG
+        run: python build_rule30_dag.py

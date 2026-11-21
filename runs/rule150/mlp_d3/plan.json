@@ -1,0 +1,269 @@
+{
+  "rule": 150,
+  "configs": [
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 0,
+      "init": "default"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 1,
+      "init": "default"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 2,
+      "init": "default"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 3,
+      "init": "default"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 4,
+      "init": "default"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 5,
+      "init": "default"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 6,
+      "init": "default"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 7,
+      "init": "default"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 8,
+      "init": "default"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 9,
+      "init": "default"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 10,
+      "init": "default"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 11,
+      "init": "default"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 12,
+      "init": "default"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 13,
+      "init": "default"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 14,
+      "init": "default"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 15,
+      "init": "default"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 0,
+      "init": "active_bias"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 1,
+      "init": "active_bias"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 2,
+      "init": "active_bias"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 3,
+      "init": "active_bias"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 4,
+      "init": "active_bias"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 5,
+      "init": "active_bias"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 6,
+      "init": "active_bias"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 7,
+      "init": "active_bias"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 8,
+      "init": "active_bias"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 9,
+      "init": "active_bias"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 10,
+      "init": "active_bias"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 11,
+      "init": "active_bias"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 12,
+      "init": "active_bias"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 13,
+      "init": "active_bias"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 14,
+      "init": "active_bias"
+    },
+    {
+      "kind": "mlp",
+      "s": 1,
+      "e": 1,
+      "d": 3,
+      "seed": 15,
+      "init": "active_bias"
+    }
+  ],
+  "parameters": 21,
+  "lr": 0.003,
+  "max_steps": 20000,
+  "batch_size": 128,
+  "loss": "MSE",
+  "seed_schedule": 7191,
+  "success": "3 consecutive train+64x100 perfect evaluations, 250 steps apart; then fixed and fresh million-bit validation",
+  "initialization_note": "Random weights, no labels used in initialization. active_bias sets ReLU hidden biases to +0.1 to avoid initially dead single units."
+}

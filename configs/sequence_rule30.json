@@ -1,0 +1,18 @@
+{
+  "out": "runs/sequence_rule30_v1/seed0_lr1e-4",
+  "seed": 0,
+  "test_seed": 24680,
+  "epochs": 7000,
+  "ntest": 1000,
+  "lr": 0.0001,
+  "l1": 0.0,
+  "l2": 0.0,
+  "encoder_scale": 0.12121212121212122,
+  "decoder_scale": 0.06153846153846154,
+  "head_mass": 1.0,
+  "eval_every": 100,
+  "full_eval_every": 1000,
+  "protocol": "All 256 length-8 strings, one Rule-30 step, zero boundaries; 1000 random test sequences of length 1000 plus fresh length-100 monitoring sequences.",
+  "architecture": "Shared bidirectional logical recurrence, 32 state dimensions, 64 encoder clauses, 1452 decoder clauses; 99992 parameters.",
+  "differences_from_paper": "Recurrent AND/OR gates replace tensor attention; fan-scaled signed-uniform initialization; lr=1e-4 instead of 0.005; explicit monitoring intervals; fixed 7000-epoch budget, no early stopping. The README's cropped two-update task is not used."
+}

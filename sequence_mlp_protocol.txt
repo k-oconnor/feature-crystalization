@@ -1,0 +1,43 @@
+Matched Rule-30 MLP baseline
+
+Architecture: the same shared bidirectional recurrent context as SequenceLogic,
+with 32 state coordinates, zero initial states, current bit excluded from its own
+left/right contexts, and shared decoder at every position. Replace the logical
+encoder with Linear(33,64)->ReLU->Linear(64,32)->Sigmoid and the logical decoder
+with Linear(65,1429)->ReLU->Linear(1429,1)->Sigmoid. Total: exactly 100,000 trainable
+parameters (logic model: 99,992). This is a recurrent architecture built from MLP
+blocks; a fixed-width length-8 MLP cannot directly accept length-1,000 strings.
+
+Data: load the exact saved tensors from runs/sequence_rule30_v1/seed0_lr0.0001/data.pt.
+Train on all 256 binary length-8 sequences; one Rule-30 update; zero boundaries.
+Monitor the identical 1,000 length-1,000 sequences. Adam learning rate 0.0001,
+MSE loss, batch 128, no regularization, PyTorch default Linear initialization.
+Seeds 0, 1, 2 each run for 2,000 optimizer updates (1,000 epochs). This is a
+successful-learning comparison window, not a negative grokking-duration experiment.
+Training shuffle is deterministic per run but not paired across architectures:
+different initialization consumes different amounts of the seeded global RNG.
+Parameter matching does not match FLOPs, initialization distributions, or dynamics.
+
+Checkpoints: every 100 updates, with complete model/Adam/RNG state and fixed-probe
+hidden representations. Resume before the first sustained perfect sampled
+checkpoint and replay with 10-update measurements/checkpoints. Assert exact
+parameter equality at the final overlapping coarse checkpoint. Coarse and fine
+metrics include bit errors, sequence errors, loss, minimum signed classification
+margin, and all eight neighborhood-conditioned prediction ranges. Earlier
+unsampled transient perfection is not excluded. Test monitoring is not an
+untouched final test; a fresh independent million-bit set validates the final model.
+
+Run a new output directory:
+  .\venv\Scripts\python.exe train_sequence_mlp.py --seed 0 --out runs/sequence_mlp_new
+  .\venv\Scripts\python.exe test_sequence_mlp.py
+Regenerate the completed three-seed comparison:
+  .\venv\Scripts\python.exe compare_sequence_baselines.py
+
+Initial results at 10-update resolution: first sustained perfect sampled train
+and monitoring checkpoints are 640, 670, 640 for seeds 0, 1, 2. Previous checkpoints
+630, 660, 630 still have errors, respectively. The logic seed-0 transition is
+localized to update 500 with one-update resolution. No train/test perfection gap
+is resolved within the MLP's 10-update sampling; this does not exclude a smaller gap.
+All runs remain perfect at subsequent sampled checkpoints through update 2,000.
+These results support rapid length generalization in both architectures. They do
+not establish a general speed advantage for logic gates or reproduce delayed grokking.

@@ -1,0 +1,171 @@
+[
+  {
+    "folder": "runs\\minimal_sequence\\logic_s1_e1_d2",
+    "kind": "logic",
+    "parameters": 11,
+    "init": "0.25",
+    "successes": 0,
+    "trials": 8,
+    "steps": 5000,
+    "seeds": []
+  },
+  {
+    "folder": "runs\\minimal_sequence\\logic_s1_e1_d2",
+    "kind": "logic",
+    "parameters": 11,
+    "init": "0.5",
+    "successes": 0,
+    "trials": 8,
+    "steps": 5000,
+    "seeds": []
+  },
+  {
+    "folder": "runs\\minimal_sequence\\logic_s1_e1_d2",
+    "kind": "logic",
+    "parameters": 11,
+    "init": "1",
+    "successes": 0,
+    "trials": 8,
+    "steps": 5000,
+    "seeds": []
+  },
+  {
+    "folder": "runs\\minimal_sequence\\logic_s1_e1_d2",
+    "kind": "logic",
+    "parameters": 11,
+    "init": "fan",
+    "successes": 0,
+    "trials": 8,
+    "steps": 5000,
+    "seeds": []
+  },
+  {
+    "folder": "runs\\minimal_sequence\\logic_s1_e1_d2_positive",
+    "kind": "logic",
+    "parameters": 11,
+    "init": "positive0.25",
+    "successes": 3,
+    "trials": 32,
+    "steps": 5000,
+    "seeds": [
+      19,
+      8,
+      14
+    ]
+  },
+  {
+    "folder": "runs\\minimal_sequence\\logic_s1_e1_d2_positive",
+    "kind": "logic",
+    "parameters": 11,
+    "init": "positive0.5",
+    "successes": 5,
+    "trials": 32,
+    "steps": 5000,
+    "seeds": [
+      8,
+      12,
+      4,
+      19,
+      1
+    ]
+  },
+  {
+    "folder": "runs\\minimal_sequence\\logic_s1_e1_d2_positive",
+    "kind": "logic",
+    "parameters": 11,
+    "init": "positive1",
+    "successes": 11,
+    "trials": 32,
+    "steps": 5000,
+    "seeds": [
+      19,
+      25,
+      21,
+      0,
+      12,
+      14,
+      26,
+      27,
+      1,
+      8,
+      22
+    ]
+  },
+  {
+    "folder": "runs\\minimal_sequence\\logic_s1_e1_d3",
+    "kind": "logic",
+    "parameters": 15,
+    "init": "0.25",
+    "successes": 1,
+    "trials": 8,
+    "steps": 5000,
+    "seeds": [
+      2
+    ]
+  },
+  {
+    "folder": "runs\\minimal_sequence\\logic_s1_e1_d3",
+    "kind": "logic",
+    "parameters": 15,
+    "init": "0.5",
+    "successes": 2,
+    "trials": 8,
+    "steps": 5000,
+    "seeds": [
+      4,
+      2
+    ]
+  },
+  {
+    "folder": "runs\\minimal_sequence\\logic_s1_e1_d3",
+    "kind": "logic",
+    "parameters": 15,
+    "init": "1",
+    "successes": 2,
+    "trials": 8,
+    "steps": 5000,
+    "seeds": [
+      2,
+      6
+    ]
+  },
+  {
+    "folder": "runs\\minimal_sequence\\logic_s1_e1_d3",
+    "kind": "logic",
+    "parameters": 15,
+    "init": "fan",
+    "successes": 2,
+    "trials": 8,
+    "steps": 5000,
+    "seeds": [
+      2,
+      3
+    ]
+  },
+  {
+    "folder": "runs\\minimal_sequence\\mlp_s1_e1_d2",
+    "kind": "mlp",
+    "parameters": 16,
+    "init": "active_bias",
+    "successes": 3,
+    "trials": 8,
+    "steps": 5000,
+    "seeds": [
+      1,
+      6,
+      0
+    ]
+  },
+  {
+    "folder": "runs\\minimal_sequence\\mlp_s1_e1_d2",
+    "kind": "mlp",
+    "parameters": 16,
+    "init": "default",
+    "successes": 1,
+    "trials": 8,
+    "steps": 5000,
+    "seeds": [
+      6
+    ]
+  }
+]

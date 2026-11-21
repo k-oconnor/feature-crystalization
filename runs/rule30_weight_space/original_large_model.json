@@ -1,0 +1,239 @@
+{
+  "parameters": 99992,
+  "trajectory": [
+    {
+      "step": 0,
+      "weight_norm": 11.377058029174805,
+      "displacement_from_init": 0.0
+    },
+    {
+      "step": 100,
+      "weight_norm": 11.371133804321289,
+      "displacement_from_init": 0.8045088648796082
+    },
+    {
+      "step": 200,
+      "weight_norm": 11.413263320922852,
+      "displacement_from_init": 1.2657365798950195
+    },
+    {
+      "step": 300,
+      "weight_norm": 11.484750747680664,
+      "displacement_from_init": 2.194403886795044
+    },
+    {
+      "step": 400,
+      "weight_norm": 11.756422996520996,
+      "displacement_from_init": 3.3770153522491455
+    },
+    {
+      "step": 490,
+      "weight_norm": 11.969462394714355,
+      "displacement_from_init": 4.143585681915283
+    },
+    {
+      "step": 498,
+      "weight_norm": 11.983205795288086,
+      "displacement_from_init": 4.200314521789551
+    },
+    {
+      "step": 499,
+      "weight_norm": 11.98498821258545,
+      "displacement_from_init": 4.207322597503662
+    },
+    {
+      "step": 500,
+      "weight_norm": 11.986689567565918,
+      "displacement_from_init": 4.214327335357666
+    },
+    {
+      "step": 501,
+      "weight_norm": 11.988753318786621,
+      "displacement_from_init": 4.221403121948242
+    },
+    {
+      "step": 502,
+      "weight_norm": 11.990303993225098,
+      "displacement_from_init": 4.228214740753174
+    },
+    {
+      "step": 600,
+      "weight_norm": 12.18751049041748,
+      "displacement_from_init": 4.770851135253906
+    },
+    {
+      "step": 700,
+      "weight_norm": 12.30111312866211,
+      "displacement_from_init": 5.034849643707275
+    },
+    {
+      "step": 800,
+      "weight_norm": 12.366277694702148,
+      "displacement_from_init": 5.210916996002197
+    }
+  ],
+  "transitions": [
+    {
+      "before": 498,
+      "after": 499,
+      "l2": 0.013490498997271061,
+      "relative_l2": 0.0011257837759330869,
+      "blocks": [
+        {
+          "name": "encoder.clause_weights",
+          "parameters": 2112,
+          "l2": 0.002563054673373699,
+          "relative_l2": 0.0008893272024579346,
+          "max_abs": 0.00023984257131814957,
+          "sign_flips": 67
+        },
+        {
+          "name": "encoder.head_weights",
+          "parameters": 2048,
+          "l2": 0.0031470824033021927,
+          "relative_l2": 0.0019817750435322523,
+          "max_abs": 0.000204429030418396,
+          "sign_flips": 78
+        },
+        {
+          "name": "decoder.clause_weights",
+          "parameters": 94380,
+          "l2": 0.01271439902484417,
+          "relative_l2": 0.0011055367067456245,
+          "max_abs": 0.00041730329394340515,
+          "sign_flips": 79
+        },
+        {
+          "name": "decoder.head_weights",
+          "parameters": 1452,
+          "l2": 0.001965857343748212,
+          "relative_l2": 0.0027678338810801506,
+          "max_abs": 0.000213623046875,
+          "sign_flips": 50
+        }
+      ]
+    },
+    {
+      "before": 499,
+      "after": 500,
+      "l2": 0.013558591715991497,
+      "relative_l2": 0.0011312979040667415,
+      "blocks": [
+        {
+          "name": "encoder.clause_weights",
+          "parameters": 2112,
+          "l2": 0.0025336327962577343,
+          "relative_l2": 0.0008791505824774504,
+          "max_abs": 0.0002213539555668831,
+          "sign_flips": 51
+        },
+        {
+          "name": "encoder.head_weights",
+          "parameters": 2048,
+          "l2": 0.003162363078445196,
+          "relative_l2": 0.001987983239814639,
+          "max_abs": 0.00020615756511688232,
+          "sign_flips": 67
+        },
+        {
+          "name": "decoder.clause_weights",
+          "parameters": 94380,
+          "l2": 0.012789549306035042,
+          "relative_l2": 0.0011119360569864511,
+          "max_abs": 0.0004227440804243088,
+          "sign_flips": 92
+        },
+        {
+          "name": "decoder.head_weights",
+          "parameters": 1452,
+          "l2": 0.001960447523742914,
+          "relative_l2": 0.002753320848569274,
+          "max_abs": 0.00021366029977798462,
+          "sign_flips": 29
+        }
+      ]
+    },
+    {
+      "before": 500,
+      "after": 501,
+      "l2": 0.01375008188188076,
+      "relative_l2": 0.001147112576290965,
+      "blocks": [
+        {
+          "name": "encoder.clause_weights",
+          "parameters": 2112,
+          "l2": 0.0025447106454521418,
+          "relative_l2": 0.000883051659911871,
+          "max_abs": 0.0002225888893008232,
+          "sign_flips": 60
+        },
+        {
+          "name": "encoder.head_weights",
+          "parameters": 2048,
+          "l2": 0.003139742184430361,
+          "relative_l2": 0.0019703456200659275,
+          "max_abs": 0.0002034008502960205,
+          "sign_flips": 96
+        },
+        {
+          "name": "decoder.clause_weights",
+          "parameters": 94380,
+          "l2": 0.01299604307860136,
+          "relative_l2": 0.0011297586606815457,
+          "max_abs": 0.00042229145765304565,
+          "sign_flips": 60
+        },
+        {
+          "name": "decoder.head_weights",
+          "parameters": 1452,
+          "l2": 0.001958128996193409,
+          "relative_l2": 0.0027432318311184645,
+          "max_abs": 0.0002125874161720276,
+          "sign_flips": 61
+        }
+      ]
+    },
+    {
+      "before": 501,
+      "after": 502,
+      "l2": 0.013517455197870731,
+      "relative_l2": 0.0011275113793089986,
+      "blocks": [
+        {
+          "name": "encoder.clause_weights",
+          "parameters": 2112,
+          "l2": 0.002550505567342043,
+          "relative_l2": 0.0008851181482896209,
+          "max_abs": 0.00021710339933633804,
+          "sign_flips": 62
+        },
+        {
+          "name": "encoder.head_weights",
+          "parameters": 2048,
+          "l2": 0.00309484894387424,
+          "relative_l2": 0.0019388634245842695,
+          "max_abs": 0.00019954144954681396,
+          "sign_flips": 83
+        },
+        {
+          "name": "decoder.clause_weights",
+          "parameters": 94380,
+          "l2": 0.01276114210486412,
+          "relative_l2": 0.0011091732885688543,
+          "max_abs": 0.0004273559898138046,
+          "sign_flips": 96
+        },
+        {
+          "name": "decoder.head_weights",
+          "parameters": 1452,
+          "l2": 0.0019472709391266108,
+          "relative_l2": 0.002721305238083005,
+          "max_abs": 0.00021220743656158447,
+          "sign_flips": 29
+        }
+      ]
+    }
+  ],
+  "source": "runs\\sequence_transition_seed0",
+  "scope": "Original fixed successful seed; raw Euclidean parameter coordinates. Correctness metrics come from stored million-bit evaluations."
+}

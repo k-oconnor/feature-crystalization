@@ -1,0 +1,184 @@
+[
+  {
+    "kind": "logic",
+    "parameters": 11,
+    "source": "Hand-constructed capacity witness, NOT learned",
+    "checks": [
+      {
+        "length": 1,
+        "bits": 2,
+        "errors": 0,
+        "min_margin": 0.10000002384185791
+      },
+      {
+        "length": 2,
+        "bits": 8,
+        "errors": 0,
+        "min_margin": 0.10000002384185791
+      },
+      {
+        "length": 3,
+        "bits": 24,
+        "errors": 0,
+        "min_margin": 0.10000002384185791
+      },
+      {
+        "length": 4,
+        "bits": 64,
+        "errors": 0,
+        "min_margin": 0.10000002384185791
+      },
+      {
+        "length": 5,
+        "bits": 160,
+        "errors": 0,
+        "min_margin": 0.10000002384185791
+      },
+      {
+        "length": 6,
+        "bits": 384,
+        "errors": 0,
+        "min_margin": 0.10000002384185791
+      },
+      {
+        "length": 7,
+        "bits": 896,
+        "errors": 0,
+        "min_margin": 0.10000002384185791
+      },
+      {
+        "length": 8,
+        "bits": 2048,
+        "errors": 0,
+        "min_margin": 0.10000002384185791
+      },
+      {
+        "length": 9,
+        "bits": 4608,
+        "errors": 0,
+        "min_margin": 0.10000002384185791
+      },
+      {
+        "length": 10,
+        "bits": 10240,
+        "errors": 0,
+        "min_margin": 0.10000002384185791
+      },
+      {
+        "length": 11,
+        "bits": 22528,
+        "errors": 0,
+        "min_margin": 0.10000002384185791
+      },
+      {
+        "length": 12,
+        "bits": 49152,
+        "errors": 0,
+        "min_margin": 0.10000002384185791
+      },
+      {
+        "length": 100,
+        "bits": 12800,
+        "errors": 0,
+        "min_margin": 0.10000002384185791
+      },
+      {
+        "length": 1000,
+        "bits": 128000,
+        "errors": 0,
+        "min_margin": 0.10000002384185791
+      }
+    ]
+  },
+  {
+    "kind": "mlp",
+    "parameters": 16,
+    "source": "Hand-constructed capacity witness, NOT learned",
+    "checks": [
+      {
+        "length": 1,
+        "bits": 2,
+        "errors": 0,
+        "min_margin": 0.49995458126068115
+      },
+      {
+        "length": 2,
+        "bits": 8,
+        "errors": 0,
+        "min_margin": 0.4999544620513916
+      },
+      {
+        "length": 3,
+        "bits": 24,
+        "errors": 0,
+        "min_margin": 0.4999544620513916
+      },
+      {
+        "length": 4,
+        "bits": 64,
+        "errors": 0,
+        "min_margin": 0.4999544620513916
+      },
+      {
+        "length": 5,
+        "bits": 160,
+        "errors": 0,
+        "min_margin": 0.4999544620513916
+      },
+      {
+        "length": 6,
+        "bits": 384,
+        "errors": 0,
+        "min_margin": 0.4999544620513916
+      },
+      {
+        "length": 7,
+        "bits": 896,
+        "errors": 0,
+        "min_margin": 0.4999544620513916
+      },
+      {
+        "length": 8,
+        "bits": 2048,
+        "errors": 0,
+        "min_margin": 0.4999544620513916
+      },
+      {
+        "length": 9,
+        "bits": 4608,
+        "errors": 0,
+        "min_margin": 0.4999544620513916
+      },
+      {
+        "length": 10,
+        "bits": 10240,
+        "errors": 0,
+        "min_margin": 0.4999544620513916
+      },
+      {
+        "length": 11,
+        "bits": 22528,
+        "errors": 0,
+        "min_margin": 0.4999544620513916
+      },
+      {
+        "length": 12,
+        "bits": 49152,
+        "errors": 0,
+        "min_margin": 0.4999544620513916
+      },
+      {
+        "length": 100,
+        "bits": 12800,
+        "errors": 0,
+        "min_margin": 0.4999544620513916
+      },
+      {
+        "length": 1000,
+        "bits": 128000,
+        "errors": 0,
+        "min_margin": 0.4999544620513916
+      }
+    ]
+  }
+]

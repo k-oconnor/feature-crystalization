@@ -1,0 +1,6 @@
+# Core models, certificates, and scientific figures (Python 3.10+).
+torch>=2.2
+numpy>=1.26,<3
+sympy>=1.12,<2
+matplotlib>=3.8,<4
+scipy>=1.11,<2

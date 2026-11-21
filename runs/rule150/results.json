@@ -1,0 +1,75 @@
+{
+  "runs": [
+    {
+      "run": "logic_d2",
+      "parameters": 11,
+      "steps": 5000,
+      "trials": 32,
+      "successes": 0,
+      "first_perfect_screen": null
+    },
+    {
+      "run": "logic_d3",
+      "parameters": 15,
+      "steps": 5000,
+      "trials": 32,
+      "successes": 0,
+      "first_perfect_screen": null
+    },
+    {
+      "run": "logic_d3_signed",
+      "parameters": 15,
+      "steps": 5000,
+      "trials": 128,
+      "successes": 1,
+      "first_perfect_screen": 750
+    },
+    {
+      "run": "logic_d4",
+      "parameters": 19,
+      "steps": 5000,
+      "trials": 32,
+      "successes": 0,
+      "first_perfect_screen": null
+    },
+    {
+      "run": "mlp_d2",
+      "parameters": 16,
+      "steps": 5000,
+      "trials": 32,
+      "successes": 0,
+      "first_perfect_screen": null
+    },
+    {
+      "run": "mlp_d3",
+      "parameters": 21,
+      "steps": 20000,
+      "trials": 32,
+      "successes": 0,
+      "first_perfect_screen": null
+    },
+    {
+      "run": "mlp_d8",
+      "parameters": 46,
+      "steps": 5000,
+      "trials": 32,
+      "successes": 7,
+      "first_perfect_screen": 500
+    }
+  ],
+  "certified": 7,
+  "certification_failures": [
+    {
+      "checkpoint": "runs\\rule150\\mlp_d8\\winner_007.pt",
+      "reason": "Boundary differs from zero-padding semantics",
+      "counterexample": {
+        "input": [
+          0
+        ],
+        "position": 0,
+        "prediction": 1,
+        "target": 0
+      }
+    }
+  ]
+}

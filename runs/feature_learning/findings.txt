@@ -1,0 +1,77 @@
+Reusable hidden-feature learning: a stronger example than the final Rule-30 jump
+
+Task
+Uniform 32-bit inputs contain three disjoint hidden XOR pairs z0,z1,z2 and 26
+distractor bits. Relevant bit locations are randomly permuted across data seeds.
+Pretraining labels are only AND(z0,z1), OR(z1,z2), XOR(z0,z2). Individual motif
+labels are never used in pretraining or initialization. After pretraining, freeze
+the encoder and fit new linear ridge readouts to the motif labels.
+
+Models
+Logic: signed weighted Lukasiewicz AND/OR encoder 32->128->16, then decoder
+16->128->3, 8576 trainable parameters. True clamp gradients; positive random head
+initialization; signed clause scales 2/input dimension. No masks, MIC, prune/grow.
+MLP: corresponding 32->128->16 and16->128->3 ReLU/sigmoid blocks, 8851 parameters.
+Adam 0.001, MSE, batch256, 10000 updates. Model seeds0,1,2; data seeds83629..83631.
+
+Splits
+28672 unique inputs: 8192 pretraining, 4096 monitoring, 4096 probe development,
+12288 fixed probe test. Ridge probes use64/128/512 new examples. Standardization
+uses only probe training inputs; ridge penalty is chosen on1024 separate probe
+validation examples. Before/after probes have identical budgets and procedures.
+Training tasks never receive motif labels. Fixed test observations are reused for
+checkpoint analysis, so reserved confirmation uses65536 newly generated inputs
+per run, filtered to exclude every earlier input, after fixing weights/readouts.
+
+Evidence
+On the fixed probe test, raw-bit readouts are about50%; initial-encoder readouts
+are about50-51%. Final512-example readouts recover all three motifs at100% for
+logic seeds0 and2; seed1 reaches100%,95.37%,100%. MLP readouts are essentially100%.
+On reserved confirmation, averaged over motifs:
+  Logic seeds0,1,2: 99.99746%,98.33934%,100%.
+  MLP seeds0,1,2: 99.99593%,99.98627%,99.99695%.
+The weakest individual motif is logic seed1's z1 at95.0180%.
+All six full models classify all three pretraining tasks correctly on confirmation.
+
+Frozen-random-encoder control
+Use the exact same seed0 initialization and train only the decoder for10000 updates.
+Logic monitoring accuracy66.21%; MLP66.06%, near the66.67% population majority-label
+baseline. Joint training reaches100%. Saved weights verify the frozen encoder
+remains bit-identical to its initialization. This is a budgeted control, not proof
+that arbitrary decoders or longer training cannot exploit random features.
+
+Information control
+With only the three binary teacher task answers, Bayes-optimal motif accuracies
+under the uniform latent distribution are87.5%,75%,87.5%. Distinct latent states
+have identical task answers. The much stronger learned-representation probes
+therefore recover structure beyond merely caching those three binary labels.
+This bound does not apply to arbitrary extra information in real-valued confidences.
+
+Counterfactual nuisance check
+Redraw all26 distractors while preserving the six relevant bits. Task output bits
+never change on the65536 confirmation pairs for any run. Motif probe flip rates
+are tiny except the weaker logic seed1 readout (~0.752% across motifs), showing
+some residual nuisance dependence there. Full numbers are in confirmation.json.
+
+Interpretation and limits
+This is positive evidence for reusable nonlinear feature learning, including
+transfer to previously unsupervised primitive labels. It is not delayed grokking,
+an exact reproduction of a published protocol, or a universal correctness proof.
+Probes establish accessible information; they do not identify individual neurons
+as causally necessary. Three seeds do not establish broad robustness. The feature
+experiment is separate from the certified minimum Rule-30 networks.
+
+Reproduction (use workspace venv Python)
+  python feature_learning_search.py --kind logic --seed 0 --data-seed 83629 --out runs/new_features_logic
+  python probe_feature_learning.py --run runs/new_features_logic
+  python feature_learning_search.py --kind logic --freeze-encoder --out runs/new_features_frozen
+Use --kind mlp for the baseline. Existing directories are protected from overwrite.
+confirm_feature_learning.py reads the original six named run folders and produces
+the reserved confirmation and nuisance checks. Original seed0 runs predate explicit
+data_seed/freeze_encoder fields in config.json; they use defaults83629/false.
+
+Literature motivation, not an exact reproduction:
+Provable Multi-Task Representation Learning by Two-Layer ReLU Neural Networks
+https://openreview.net/pdf?id=M8UbECx485
+Feature Learning Dynamics under Grokking in a Sparse Parity Task
+https://openreview.net/pdf?id=gciHssAM8A

@@ -1,0 +1,17 @@
+{
+  "out": "runs/sequence_rule30_trace/seed0_lr1e-4",
+  "seed": 0,
+  "test_seed": 24680,
+  "epochs": 1000,
+  "ntest": 1000,
+  "lr": 0.0001,
+  "l1": 0.0,
+  "l2": 0.0,
+  "encoder_scale": 0.12121212121212122,
+  "decoder_scale": 0.06153846153846154,
+  "head_mass": 1.0,
+  "eval_every": 25,
+  "checkpoint_every": 25,
+  "full_eval_every": 1000,
+  "purpose": "Deterministic training replay of seed0_lr0.0001, with dense early snapshots. Test generator is separate from training RNG."
+}

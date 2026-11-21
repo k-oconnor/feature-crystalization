@@ -1,0 +1,41 @@
+Rule 150 experiment, completed 2026-11-20
+
+Task: one zero-padded CA update, trained on all 256 length-eight strings.
+Same shared bidirectional recurrent encoder and decoder as Rule30; no
+oracle neighborhood is supplied. Adam lr .003, MSE, batch128. Parameter
+counts include all encoder and decoder parameters.
+
+Learned logic: 15 parameters, state1/encoder1/decoder3, seed28, signed fan
+initialization. First perfect train and length100 screen at step750
+(evaluations every250); stable success saved at1250. Zero errors on each
+of fixed and fresh million-bit tests. Exact-rational symbolic certificate
+extracts C XOR L XOR R and proves all finite nonempty binary lengths,
+including boundaries. Encoder states are exactly previous bit0 or1.
+Signed-init sweep: 1/128 successes by5000; positive-head sweep0/32.
+This is a rare successful initialization, not robust optimization.
+
+MLP: 21-parameter minimum-capacity architecture had0/32 successes by
+20000 updates under default/active-bias initialization. A constructed
+21-parameter model is exactly certified; failed training does not imply
+insufficient capacity or rule out later learning.
+46-parameter MLP: 7/32 pass both million-bit tests by5000; first perfect
+screen at500. Six are exactly certified for all finite nonempty lengths.
+The seventh (winner007) predicts1 on the length-one input[0], although
+it passes both million-bit length1000 tests. It is not universally
+equivalent to Rule150. Certification caught a genuine boundary failure.
+
+Smaller controls: logic11 and MLP16 each0/32 at5000. Logic19 positive-head
+initializations also0/32 at5000. Capacity and learnability are separate.
+minimality_proof.txt establishes decoder width>=3 and family capacity
+minima15 logic/21 MLP; capacity.json certifies explicit upper bounds.
+
+These observations do not establish delayed grokking. The successful
+logic run first reaches perfect train and screening accuracy at the same
+250-step evaluation. A finer transition study is separate future work.
+
+Artifacts: results.json, learned_certificates.json, capacity.json,
+minimality_proof.txt, each run's plan/metrics/winners/checkpoints.
+Reproduce certificates: python rule150_capacity.py; python certify_rule150.py.
+Existing Rule30, MLP, and symbolic-certificate regression scripts pass.
+Proof scope is exact stored weights interpreted in real arithmetic,
+not a formal proof-assistant or universal floating-point execution proof.

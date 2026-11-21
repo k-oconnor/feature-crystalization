@@ -1,0 +1,1045 @@
+{
+  "plan": {
+    "rule": 150,
+    "configs": [
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 0,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 1,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 2,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 3,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 4,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 5,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 6,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 7,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 8,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 9,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 10,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 11,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 12,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 13,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 14,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 15,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 16,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 17,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 18,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 19,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 20,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 21,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 22,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 23,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 24,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 25,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 26,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 27,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 28,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 29,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 30,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 31,
+        "init": "0.25"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 0,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 1,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 2,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 3,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 4,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 5,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 6,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 7,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 8,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 9,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 10,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 11,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 12,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 13,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 14,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 15,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 16,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 17,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 18,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 19,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 20,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 21,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 22,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 23,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 24,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 25,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 26,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 27,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 28,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 29,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 30,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 31,
+        "init": "0.5"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 0,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 1,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 2,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 3,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 4,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 5,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 6,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 7,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 8,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 9,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 10,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 11,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 12,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 13,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 14,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 15,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 16,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 17,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 18,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 19,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 20,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 21,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 22,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 23,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 24,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 25,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 26,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 27,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 28,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 29,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 30,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 31,
+        "init": "1"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 0,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 1,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 2,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 3,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 4,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 5,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 6,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 7,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 8,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 9,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 10,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 11,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 12,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 13,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 14,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 15,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 16,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 17,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 18,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 19,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 20,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 21,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 22,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 23,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 24,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 25,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 26,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 27,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 28,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 29,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 30,
+        "init": "fan"
+      },
+      {
+        "kind": "logic",
+        "s": 1,
+        "e": 1,
+        "d": 3,
+        "seed": 31,
+        "init": "fan"
+      }
+    ],
+    "parameters": 15,
+    "lr": 0.003,
+    "max_steps": 5000,
+    "batch_size": 128,
+    "loss": "MSE",
+    "seed_schedule": 7191,
+    "success": "3 consecutive train+64x100 perfect evaluations, 250 steps apart; then fixed and fresh million-bit validation",
+    "initialization_note": "Random weights, no labels used in initialization. active_bias sets ReLU hidden biases to +0.1 to avoid initially dead single units."
+  },
+  "completed_steps": 5000,
+  "successful_trials": [
+    124
+  ],
+  "successes": 1,
+  "trials": 128
+}

@@ -1,0 +1,268 @@
+{
+  "configs": [
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 0,
+      "init": "0.25"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 1,
+      "init": "0.25"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 2,
+      "init": "0.25"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 3,
+      "init": "0.25"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 4,
+      "init": "0.25"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 5,
+      "init": "0.25"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 6,
+      "init": "0.25"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 7,
+      "init": "0.25"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 0,
+      "init": "0.5"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 1,
+      "init": "0.5"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 2,
+      "init": "0.5"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 3,
+      "init": "0.5"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 4,
+      "init": "0.5"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 5,
+      "init": "0.5"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 6,
+      "init": "0.5"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 7,
+      "init": "0.5"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 0,
+      "init": "1"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 1,
+      "init": "1"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 2,
+      "init": "1"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 3,
+      "init": "1"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 4,
+      "init": "1"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 5,
+      "init": "1"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 6,
+      "init": "1"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 7,
+      "init": "1"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 0,
+      "init": "fan"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 1,
+      "init": "fan"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 2,
+      "init": "fan"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 3,
+      "init": "fan"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 4,
+      "init": "fan"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 5,
+      "init": "fan"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 6,
+      "init": "fan"
+    },
+    {
+      "kind": "logic",
+      "s": 1,
+      "e": 1,
+      "d": 2,
+      "seed": 7,
+      "init": "fan"
+    }
+  ],
+  "parameters": 11,
+  "lr": 0.003,
+  "max_steps": 5000,
+  "batch_size": 128,
+  "loss": "MSE",
+  "seed_schedule": 7191,
+  "success": "3 consecutive train+64x100 perfect evaluations, 250 steps apart; then fixed and fresh million-bit validation",
+  "initialization_note": "Random weights, no labels used in initialization. active_bias sets ReLU hidden biases to +0.1 to avoid initially dead single units."
+}

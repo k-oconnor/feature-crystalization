@@ -1,0 +1,1019 @@
+[
+  {
+    "label": "Logic seed 0",
+    "summary": {
+      "seed": 0,
+      "coarse_interval": 100,
+      "fine_interval": 10,
+      "final_interval": 1,
+      "first_perfect_train_step": 500,
+      "first_perfect_fixed_long_step": 500,
+      "observed_delay_steps": 0,
+      "measured_sustained_through_step": 800,
+      "fresh_million_bit_confirmation": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 1000000,
+        "sequences": 1000,
+        "bit_accuracy": 1.0,
+        "sequence_accuracy": 1.0,
+        "mse": 0.0589348994140625,
+        "min_margin": 0.0015764236450195312,
+        "worst": {
+          "sequence": 140,
+          "position": 1,
+          "prediction": 0.5015764236450195,
+          "target": 1.0,
+          "neighborhood": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "patterns": [
+          {
+            "pattern": "000",
+            "count": 124222,
+            "errors": 0,
+            "mean_prediction": 0.24031165236665164,
+            "min_prediction": 0.23775707185268402,
+            "max_prediction": 0.45478397607803345
+          },
+          {
+            "pattern": "001",
+            "count": 124955,
+            "errors": 0,
+            "mean_prediction": 0.8343255402370116,
+            "min_prediction": 0.829561173915863,
+            "max_prediction": 1.0
+          },
+          {
+            "pattern": "010",
+            "count": 125760,
+            "errors": 0,
+            "mean_prediction": 0.845548617490508,
+            "min_prediction": 0.7488325238227844,
+            "max_prediction": 1.0
+          },
+          {
+            "pattern": "011",
+            "count": 125031,
+            "errors": 0,
+            "mean_prediction": 1.0,
+            "min_prediction": 1.0,
+            "max_prediction": 1.0
+          },
+          {
+            "pattern": "100",
+            "count": 124953,
+            "errors": 0,
+            "mean_prediction": 0.5039858264605327,
+            "min_prediction": 0.5015764236450195,
+            "max_prediction": 0.5675851106643677
+          },
+          {
+            "pattern": "101",
+            "count": 125338,
+            "errors": 0,
+            "mean_prediction": 0.19533151789747602,
+            "min_prediction": 0.1950206309556961,
+            "max_prediction": 0.19593268632888794
+          },
+          {
+            "pattern": "110",
+            "count": 125031,
+            "errors": 0,
+            "mean_prediction": 0.256558268692158,
+            "min_prediction": 0.25425782799720764,
+            "max_prediction": 0.32063525915145874
+          },
+          {
+            "pattern": "111",
+            "count": 124710,
+            "errors": 0,
+            "mean_prediction": 0.1113379761307808,
+            "min_prediction": 0.10849815607070923,
+            "max_prediction": 0.11392368376255035
+          }
+        ]
+      },
+      "caveat": "Finite-set threshold crossing; not a proof over all sequences or all seeds. Coarse/fine/unit evaluations use fixed data."
+    }
+  },
+  {
+    "label": "MLP seed 0",
+    "summary": {
+      "config": {
+        "seed": 0,
+        "lr": 0.0001,
+        "steps": 2000,
+        "parameters": 100000,
+        "source_data": "runs\\sequence_rule30_v1\\seed0_lr0.0001\\data.pt",
+        "architecture": "Shared bidirectional 33->64->32 ReLU/sigmoid MLP encoder; 65->1429->1 ReLU/sigmoid MLP decoder",
+        "loss": "MSE",
+        "batch_size": 128,
+        "coarse_interval": 100,
+        "fine_interval": 10,
+        "initialization": "PyTorch Linear default; no weight decay",
+        "caveat": "Architecture-matched MLP blocks, not a fixed-length feedforward net or the original paper architecture. Monitored test set is not untouched.",
+        "batch_order": "Seeded torch.randperm after model initialization; architecture-specific RNG consumption means batches are not paired with the logic run."
+      },
+      "coarse_first_sustained_perfect": {
+        "train": 700,
+        "test1000": 700
+      },
+      "final": {
+        "step": 2000,
+        "epoch": 1000.0,
+        "train": {
+          "bit_errors": 0,
+          "sequence_errors": 0,
+          "bits": 2048,
+          "sequences": 256,
+          "bit_accuracy": 1.0,
+          "sequence_accuracy": 1.0,
+          "mse": 0.0014501758269034326,
+          "min_margin": 0.4147596061229706,
+          "worst": {
+            "sequence": 176,
+            "position": 7,
+            "prediction": 0.08524039387702942,
+            "target": 0.0,
+            "neighborhood": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "patterns": [
+            {
+              "pattern": "000",
+              "count": 320,
+              "errors": 0,
+              "mean_prediction": 0.04161874274141155,
+              "min_prediction": 0.028931409120559692,
+              "max_prediction": 0.08524039387702942
+            },
+            {
+              "pattern": "001",
+              "count": 256,
+              "errors": 0,
+              "mean_prediction": 0.9902125271037221,
+              "min_prediction": 0.9865126609802246,
+              "max_prediction": 0.9921783208847046
+            },
+            {
+              "pattern": "010",
+              "count": 320,
+              "errors": 0,
+              "mean_prediction": 0.9612935572862625,
+              "min_prediction": 0.9172263145446777,
+              "max_prediction": 0.9751608967781067
+            },
+            {
+              "pattern": "011",
+              "count": 256,
+              "errors": 0,
+              "mean_prediction": 0.9996513775549829,
+              "min_prediction": 0.999535322189331,
+              "max_prediction": 0.9998452663421631
+            },
+            {
+              "pattern": "100",
+              "count": 256,
+              "errors": 0,
+              "mean_prediction": 0.9437736691907048,
+              "min_prediction": 0.933764636516571,
+              "max_prediction": 0.9481181502342224
+            },
+            {
+              "pattern": "101",
+              "count": 192,
+              "errors": 0,
+              "mean_prediction": 0.012518479251108753,
+              "min_prediction": 0.010867674835026264,
+              "max_prediction": 0.013629467226564884
+            },
+            {
+              "pattern": "110",
+              "count": 256,
+              "errors": 0,
+              "mean_prediction": 0.05395747860893607,
+              "min_prediction": 0.04808926209807396,
+              "max_prediction": 0.06473833322525024
+            },
+            {
+              "pattern": "111",
+              "count": 192,
+              "errors": 0,
+              "mean_prediction": 0.005736743180023041,
+              "min_prediction": 0.0044420636259019375,
+              "max_prediction": 0.006965179927647114
+            }
+          ]
+        },
+        "test1000": {
+          "bit_errors": 0,
+          "sequence_errors": 0,
+          "bits": 1000000,
+          "sequences": 1000,
+          "bit_accuracy": 1.0,
+          "sequence_accuracy": 1.0,
+          "mse": 0.0009134977569580078,
+          "min_margin": 0.4147596061229706,
+          "worst": {
+            "sequence": 33,
+            "position": 999,
+            "prediction": 0.08524039387702942,
+            "target": 0.0,
+            "neighborhood": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "patterns": [
+            {
+              "pattern": "000",
+              "count": 125494,
+              "errors": 0,
+              "mean_prediction": 0.029764728379620967,
+              "min_prediction": 0.02893107756972313,
+              "max_prediction": 0.08524039387702942
+            },
+            {
+              "pattern": "001",
+              "count": 125112,
+              "errors": 0,
+              "mean_prediction": 0.9912385265545068,
+              "min_prediction": 0.9865126609802246,
+              "max_prediction": 0.9921783208847046
+            },
+            {
+              "pattern": "010",
+              "count": 125300,
+              "errors": 0,
+              "mean_prediction": 0.9725656800943665,
+              "min_prediction": 0.9172263145446777,
+              "max_prediction": 0.9751608967781067
+            },
+            {
+              "pattern": "011",
+              "count": 124797,
+              "errors": 0,
+              "mean_prediction": 0.9995989152410584,
+              "min_prediction": 0.999535322189331,
+              "max_prediction": 0.9998452663421631
+            },
+            {
+              "pattern": "100",
+              "count": 125114,
+              "errors": 0,
+              "mean_prediction": 0.9472456687323617,
+              "min_prediction": 0.9337645173072815,
+              "max_prediction": 0.9481181502342224
+            },
+            {
+              "pattern": "101",
+              "count": 124483,
+              "errors": 0,
+              "mean_prediction": 0.012405599144703388,
+              "min_prediction": 0.010867889039218426,
+              "max_prediction": 0.013629474677145481
+            },
+            {
+              "pattern": "110",
+              "count": 124797,
+              "errors": 0,
+              "mean_prediction": 0.05103147076324554,
+              "min_prediction": 0.048089250922203064,
+              "max_prediction": 0.06473833322525024
+            },
+            {
+              "pattern": "111",
+              "count": 124903,
+              "errors": 0,
+              "mean_prediction": 0.005664725464674318,
+              "min_prediction": 0.004442165140062571,
+              "max_prediction": 0.00696592265740037
+            }
+          ]
+        },
+        "seconds": 44.06161451339722
+      },
+      "fine_replay_exact_match": true,
+      "fine_first_sustained_perfect": {
+        "train": 640,
+        "test1000": 640
+      },
+      "fresh_final": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 1000000,
+        "sequences": 1000,
+        "bit_accuracy": 1.0,
+        "sequence_accuracy": 1.0,
+        "mse": 0.0009131624298095703,
+        "min_margin": 0.4147596061229706,
+        "worst": {
+          "sequence": 128,
+          "position": 999,
+          "prediction": 0.08524039387702942,
+          "target": 0.0,
+          "neighborhood": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "patterns": [
+          {
+            "pattern": "000",
+            "count": 124222,
+            "errors": 0,
+            "mean_prediction": 0.029767552422093075,
+            "min_prediction": 0.02893107756972313,
+            "max_prediction": 0.08524039387702942
+          },
+          {
+            "pattern": "001",
+            "count": 124955,
+            "errors": 0,
+            "mean_prediction": 0.9912350013144358,
+            "min_prediction": 0.9865126609802246,
+            "max_prediction": 0.9921783208847046
+          },
+          {
+            "pattern": "010",
+            "count": 125760,
+            "errors": 0,
+            "mean_prediction": 0.9725509852948231,
+            "min_prediction": 0.9172263145446777,
+            "max_prediction": 0.9751608967781067
+          },
+          {
+            "pattern": "011",
+            "count": 125031,
+            "errors": 0,
+            "mean_prediction": 0.9995990210512273,
+            "min_prediction": 0.999535322189331,
+            "max_prediction": 0.9998452663421631
+          },
+          {
+            "pattern": "100",
+            "count": 124953,
+            "errors": 0,
+            "mean_prediction": 0.9472431775343508,
+            "min_prediction": 0.933764636516571,
+            "max_prediction": 0.9481181502342224
+          },
+          {
+            "pattern": "101",
+            "count": 125338,
+            "errors": 0,
+            "mean_prediction": 0.012399394182855478,
+            "min_prediction": 0.010867571458220482,
+            "max_prediction": 0.013629467226564884
+          },
+          {
+            "pattern": "110",
+            "count": 125031,
+            "errors": 0,
+            "mean_prediction": 0.051025860879325244,
+            "min_prediction": 0.04808923974633217,
+            "max_prediction": 0.06473833322525024
+          },
+          {
+            "pattern": "111",
+            "count": 124710,
+            "errors": 0,
+            "mean_prediction": 0.005663776396558754,
+            "min_prediction": 0.004441968630999327,
+            "max_prediction": 0.006964415777474642
+          }
+        ]
+      }
+    }
+  },
+  {
+    "label": "MLP seed 1",
+    "summary": {
+      "config": {
+        "seed": 1,
+        "lr": 0.0001,
+        "steps": 2000,
+        "parameters": 100000,
+        "source_data": "runs\\sequence_rule30_v1\\seed0_lr0.0001\\data.pt",
+        "architecture": "Shared bidirectional 33->64->32 ReLU/sigmoid MLP encoder; 65->1429->1 ReLU/sigmoid MLP decoder",
+        "loss": "MSE",
+        "batch_size": 128,
+        "coarse_interval": 100,
+        "fine_interval": 10,
+        "initialization": "PyTorch Linear default; no weight decay",
+        "caveat": "Architecture-matched MLP blocks, not a fixed-length feedforward net or the original paper architecture. Monitored test set is not untouched.",
+        "batch_order": "Seeded torch.randperm after model initialization; architecture-specific RNG consumption means batches are not paired with the logic run."
+      },
+      "coarse_first_sustained_perfect": {
+        "train": 700,
+        "test1000": 700
+      },
+      "final": {
+        "step": 2000,
+        "epoch": 1000.0,
+        "train": {
+          "bit_errors": 0,
+          "sequence_errors": 0,
+          "bits": 2048,
+          "sequences": 256,
+          "bit_accuracy": 1.0,
+          "sequence_accuracy": 1.0,
+          "mse": 0.001319283852353692,
+          "min_margin": 0.42388811707496643,
+          "worst": {
+            "sequence": 56,
+            "position": 7,
+            "prediction": 0.07611189037561417,
+            "target": 0.0,
+            "neighborhood": [
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "patterns": [
+            {
+              "pattern": "000",
+              "count": 320,
+              "errors": 0,
+              "mean_prediction": 0.041040044714463875,
+              "min_prediction": 0.03038933500647545,
+              "max_prediction": 0.07611189037561417
+            },
+            {
+              "pattern": "001",
+              "count": 256,
+              "errors": 0,
+              "mean_prediction": 0.9903006257954985,
+              "min_prediction": 0.9893423318862915,
+              "max_prediction": 0.9910065531730652
+            },
+            {
+              "pattern": "010",
+              "count": 320,
+              "errors": 0,
+              "mean_prediction": 0.9610656499862671,
+              "min_prediction": 0.926728367805481,
+              "max_prediction": 0.9729211926460266
+            },
+            {
+              "pattern": "011",
+              "count": 256,
+              "errors": 0,
+              "mean_prediction": 0.9992652833461761,
+              "min_prediction": 0.9989571571350098,
+              "max_prediction": 0.9997114539146423
+            },
+            {
+              "pattern": "100",
+              "count": 256,
+              "errors": 0,
+              "mean_prediction": 0.9462382448837161,
+              "min_prediction": 0.9424113631248474,
+              "max_prediction": 0.9487878084182739
+            },
+            {
+              "pattern": "101",
+              "count": 192,
+              "errors": 0,
+              "mean_prediction": 0.012974786872897917,
+              "min_prediction": 0.01232330221682787,
+              "max_prediction": 0.014464938081800938
+            },
+            {
+              "pattern": "110",
+              "count": 256,
+              "errors": 0,
+              "mean_prediction": 0.051591391558758914,
+              "min_prediction": 0.046775929629802704,
+              "max_prediction": 0.055111803114414215
+            },
+            {
+              "pattern": "111",
+              "count": 192,
+              "errors": 0,
+              "mean_prediction": 0.00469096652038085,
+              "min_prediction": 0.004303813446313143,
+              "max_prediction": 0.005783132743090391
+            }
+          ]
+        },
+        "test1000": {
+          "bit_errors": 0,
+          "sequence_errors": 0,
+          "bits": 1000000,
+          "sequences": 1000,
+          "bit_accuracy": 1.0,
+          "sequence_accuracy": 1.0,
+          "mse": 0.0009539214553833008,
+          "min_margin": 0.42388808727264404,
+          "worst": {
+            "sequence": 102,
+            "position": 999,
+            "prediction": 0.07611189782619476,
+            "target": 0.0,
+            "neighborhood": [
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "patterns": [
+            {
+              "pattern": "000",
+              "count": 125494,
+              "errors": 0,
+              "mean_prediction": 0.03275433569779179,
+              "min_prediction": 0.030389342457056046,
+              "max_prediction": 0.07611189782619476
+            },
+            {
+              "pattern": "001",
+              "count": 125112,
+              "errors": 0,
+              "mean_prediction": 0.9909011819151267,
+              "min_prediction": 0.9893423318862915,
+              "max_prediction": 0.9910065531730652
+            },
+            {
+              "pattern": "010",
+              "count": 125300,
+              "errors": 0,
+              "mean_prediction": 0.9684210787219993,
+              "min_prediction": 0.926728367805481,
+              "max_prediction": 0.9729211926460266
+            },
+            {
+              "pattern": "011",
+              "count": 124797,
+              "errors": 0,
+              "mean_prediction": 0.9991618647155424,
+              "min_prediction": 0.9989571571350098,
+              "max_prediction": 0.9997114539146423
+            },
+            {
+              "pattern": "100",
+              "count": 125114,
+              "errors": 0,
+              "mean_prediction": 0.9484449929627131,
+              "min_prediction": 0.9424113631248474,
+              "max_prediction": 0.94878751039505
+            },
+            {
+              "pattern": "101",
+              "count": 124483,
+              "errors": 0,
+              "mean_prediction": 0.012479000751665867,
+              "min_prediction": 0.01232331432402134,
+              "max_prediction": 0.014464938081800938
+            },
+            {
+              "pattern": "110",
+              "count": 124797,
+              "errors": 0,
+              "mean_prediction": 0.051306790642847065,
+              "min_prediction": 0.04677591472864151,
+              "max_prediction": 0.055111803114414215
+            },
+            {
+              "pattern": "111",
+              "count": 124903,
+              "errors": 0,
+              "mean_prediction": 0.004503085988853426,
+              "min_prediction": 0.004303809721022844,
+              "max_prediction": 0.005783135537058115
+            }
+          ]
+        },
+        "seconds": 55.66548538208008
+      },
+      "fine_replay_exact_match": true,
+      "fine_first_sustained_perfect": {
+        "train": 670,
+        "test1000": 670
+      },
+      "fresh_final": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 1000000,
+        "sequences": 1000,
+        "bit_accuracy": 1.0,
+        "sequence_accuracy": 1.0,
+        "mse": 0.0009534740905761718,
+        "min_margin": 0.42388808727264404,
+        "worst": {
+          "sequence": 103,
+          "position": 999,
+          "prediction": 0.07611189782619476,
+          "target": 0.0,
+          "neighborhood": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "patterns": [
+          {
+            "pattern": "000",
+            "count": 124222,
+            "errors": 0,
+            "mean_prediction": 0.032754803424963286,
+            "min_prediction": 0.03038932941854,
+            "max_prediction": 0.07611189782619476
+          },
+          {
+            "pattern": "001",
+            "count": 124955,
+            "errors": 0,
+            "mean_prediction": 0.9909006929885086,
+            "min_prediction": 0.9893423318862915,
+            "max_prediction": 0.9910065531730652
+          },
+          {
+            "pattern": "010",
+            "count": 125760,
+            "errors": 0,
+            "mean_prediction": 0.9684079129476356,
+            "min_prediction": 0.926728367805481,
+            "max_prediction": 0.9729211926460266
+          },
+          {
+            "pattern": "011",
+            "count": 125031,
+            "errors": 0,
+            "mean_prediction": 0.9991620233365918,
+            "min_prediction": 0.9989571571350098,
+            "max_prediction": 0.9997114539146423
+          },
+          {
+            "pattern": "100",
+            "count": 124953,
+            "errors": 0,
+            "mean_prediction": 0.9484454330849975,
+            "min_prediction": 0.9424113631248474,
+            "max_prediction": 0.94878751039505
+          },
+          {
+            "pattern": "101",
+            "count": 125338,
+            "errors": 0,
+            "mean_prediction": 0.012478946126573279,
+            "min_prediction": 0.012323325499892235,
+            "max_prediction": 0.014464938081800938
+          },
+          {
+            "pattern": "110",
+            "count": 125031,
+            "errors": 0,
+            "mean_prediction": 0.05130606726371031,
+            "min_prediction": 0.04677591472864151,
+            "max_prediction": 0.055111803114414215
+          },
+          {
+            "pattern": "111",
+            "count": 124710,
+            "errors": 0,
+            "mean_prediction": 0.0045033255458387725,
+            "min_prediction": 0.004303809721022844,
+            "max_prediction": 0.005783135537058115
+          }
+        ]
+      }
+    }
+  },
+  {
+    "label": "MLP seed 2",
+    "summary": {
+      "config": {
+        "seed": 2,
+        "lr": 0.0001,
+        "steps": 2000,
+        "parameters": 100000,
+        "source_data": "runs\\sequence_rule30_v1\\seed0_lr0.0001\\data.pt",
+        "architecture": "Shared bidirectional 33->64->32 ReLU/sigmoid MLP encoder; 65->1429->1 ReLU/sigmoid MLP decoder",
+        "loss": "MSE",
+        "batch_size": 128,
+        "coarse_interval": 100,
+        "fine_interval": 10,
+        "initialization": "PyTorch Linear default; no weight decay",
+        "caveat": "Architecture-matched MLP blocks, not a fixed-length feedforward net or the original paper architecture. Monitored test set is not untouched.",
+        "batch_order": "Seeded torch.randperm after model initialization; architecture-specific RNG consumption means batches are not paired with the logic run."
+      },
+      "coarse_first_sustained_perfect": {
+        "train": 700,
+        "test1000": 700
+      },
+      "final": {
+        "step": 2000,
+        "epoch": 1000.0,
+        "train": {
+          "bit_errors": 0,
+          "sequence_errors": 0,
+          "bits": 2048,
+          "sequences": 256,
+          "bit_accuracy": 1.0,
+          "sequence_accuracy": 1.0,
+          "mse": 0.0015414714580401778,
+          "min_margin": 0.41670912504196167,
+          "worst": {
+            "sequence": 104,
+            "position": 7,
+            "prediction": 0.08329086005687714,
+            "target": 0.0,
+            "neighborhood": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "patterns": [
+            {
+              "pattern": "000",
+              "count": 320,
+              "errors": 0,
+              "mean_prediction": 0.04502767277881503,
+              "min_prediction": 0.034767910838127136,
+              "max_prediction": 0.08329086005687714
+            },
+            {
+              "pattern": "001",
+              "count": 256,
+              "errors": 0,
+              "mean_prediction": 0.9903500319924206,
+              "min_prediction": 0.9882752895355225,
+              "max_prediction": 0.9914974570274353
+            },
+            {
+              "pattern": "010",
+              "count": 320,
+              "errors": 0,
+              "mean_prediction": 0.9575340745970606,
+              "min_prediction": 0.9192571043968201,
+              "max_prediction": 0.9683019518852234
+            },
+            {
+              "pattern": "011",
+              "count": 256,
+              "errors": 0,
+              "mean_prediction": 0.9994106693193316,
+              "min_prediction": 0.999299168586731,
+              "max_prediction": 0.9996799230575562
+            },
+            {
+              "pattern": "100",
+              "count": 256,
+              "errors": 0,
+              "mean_prediction": 0.9423478981480002,
+              "min_prediction": 0.9349796772003174,
+              "max_prediction": 0.9456889629364014
+            },
+            {
+              "pattern": "101",
+              "count": 192,
+              "errors": 0,
+              "mean_prediction": 0.012789379300860068,
+              "min_prediction": 0.012365089729428291,
+              "max_prediction": 0.013042569160461426
+            },
+            {
+              "pattern": "110",
+              "count": 256,
+              "errors": 0,
+              "mean_prediction": 0.055278366678976454,
+              "min_prediction": 0.05140410363674164,
+              "max_prediction": 0.06262406706809998
+            },
+            {
+              "pattern": "111",
+              "count": 192,
+              "errors": 0,
+              "mean_prediction": 0.004914164434012491,
+              "min_prediction": 0.004485507030040026,
+              "max_prediction": 0.00505978474393487
+            }
+          ]
+        },
+        "test1000": {
+          "bit_errors": 0,
+          "sequence_errors": 0,
+          "bits": 1000000,
+          "sequences": 1000,
+          "bit_accuracy": 1.0,
+          "sequence_accuracy": 1.0,
+          "mse": 0.0010621924667358399,
+          "min_margin": 0.41670912504196167,
+          "worst": {
+            "sequence": 93,
+            "position": 999,
+            "prediction": 0.08329088240861893,
+            "target": 0.0,
+            "neighborhood": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "patterns": [
+            {
+              "pattern": "000",
+              "count": 125494,
+              "errors": 0,
+              "mean_prediction": 0.03534441001410251,
+              "min_prediction": 0.034767910838127136,
+              "max_prediction": 0.08329088240861893
+            },
+            {
+              "pattern": "001",
+              "count": 125112,
+              "errors": 0,
+              "mean_prediction": 0.990960908573819,
+              "min_prediction": 0.9882752895355225,
+              "max_prediction": 0.9914974570274353
+            },
+            {
+              "pattern": "010",
+              "count": 125300,
+              "errors": 0,
+              "mean_prediction": 0.9668136443439143,
+              "min_prediction": 0.9192569851875305,
+              "max_prediction": 0.9683019518852234
+            },
+            {
+              "pattern": "011",
+              "count": 124797,
+              "errors": 0,
+              "mean_prediction": 0.9993259228348471,
+              "min_prediction": 0.999299168586731,
+              "max_prediction": 0.9996799230575562
+            },
+            {
+              "pattern": "100",
+              "count": 125114,
+              "errors": 0,
+              "mean_prediction": 0.9453719114034623,
+              "min_prediction": 0.9349796772003174,
+              "max_prediction": 0.9456896781921387
+            },
+            {
+              "pattern": "101",
+              "count": 124483,
+              "errors": 0,
+              "mean_prediction": 0.012970433797172174,
+              "min_prediction": 0.012365083210170269,
+              "max_prediction": 0.013042875565588474
+            },
+            {
+              "pattern": "110",
+              "count": 124797,
+              "errors": 0,
+              "mean_prediction": 0.053600859070314345,
+              "min_prediction": 0.05140409618616104,
+              "max_prediction": 0.06262408196926117
+            },
+            {
+              "pattern": "111",
+              "count": 124903,
+              "errors": 0,
+              "mean_prediction": 0.005004237125488285,
+              "min_prediction": 0.00448550283908844,
+              "max_prediction": 0.005059789400547743
+            }
+          ]
+        },
+        "seconds": 56.03928518295288
+      },
+      "fine_replay_exact_match": true,
+      "fine_first_sustained_perfect": {
+        "train": 640,
+        "test1000": 640
+      },
+      "fresh_final": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 1000000,
+        "sequences": 1000,
+        "bit_accuracy": 1.0,
+        "sequence_accuracy": 1.0,
+        "mse": 0.001061584800720215,
+        "min_margin": 0.41670912504196167,
+        "worst": {
+          "sequence": 784,
+          "position": 999,
+          "prediction": 0.08329088240861893,
+          "target": 0.0,
+          "neighborhood": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "patterns": [
+          {
+            "pattern": "000",
+            "count": 124222,
+            "errors": 0,
+            "mean_prediction": 0.03534530935043788,
+            "min_prediction": 0.03476790338754654,
+            "max_prediction": 0.08329088240861893
+          },
+          {
+            "pattern": "001",
+            "count": 124955,
+            "errors": 0,
+            "mean_prediction": 0.9909607629840683,
+            "min_prediction": 0.9882752895355225,
+            "max_prediction": 0.9914974570274353
+          },
+          {
+            "pattern": "010",
+            "count": 125760,
+            "errors": 0,
+            "mean_prediction": 0.9667997572035469,
+            "min_prediction": 0.9192569851875305,
+            "max_prediction": 0.9683019518852234
+          },
+          {
+            "pattern": "011",
+            "count": 125031,
+            "errors": 0,
+            "mean_prediction": 0.9993260102347508,
+            "min_prediction": 0.999299168586731,
+            "max_prediction": 0.9996799230575562
+          },
+          {
+            "pattern": "100",
+            "count": 124953,
+            "errors": 0,
+            "mean_prediction": 0.9453730245663571,
+            "min_prediction": 0.9349796772003174,
+            "max_prediction": 0.9456896781921387
+          },
+          {
+            "pattern": "101",
+            "count": 125338,
+            "errors": 0,
+            "mean_prediction": 0.01297042996673937,
+            "min_prediction": 0.012365083210170269,
+            "max_prediction": 0.013042875565588474
+          },
+          {
+            "pattern": "110",
+            "count": 125031,
+            "errors": 0,
+            "mean_prediction": 0.05359884349132169,
+            "min_prediction": 0.05140410363674164,
+            "max_prediction": 0.06262408196926117
+          },
+          {
+            "pattern": "111",
+            "count": 124710,
+            "errors": 0,
+            "mean_prediction": 0.005004205801063826,
+            "min_prediction": 0.00448550283908844,
+            "max_prediction": 0.00505978474393487
+          }
+        ]
+      }
+    }
+  }
+]

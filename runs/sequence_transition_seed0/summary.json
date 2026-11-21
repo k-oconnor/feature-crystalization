@@ -1,0 +1,102 @@
+{
+  "seed": 0,
+  "coarse_interval": 100,
+  "fine_interval": 10,
+  "final_interval": 1,
+  "first_perfect_train_step": 500,
+  "first_perfect_fixed_long_step": 500,
+  "observed_delay_steps": 0,
+  "measured_sustained_through_step": 800,
+  "fresh_million_bit_confirmation": {
+    "bit_errors": 0,
+    "sequence_errors": 0,
+    "bits": 1000000,
+    "sequences": 1000,
+    "bit_accuracy": 1.0,
+    "sequence_accuracy": 1.0,
+    "mse": 0.0589348994140625,
+    "min_margin": 0.0015764236450195312,
+    "worst": {
+      "sequence": 140,
+      "position": 1,
+      "prediction": 0.5015764236450195,
+      "target": 1.0,
+      "neighborhood": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "patterns": [
+      {
+        "pattern": "000",
+        "count": 124222,
+        "errors": 0,
+        "mean_prediction": 0.24031165236665164,
+        "min_prediction": 0.23775707185268402,
+        "max_prediction": 0.45478397607803345
+      },
+      {
+        "pattern": "001",
+        "count": 124955,
+        "errors": 0,
+        "mean_prediction": 0.8343255402370116,
+        "min_prediction": 0.829561173915863,
+        "max_prediction": 1.0
+      },
+      {
+        "pattern": "010",
+        "count": 125760,
+        "errors": 0,
+        "mean_prediction": 0.845548617490508,
+        "min_prediction": 0.7488325238227844,
+        "max_prediction": 1.0
+      },
+      {
+        "pattern": "011",
+        "count": 125031,
+        "errors": 0,
+        "mean_prediction": 1.0,
+        "min_prediction": 1.0,
+        "max_prediction": 1.0
+      },
+      {
+        "pattern": "100",
+        "count": 124953,
+        "errors": 0,
+        "mean_prediction": 0.5039858264605327,
+        "min_prediction": 0.5015764236450195,
+        "max_prediction": 0.5675851106643677
+      },
+      {
+        "pattern": "101",
+        "count": 125338,
+        "errors": 0,
+        "mean_prediction": 0.19533151789747602,
+        "min_prediction": 0.1950206309556961,
+        "max_prediction": 0.19593268632888794
+      },
+      {
+        "pattern": "110",
+        "count": 125031,
+        "errors": 0,
+        "mean_prediction": 0.256558268692158,
+        "min_prediction": 0.25425782799720764,
+        "max_prediction": 0.32063525915145874
+      },
+      {
+        "pattern": "111",
+        "count": 124710,
+        "errors": 0,
+        "mean_prediction": 0.1113379761307808,
+        "min_prediction": 0.10849815607070923,
+        "max_prediction": 0.11392368376255035
+      }
+    ]
+  },
+  "caveat": "Finite-set threshold crossing; not a proof over all sequences or all seeds. Coarse/fine/unit evaluations use fixed data."
+}

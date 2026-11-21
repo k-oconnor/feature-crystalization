@@ -1,0 +1,70 @@
+Rule30 weight-space exploration, 2026-11-20
+
+Selected successful minimum-size logic run: 11 parameters, seed8,
+positive head initialization, clause scale.25, Adam.003, MSE, all256
+length8 strings. Every optimizer update from0 through2000 is frozen in
+trajectory.pt. Every update is evaluated on train, fixed64x100 screen,
+and an exact-rational interval correctness bound for arbitrary lengths.
+This independent single-model replay differs from the original batched
+checkpoint at1250 by at most1.1921e-7 per weight; it is a numerically
+matching replay, not a bitwise-identical recovery of that trajectory.
+
+Three distinct events
+1. At step279 the encoder maps the incoming bit to exactly0 or1 for any
+   preceding state in[0,1]. At278 its zero-bit range is[0,.001496].
+   Neighborhood representation is therefore already exact well before
+   the final classification transition.
+2. At509 the only wrong interior neighborhood is100. Its clause values
+   are[1,0], so its output is precisely decoder.head_A=.4997624456882477.
+   At510 this weight becomes.5008067488670349. All training errors fall
+   from256 to0, fixed-screen errors798 to0, and the exact certified
+   all-length decision margin crosses from-.00023755 to+.00080675.
+   Changing only this weight in509 produces a certified correct model;
+   reverting only this weight in510 makes the model incorrect. None of
+   the other ten individual update substitutions fixes509.
+   This is a causal intervention on frozen models, not a retraining claim.
+3. Subsequent optimization builds a large margin: .47779 at750,
+   .4998416 at1250, .4999987 at2000. The circuit is already threshold-
+   equivalent to Rule30 at510, but its soft clauses continue changing.
+   Smooth MSE at509/510 is .0717651/.0716164; the error count jumps.
+
+Weight geometry
+The first two raw-weight principal components explain98.9801% of this
+trajectory's variance. They are a descriptive projection, not proof of
+a two-dimensional solution manifold or intrinsic dimension.
+before_during_after.png shows the same two orthonormal directions around
+steps400/510/1250, with shared scales for training errors and MSE.
+weight_space.png also shows weights, margins, trajectory and perturbations.
+The local slice evolves from mostly incorrect predictions to a broader
+region of perfect classifications. Training loss is not constant there.
+
+Robustness: fixed128 isotropic random directions in11-dimensional raw
+weight coordinates, tested at12 absolute L2 radii. At radius.1873817,
+41/128 perturbations of step510 are certified correct; at1250 and2000,
+128/128 are certified. At radius.00979285, corresponding counts are
+78/128 versus128/128. These are sampled fractions, not a proven ball
+radius. Certificate failure is inconclusive unless an actual error is
+observed. The perturbation data also retain exhaustive train accuracy.
+
+Original99,992-parameter model
+Its499->500 step has L2 displacement.01355859, or.11313% of its weight
+norm, similar to adjacent updates. The largest individual change is
+.000422744. The existing million-bit test transitions68errors->0.
+These data support an ordinary-sized parameter update crossing decision
+thresholds; this large-model analysis does not identify one decisive
+weight or establish a universal symbolic certificate.
+
+Limitations
+One selected successful initialization, not reliability across seeds.
+Geometry depends on raw parameterization. Exact rational interval proofs
+interpret stored weights in real arithmetic, not every floating-point
+implementation. Perfect accuracy emerges with perfect training in this
+run; these observations do not establish delayed grokking.
+
+Reproduction
+python explore_rule30_weights.py
+python inspect_rule30_large_weights.py
+python rule30_weight_mechanism.py
+python test_rule30_weight_space.py
+Sources: analysis.json, mechanism.json, original_large_model.json,
+trajectory.pt, frozen checkpoints and PNG/PDF scientific figures here.

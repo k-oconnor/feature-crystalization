@@ -1,0 +1,81 @@
+Minimum learned networks for the Rule-30 sequence task
+
+Result: 11 trainable parameters for logic, 16 for MLP.
+Both were trained from random weights, without initializing the target circuit.
+The result is minimal within the dense, scalar-or-larger-state, shared bidirectional
+encoder/decoder families tested here. It is not a universal lower bound over all
+possible programs, sparse parameterizations, fixed weights, or architectures.
+
+Each minimum has one recurrent state coordinate, one encoder hidden unit/clause,
+and two decoder hidden units/clauses. Original models had 99,992/100,000 parameters.
+The MLP now accepts configurable widths while preserving its original defaults.
+
+Lower bound within these families
+Let s be state width, e encoder hidden width, d decoder hidden width, all positive.
+Logic parameter count: e(2s+1)+d(2s+2).
+MLP count, including biases: e(2s+2)+d(2s+3)+s+1.
+A single decoder unit is monotone in the current bit, with one fixed direction,
+because its left/right contexts exclude that bit. Rule 30 requires increasing
+dependence for left=0/right=0 (000->0,010->1) and decreasing dependence for
+left=1/right=0 (100->1,110->0). Thus d=1 cannot solve the task for either family,
+regardless of encoder width. With s>=1, e>=1, d>=2 the minima are 11 and 16.
+The trained, validated examples attain both bounds.
+
+Learned logic circuit
+Frozen checkpoint: certified_logic.pt (random seed 8, positive head initialization,
+clause scale 0.25), validated at update 1250. Its encoder maps bit 0 to state 0 and
+bit 1 to state 1 for EVERY prior state in [0,1]. The learned decoder is very close to:
+  A = clip(L-C-R, 0, 1)
+  B = clip((C+R)/2-L, 0, 1)
+  output = clip(A+2B, 0, 1)
+For binary inputs, this is exactly L XOR (C OR R). B is a weighted soft clause;
+it need not correspond to a single hard Boolean conjunction.
+These displayed rounded equations explain the circuit. Validation uses unrounded
+learned weights, stored in certificates.json. Their certified classification margin
+is about 0.49984. The initial hand-built capacity witnesses are separate from all
+random-start training runs.
+
+Learned MLP circuit
+Frozen checkpoint: certified_mlp.pt (default PyTorch initialization, seed 6),
+validated at update 1250. Encoder output for bit 0 is about 0.031983; for bit 1
+it lies in [0.9908631,0.9908660] for any prior state in [0,1]. Two ReLU decoder
+units separate the eight interior neighborhoods, including all boundary cases.
+Minimum classification margin from the interval calculation is about 0.33248.
+
+Validation and scope
+For each frozen minimum, bound the encoder with the old state anywhere in [0,1].
+Propagate these bounds through all 18 cases: left absent/0/1, center 0/1,
+right absent/0/1. Each output interval is strictly on the correct side of 0.5.
+Since the recurrent state remains in [0,1], this provides a length-independent
+correctness argument, including zero boundaries and length one. Calculations use
+float64 with a 1e-6 separation guard, not a formally verified outward-rounded
+interval arithmetic package. Margins are much larger than numerical rounding.
+Separate float32 checks enumerate all strings at lengths 1 through 12, then use
+a reserved million-bit sample (seed 20261120) not used by the search. All pass.
+
+Optimization protocol and limitations
+Same exhaustive 256 length-8 examples, batch 128, MSE, Adam, no regularization.
+Learning rate 0.003 for small models; unlike the large-model comparison's 0.0001.
+Trials use a shared independent seeded shuffle schedule. Vectorized gradients
+and Adam updates were checked against independent models. Each success requires
+three consecutive checks 250 updates apart on training and 64 length-100 sequences,
+followed by fixed and fresh million-bit validations. Saved successful checkpoints
+remain available even if optimization later changes the model. Runs last 5000
+updates; failure within that budget does not prove inability to learn eventually.
+Initialization grids/seeds are reused across variants, so pooled trials are not
+independent seed draws from one distribution. Search rates are descriptive.
+
+Success rates by initialization are in search_summary.json and minimum_networks.png.
+Tiny models are not reliable on every random start. In particular, 11-parameter
+logic with signed heads solved 0/32 initial trials, whereas positive head starts
+solve multiple seeds. This changes initialization, not learned connectivity or
+architecture. No prune/grow, MIC, labels in initialization, or hand-wired training.
+
+Reproduction
+  python minimal_sequence_capacity.py
+  python search_minimal_sequence.py --kind logic --inits positive0.25,positive0.5,positive1 --seeds 32 --out runs/minimal_sequence/new_logic
+  python search_minimal_sequence.py --kind mlp --inits default,active_bias --out runs/minimal_sequence/new_mlp
+Use the workspace venv interpreter. Existing output directories are protected;
+--resume restores optimizer and shuffle state for longer budgets.
+certify_minimal_sequence.py reads saved winners from the original named folders.
+summarize_minimal_sequence.py exports the completed search results and figure.

@@ -1,0 +1,19 @@
+# Local environments, credentials, and downloaded dependencies
+venv/
+.venv/
+.tools/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+ext/
+.chart-data-*/
+node_modules/
+
+# Research output is opt-in: selected evidence is added explicitly.
+runs/
+presentation/.build/
+presentation/output/
+*.log
+.DS_Store

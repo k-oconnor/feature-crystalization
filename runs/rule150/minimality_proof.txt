@@ -1,0 +1,62 @@
+Rule 150: minimum sizes in the tested recurrent architecture families
+
+Claim: at least three decoder hidden units are necessary. With positive
+integer state and encoder widths, the resulting family minima are 15
+parameters for SequenceLogic and 21 for SequenceMLP. These are capacity
+claims; the supplied MLP witness is constructed, not learned.
+
+Reduction. Fix all surrounding bits and vary one interior triple L,C,R.
+The left context depends on L but not C or R; the right context depends
+on R but not L or C. Restricted to these binary choices, every decoder
+affine form is affine in L,C,R, even when recurrent states have many
+coordinates. Thus a width-two decoder would classify three-bit parity
+with a thresholded sum of two ReLUs.
+
+For the logic model, an AND clause is clip(1 - sum of nonnegative
+penalties, 0, 1). All its inputs lie in [0,1], so its preactivation is
+already at most one and it equals a ReLU. The signed OR head is an
+affine combination of these clauses followed by clipping. Thresholding
+at one half commutes with that final clipping. The general ReLU lower
+bound therefore also applies to this more restricted family.
+
+Lower bound. Absorb nonzero output magnitudes into the affine inputs
+using positive homogeneity. A width-two decision function has form
+f = s1 ReLU(a) + s2 ReLU(b) + c, with s1,s2 in {-1,+1}.
+If both signs are positive, its negative region is an intersection of
+at most three halfspaces: a+c<0, b+c<0, a+b+c<0 (c<0 is necessary).
+This follows from ReLU(a)+ReLU(b)=max(0,a,b,a+b).
+If both signs are negative, use the same argument for the positive
+region. For mixed signs write f=ReLU(a)-ReLU(b)+c. When c>=0, the
+negative region is b>c AND b>a+c. When c<0, the positive region is
+a>=-c AND a-b>=-c. Zero output coefficients only reduce complexity.
+
+Either parity class has four vertices of the three-dimensional cube.
+Every pair in one class differs in two coordinates, and its midpoint
+is also the midpoint of a pair in the other class. A halfspace that
+contains all four vertices of one class can therefore exclude at most
+one vertex of the other class: excluding two contradicts the midpoint
+identity and linearity. At least four halfspaces are needed to isolate
+either parity class. The regions above use at most three, contradiction.
+Classification ties cause no loophole: on this finite cube, perturb the
+output bias positively by less than the smallest negative-class margin
+to obtain strict separation without changing any predictions.
+
+Upper bounds. rule150_capacity.py supplies exactly certified width-three
+witnesses. For logic use an exact previous-bit encoder and t=L+C+R:
+h0=t/3, h1=ReLU((t-1)/2), h2=ReLU(t-2),
+y=.4*h0+.4*(1-h1)+.2*h2.
+At t=0,1,2,3 the ideal values are .4,8/15,7/15,.6. Stored floating-point
+weights, interpreted as exact dyadic rationals, are separately certified.
+The MLP uses three hinges at t=0,1,2 and a sigmoid output; its encoder
+approximates previous-bit memory with sufficiently separated intervals.
+
+Parameter counts for state width s, encoder width e, decoder width d:
+logic: e(2s+1)+d(2s+2); MLP: e(2s+2)+d(2s+3)+s+1.
+For s,e>=1 and d>=3 these are at least 15 and 21, attained by the
+constructed witnesses. The learned 15-parameter logic checkpoint also
+attains the logic minimum. This is not a claim about all circuit bases,
+arbitrary neural architectures, or minimum description length.
+
+Certification scope: real arithmetic on exact stored weights, all finite
+nonempty binary sequences with zero boundaries. Not a proof-assistant
+formalization or a universal floating-point execution guarantee.

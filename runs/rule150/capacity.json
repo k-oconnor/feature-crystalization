@@ -1,0 +1,776 @@
+[
+  {
+    "rule": 150,
+    "kind": "logic",
+    "checkpoint": "runs\\rule150\\capacity_logic.pt",
+    "sha256": "64beae365d1c743c0873bc8d23abe9009ded15acadbf407d29f868279b14bb0b",
+    "parameters": 15,
+    "weights": {
+      "encoder.clause_weights": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "encoder.head_weights": [
+        [
+          "1"
+        ]
+      ],
+      "decoder.clause_weights": [
+        [
+          "11184811/33554432",
+          "1/2",
+          "1"
+        ],
+        [
+          "11184811/33554432",
+          "1/2",
+          "1"
+        ],
+        [
+          "11184811/33554432",
+          "1/2",
+          "1"
+        ]
+      ],
+      "decoder.head_weights": [
+        [
+          "13421773/33554432"
+        ],
+        [
+          "-13421773/33554432"
+        ],
+        [
+          "13421773/67108864"
+        ]
+      ]
+    },
+    "encoder_ranges": {
+      "0": [
+        "0",
+        "0"
+      ],
+      "1": [
+        "1",
+        "1"
+      ]
+    },
+    "cases": [
+      {
+        "left": null,
+        "center": 0,
+        "right": null,
+        "lower": "-3355443/33554432",
+        "upper": "-3355443/33554432",
+        "bit": 0,
+        "lower_display": -0.09999999403953552,
+        "upper_display": -0.09999999403953552
+      },
+      {
+        "left": null,
+        "center": 0,
+        "right": 0,
+        "lower": "-3355443/33554432",
+        "upper": "-3355443/33554432",
+        "bit": 0,
+        "lower_display": -0.09999999403953552,
+        "upper_display": -0.09999999403953552
+      },
+      {
+        "left": null,
+        "center": 0,
+        "right": 1,
+        "lower": "18764998447377/562949953421312",
+        "upper": "18764998447377/562949953421312",
+        "bit": 1,
+        "lower_display": 0.033333333333333215,
+        "upper_display": 0.033333333333333215
+      },
+      {
+        "left": null,
+        "center": 1,
+        "right": null,
+        "lower": "18764998447377/562949953421312",
+        "upper": "18764998447377/562949953421312",
+        "bit": 1,
+        "lower_display": 0.033333333333333215,
+        "upper_display": 0.033333333333333215
+      },
+      {
+        "left": null,
+        "center": 1,
+        "right": 0,
+        "lower": "18764998447377/562949953421312",
+        "upper": "18764998447377/562949953421312",
+        "bit": 1,
+        "lower_display": 0.033333333333333215,
+        "upper_display": 0.033333333333333215
+      },
+      {
+        "left": null,
+        "center": 1,
+        "right": 1,
+        "lower": "-37529993539311/1125899906842624",
+        "upper": "-37529993539311/1125899906842624",
+        "bit": 0,
+        "lower_display": -0.033333330353101154,
+        "upper_display": -0.033333330353101154
+      },
+      {
+        "left": 0,
+        "center": 0,
+        "right": null,
+        "lower": "-3355443/33554432",
+        "upper": "-3355443/33554432",
+        "bit": 0,
+        "lower_display": -0.09999999403953552,
+        "upper_display": -0.09999999403953552
+      },
+      {
+        "left": 0,
+        "center": 0,
+        "right": 0,
+        "lower": "-3355443/33554432",
+        "upper": "-3355443/33554432",
+        "bit": 0,
+        "lower_display": -0.09999999403953552,
+        "upper_display": -0.09999999403953552
+      },
+      {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "lower": "18764998447377/562949953421312",
+        "upper": "18764998447377/562949953421312",
+        "bit": 1,
+        "lower_display": 0.033333333333333215,
+        "upper_display": 0.033333333333333215
+      },
+      {
+        "left": 0,
+        "center": 1,
+        "right": null,
+        "lower": "18764998447377/562949953421312",
+        "upper": "18764998447377/562949953421312",
+        "bit": 1,
+        "lower_display": 0.033333333333333215,
+        "upper_display": 0.033333333333333215
+      },
+      {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "lower": "18764998447377/562949953421312",
+        "upper": "18764998447377/562949953421312",
+        "bit": 1,
+        "lower_display": 0.033333333333333215,
+        "upper_display": 0.033333333333333215
+      },
+      {
+        "left": 0,
+        "center": 1,
+        "right": 1,
+        "lower": "-37529993539311/1125899906842624",
+        "upper": "-37529993539311/1125899906842624",
+        "bit": 0,
+        "lower_display": -0.033333330353101154,
+        "upper_display": -0.033333330353101154
+      },
+      {
+        "left": 1,
+        "center": 0,
+        "right": null,
+        "lower": "18764998447377/562949953421312",
+        "upper": "18764998447377/562949953421312",
+        "bit": 1,
+        "lower_display": 0.033333333333333215,
+        "upper_display": 0.033333333333333215
+      },
+      {
+        "left": 1,
+        "center": 0,
+        "right": 0,
+        "lower": "18764998447377/562949953421312",
+        "upper": "18764998447377/562949953421312",
+        "bit": 1,
+        "lower_display": 0.033333333333333215,
+        "upper_display": 0.033333333333333215
+      },
+      {
+        "left": 1,
+        "center": 0,
+        "right": 1,
+        "lower": "-37529993539311/1125899906842624",
+        "upper": "-37529993539311/1125899906842624",
+        "bit": 0,
+        "lower_display": -0.033333330353101154,
+        "upper_display": -0.033333330353101154
+      },
+      {
+        "left": 1,
+        "center": 1,
+        "right": null,
+        "lower": "-37529993539311/1125899906842624",
+        "upper": "-37529993539311/1125899906842624",
+        "bit": 0,
+        "lower_display": -0.033333330353101154,
+        "upper_display": -0.033333330353101154
+      },
+      {
+        "left": 1,
+        "center": 1,
+        "right": 0,
+        "lower": "-37529993539311/1125899906842624",
+        "upper": "-37529993539311/1125899906842624",
+        "bit": 0,
+        "lower_display": -0.033333330353101154,
+        "upper_display": -0.033333330353101154
+      },
+      {
+        "left": 1,
+        "center": 1,
+        "right": 1,
+        "lower": "6710887/67108864",
+        "upper": "6710887/67108864",
+        "bit": 1,
+        "lower_display": 0.10000000894069672,
+        "upper_display": 0.10000000894069672
+      }
+    ],
+    "decision_quantity": "output minus 1/2",
+    "truth_table": [
+      {
+        "inputs": [
+          0,
+          0,
+          0
+        ],
+        "output": 0
+      },
+      {
+        "inputs": [
+          0,
+          0,
+          1
+        ],
+        "output": 1
+      },
+      {
+        "inputs": [
+          0,
+          1,
+          0
+        ],
+        "output": 1
+      },
+      {
+        "inputs": [
+          0,
+          1,
+          1
+        ],
+        "output": 0
+      },
+      {
+        "inputs": [
+          1,
+          0,
+          0
+        ],
+        "output": 1
+      },
+      {
+        "inputs": [
+          1,
+          0,
+          1
+        ],
+        "output": 0
+      },
+      {
+        "inputs": [
+          1,
+          1,
+          0
+        ],
+        "output": 0
+      },
+      {
+        "inputs": [
+          1,
+          1,
+          1
+        ],
+        "output": 1
+      }
+    ],
+    "positive_minterms": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "extracted_dnf": "(C & L & R) | (C & ~L & ~R) | (L & ~C & ~R) | (R & ~C & ~L)",
+    "factored_rule": "C ^ L ^ R",
+    "essential_variables": [
+      {
+        "variable": "L",
+        "witness": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "variable": "C",
+        "witness": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "variable": "R",
+        "witness": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "exact_certificate": true,
+    "proof_scope": "Real-arithmetic network with exact stored dyadic weights, arbitrary finite nonempty binary sequences, zero initial states and zero boundaries. Not a floating-point implementation proof or proof-assistant formalization.",
+    "source": "Hand constructed; NOT learned"
+  },
+  {
+    "rule": 150,
+    "kind": "mlp",
+    "checkpoint": "runs\\rule150\\capacity_mlp.pt",
+    "sha256": "1df79129c4c387d34cc4293b56bd43d00a09b99ffa8254addb0be6123a277747",
+    "parameters": 21,
+    "weights": {
+      "encoder.hidden.weight": [
+        [
+          "1",
+          "0"
+        ]
+      ],
+      "encoder.hidden.bias": [
+        "0"
+      ],
+      "encoder.output.weight": [
+        [
+          "20"
+        ]
+      ],
+      "encoder.output.bias": [
+        "-10"
+      ],
+      "decoder.hidden.weight": [
+        [
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1",
+          "1"
+        ]
+      ],
+      "decoder.hidden.bias": [
+        "0",
+        "-1",
+        "-2"
+      ],
+      "decoder.output.weight": [
+        [
+          "20",
+          "-40",
+          "40"
+        ]
+      ],
+      "decoder.output.bias": [
+        "-10"
+      ]
+    },
+    "encoder_ranges": {
+      "0": [
+        "9/200000",
+        "23/500000"
+      ],
+      "1": [
+        "499977/500000",
+        "199991/200000"
+      ]
+    },
+    "cases": [
+      {
+        "left": null,
+        "center": 0,
+        "right": null,
+        "lower": "-10",
+        "upper": "-10",
+        "bit": 0,
+        "lower_display": -10.0,
+        "upper_display": -10.0
+      },
+      {
+        "left": null,
+        "center": 0,
+        "right": 0,
+        "lower": "-99991/10000",
+        "upper": "-249977/25000",
+        "bit": 0,
+        "lower_display": -9.9991,
+        "upper_display": -9.99908
+      },
+      {
+        "left": null,
+        "center": 0,
+        "right": 1,
+        "lower": "249977/25000",
+        "upper": "99991/10000",
+        "bit": 1,
+        "lower_display": 9.99908,
+        "upper_display": 9.9991
+      },
+      {
+        "left": null,
+        "center": 1,
+        "right": null,
+        "lower": "10",
+        "upper": "10",
+        "bit": 1,
+        "lower_display": 10.0,
+        "upper_display": 10.0
+      },
+      {
+        "left": null,
+        "center": 1,
+        "right": 0,
+        "lower": "499953/50000",
+        "upper": "124989/12500",
+        "bit": 1,
+        "lower_display": 9.99906,
+        "upper_display": 9.99912
+      },
+      {
+        "left": null,
+        "center": 1,
+        "right": 1,
+        "lower": "-124989/12500",
+        "upper": "-499953/50000",
+        "bit": 0,
+        "lower_display": -9.99912,
+        "upper_display": -9.99906
+      },
+      {
+        "left": 0,
+        "center": 0,
+        "right": null,
+        "lower": "-99991/10000",
+        "upper": "-249977/25000",
+        "bit": 0,
+        "lower_display": -9.9991,
+        "upper_display": -9.99908
+      },
+      {
+        "left": 0,
+        "center": 0,
+        "right": 0,
+        "lower": "-49991/5000",
+        "upper": "-124977/12500",
+        "bit": 0,
+        "lower_display": -9.9982,
+        "upper_display": -9.99816
+      },
+      {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "lower": "499997/50000",
+        "upper": "500001/50000",
+        "bit": 1,
+        "lower_display": 9.99994,
+        "upper_display": 10.00002
+      },
+      {
+        "left": 0,
+        "center": 1,
+        "right": null,
+        "lower": "499953/50000",
+        "upper": "124989/12500",
+        "bit": 1,
+        "lower_display": 9.99906,
+        "upper_display": 9.99912
+      },
+      {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "lower": "249953/25000",
+        "upper": "62489/6250",
+        "bit": 1,
+        "lower_display": 9.99812,
+        "upper_display": 9.99824
+      },
+      {
+        "left": 0,
+        "center": 1,
+        "right": 1,
+        "lower": "-500003/50000",
+        "upper": "-99999/10000",
+        "bit": 0,
+        "lower_display": -10.00006,
+        "upper_display": -9.9999
+      },
+      {
+        "left": 1,
+        "center": 0,
+        "right": null,
+        "lower": "249977/25000",
+        "upper": "99991/10000",
+        "bit": 1,
+        "lower_display": 9.99908,
+        "upper_display": 9.9991
+      },
+      {
+        "left": 1,
+        "center": 0,
+        "right": 0,
+        "lower": "499997/50000",
+        "upper": "500001/50000",
+        "bit": 1,
+        "lower_display": 9.99994,
+        "upper_display": 10.00002
+      },
+      {
+        "left": 1,
+        "center": 0,
+        "right": 1,
+        "lower": "-62489/6250",
+        "upper": "-249953/25000",
+        "bit": 0,
+        "lower_display": -9.99824,
+        "upper_display": -9.99812
+      },
+      {
+        "left": 1,
+        "center": 1,
+        "right": null,
+        "lower": "-124989/12500",
+        "upper": "-499953/50000",
+        "bit": 0,
+        "lower_display": -9.99912,
+        "upper_display": -9.99906
+      },
+      {
+        "left": 1,
+        "center": 1,
+        "right": 0,
+        "lower": "-500003/50000",
+        "upper": "-99999/10000",
+        "bit": 0,
+        "lower_display": -10.00006,
+        "upper_display": -9.9999
+      },
+      {
+        "left": 1,
+        "center": 1,
+        "right": 1,
+        "lower": "31244/3125",
+        "upper": "249957/25000",
+        "bit": 1,
+        "lower_display": 9.99808,
+        "upper_display": 9.99828
+      }
+    ],
+    "decision_quantity": "decoder logit",
+    "truth_table": [
+      {
+        "inputs": [
+          0,
+          0,
+          0
+        ],
+        "output": 0
+      },
+      {
+        "inputs": [
+          0,
+          0,
+          1
+        ],
+        "output": 1
+      },
+      {
+        "inputs": [
+          0,
+          1,
+          0
+        ],
+        "output": 1
+      },
+      {
+        "inputs": [
+          0,
+          1,
+          1
+        ],
+        "output": 0
+      },
+      {
+        "inputs": [
+          1,
+          0,
+          0
+        ],
+        "output": 1
+      },
+      {
+        "inputs": [
+          1,
+          0,
+          1
+        ],
+        "output": 0
+      },
+      {
+        "inputs": [
+          1,
+          1,
+          0
+        ],
+        "output": 0
+      },
+      {
+        "inputs": [
+          1,
+          1,
+          1
+        ],
+        "output": 1
+      }
+    ],
+    "positive_minterms": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "extracted_dnf": "(C & L & R) | (C & ~L & ~R) | (L & ~C & ~R) | (R & ~C & ~L)",
+    "factored_rule": "C ^ L ^ R",
+    "essential_variables": [
+      {
+        "variable": "L",
+        "witness": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "variable": "C",
+        "witness": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "variable": "R",
+        "witness": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "exact_certificate": true,
+    "proof_scope": "Real-arithmetic network with exact stored dyadic weights, arbitrary finite nonempty binary sequences, zero initial states and zero boundaries. Not a floating-point implementation proof or proof-assistant formalization.",
+    "source": "Hand constructed; NOT learned"
+  }
+]
