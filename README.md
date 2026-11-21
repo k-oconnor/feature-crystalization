@@ -4,7 +4,7 @@
 
 An 11-parameter recurrent logic network learns a one-step Rule 30 update from whole binary sequences. We freeze its weights at every optimizer update, extract its weighted computation graph, certify its Boolean behavior, and intervene on individual weights. In one successful run, exact neighboring-bit memory appears at update **279**, the complete rule becomes correct at **510**, and subsequent training increases its margin and robustness.
 
-This is a study of representation learning and circuit formation. **These runs do not establish delayed grokking:** training and length-generalization accuracy become perfect together. The original grokking task motivated the experiment; the architecture and observed learning dynamics differ.
+This is a study of representation learning and circuit formation: **Experiment 1** learns a local cellular-automaton rule; **Experiment 2** learns an unspecified memory mechanism for addition. The Rule 30 runs do not establish sustained delayed grokking. Addition produces some training-perfect but long-failing models, but we have not yet established a robust delayed-grokking transition. The central evidence is the learned computation and its executable certificate.
 
 ## Repository guide
 
@@ -21,7 +21,9 @@ Run commands from the repository root using `python -m package.module`; no edita
 
 ![Weight trajectory, margins, and perturbation probes](runs/rule30_weight_space/weight_space.png)
 
-## Explore the extracted DAG
+## Experiment 1: Learning the local Rule 30 computation
+
+### Explore the extracted DAG
 
 Download or clone the repository and open [docs/weighted-dag.html](docs/weighted-dag.html) in a browser. GitHub's file viewer shows HTML source, so download it to interact. The standalone view compares the **11-parameter logic network and 16-parameter MLP side by side**, with 2,001 frozen updates per model, a shared step slider and neighborhood selector, every weight and bias, hidden activations, outputs, and all-length certificate status. No Python server or network connection is required.
 
@@ -29,7 +31,7 @@ Select neighborhood **100**, then compare updates **509**, **510**, and **1,250*
 
 The selected MLP replay first reaches perfect training and a positive all-length certificate at **642**; compare **641 → 642** as well. Both runs use Adam 0.003, the same data, batch size, and shuffle schedule, but different selected successful initializations. This is a mechanistic comparison, not evidence of typical speed superiority. At update 1,250, the MLP replay differs from its original batched-search checkpoint by at most 0.000327 per weight; it is certified independently. Logic certificate margins are in output units, MLP margins in pre-sigmoid logit units, so their signs—but not their raw magnitudes—are directly comparable.
 
-## 1. The task: whole sequences, local teacher
+### 1. The task: whole sequences, local teacher
 
 We use **Wolfram's elementary cellular automaton Rule 30**. The cellular-automaton setting builds on Stephen Wolfram's [*Statistical mechanics of cellular automata* (1983)](https://doi.org/10.1103/RevModPhys.55.601); the specific rule and its behavior are described in [*A New Kind of Science* (2002), p. 27](https://www.wolframscience.com/nks/p27--how-do-simple-programs-behave/). The later Žunkovič–Ilievski paper motivates our learning experiment. Our contribution here concerns learning, extracting, and certifying the computation—not introducing Rule 30.
 
@@ -43,7 +45,7 @@ Training uses **all 256 length-eight strings**, giving 2,048 supervised output b
 
 The model receives the **whole sequence**, not a supplied three-bit neighborhood. Discovering that remote context can be discarded is part of the learned solution.
 
-## 2. The model: a shared recurrent encoder and a weighted decoder
+### 2. The model: a shared recurrent encoder and a weighted decoder
 
 The central implementation is [SequenceLogic](models/sequence_rule30.py), built from [RestrictedNRN](models/restricted_nrn.py). It uses signed weighted Lukasiewicz AND/OR operations with fixed dense connectivity. There is **no MIC initialization, pruning, growth, or connectivity search**. The main experiments use the true clamp derivative, not a straight-through estimator. Weights are trainable real numbers; they are not constrained to $[0,1]$.
 
@@ -59,7 +61,7 @@ $$\mathrm{OR}_{v}(h)=\mathrm{clip}\left(\sum_k |v_k|\ell(h_k;v_k)\right).$$
 
 A negative edge means **use the complemented input**, not simply subtract an activation. Weight magnitude determines the literal's contribution. Zero-weight edges contribute nothing. There are no separately learned biases in these logic blocks; the constants come from the gate definitions.
 
-### The three encoder parameters
+#### The three encoder parameters
 
 The minimum model has one state coordinate and one encoder clause. With incoming bit $b$ and old state $h$, it computes
 
@@ -71,7 +73,7 @@ $$l_1=0,\quad l_{i+1}=E(x_i,l_i);\qquad r_T=0,\quad r_{i-1}=E(x_i,r_i).$$
 
 The decoder receives $(l_i,x_i,r_i)$. Before learning, those states may depend on the entire prefix and suffix. We do not replace them by $x_{i-1}$ and $x_{i+1}$ until that behavior is proved.
 
-### The eight decoder parameters
+#### The eight decoder parameters
 
 Two clauses each take three inputs, followed by a two-input OR head:
 
@@ -94,7 +96,7 @@ flowchart LR
     O --> T[Threshold at one half]
 ```
 
-## 3. What the extracted DAG actually computes
+### 3. What the extracted DAG actually computes
 
 The following values describe the **update-1,250 replay checkpoint** in [after.pt](runs/rule30_weight_space/after.pt). Decimals below are rounded for reading; certificates use the exact stored binary floating-point values as rational numbers.
 
@@ -136,7 +138,7 @@ $$A\approx\mathrm{clip}(L-C-R),\quad B\approx\mathrm{clip}((C+R)/2-L),\quad p\ap
 
 The approximation signs matter: the learned real-valued network is not exactly the rounded ideal circuit. Its **thresholded Boolean function** is exactly Rule 30 under the certificate's semantics.
 
-### Worked computations
+#### Worked computations
 
 For **100**, $A=1$ and $B=0$. The head clips approximately $1.000363$ to one.
 
@@ -155,7 +157,7 @@ Rule 30      0    1    1    1    1    0    0    0
 
 Clause B takes values near **0, 1/2, and 1**. Its head weight near **2** is essential to how those graded values are composed. Thresholding each hidden clause independently would describe a different computation.
 
-## 4. Before, during, and after crystallization
+### 4. Before, during, and after crystallization
 
 The minimum-model trajectory uses seed 8, signed-uniform clause initialization with scale 0.25, positive initial head weights, Adam with learning rate 0.003, batch size 128, and mean squared error. The shuffle generator has seed 7191. One optimizer update processes one batch; there are two updates per epoch. No target circuit is installed at initialization.
 
@@ -171,7 +173,7 @@ Changing **only** $v_A$ in the update-509 model to its update-510 value produces
 
 The final accuracy jump is a readout threshold crossing. The representation was learned earlier, and the soft clauses continue refining afterward. We therefore distinguish **feature formation, correct composition, and robustness**, rather than equating feature learning with the last jump in accuracy.
 
-## 5. What is proved, and what is measured
+### 5. What is proved, and what is measured
 
 [symbolic_distillation.py](analysis/symbolic_distillation.py) converts stored weights into exact dyadic rationals, bounds the encoder over every old state in $[0,1]$, then propagates those bounds through the decoder. It checks 18 cases: left absent/0/1, center 0/1, and right absent/0/1. The output signs determine a truth table, which is then checked symbolically against Rule 30. Missing neighbors are separately checked against zero-boundary semantics.
 
@@ -187,7 +189,7 @@ The original **99,992-parameter logic model** reaches perfect train and fixed mi
 
 Initialization matters. For example, the 11-parameter model succeeded in 11/32 positive-head, scale-1 trials at the reported 5,000-update budget; success was not universal. The detailed DAG is a selected successful run, not a claim about typical trajectories.
 
-## 6. Reproduce the core result
+### 6. Reproduce the core result
 
 Use Python 3.10 or newer from the repository root. A CPU is sufficient. The recorded environment was Python 3.10, PyTorch 2.14.1+cpu, NumPy 1.26.4, SymPy 1.14.0, Matplotlib 3.10.9, and SciPy 1.15.3. The requirements permit compatible versions; numerical training trajectories can differ across versions and devices.
 
@@ -223,9 +225,108 @@ python -m experiments.search_minimal_sequence --rule 30 --kind logic --state 1 -
 
 The search requires three consecutive perfect train/screen evaluations 250 updates apart, then fixed and fresh million-bit validation. Use `--resume` with the same configuration and a larger `--steps` budget to continue. The main CA experiments use the local restricted implementation and do **not** require installing `centaur-nrn`. The optional upstream-equivalence test, `test_restricted_nrn.py`, does require that package.
 
-## 7. Other experiments and repository scope
+## Experiment 2: Learning to carry without being taught carry
 
-**Learning carry from sum supervision.** In [bit-serial addition](models/serial_addition.py), a shared cell receives two operand bits plus one learned recurrent state and emits a sum bit plus the next state. Training uses 192 pairs of four-bit operands, least-significant bit first, with no carry supervision. After the reported training budgets, **two logic models and nine MLPs receive inductive certificates for arbitrary operand lengths**. The certificate verifies initialization, the full-adder output, and containment of the next state in its carry interval for all eight input/carry cases. One logic model encodes carry 0 in `[0.145428, 0.203941]` and carry 1 in `[0.995, 1]`; an MLP encodes them near 0 and 1. The numerical encoding is learned, not prescribed. Some training-perfect models fail long carry chains, and two other MLPs pass finite tests without receiving a certificate. See [full protocol and qualifications](runs/serial_addition/findings.txt), [certificates](runs/serial_addition/certificates.json), and [carry-state plots](runs/serial_addition/carry_learning.png). Run `python -m tests.test_serial_certificate` to verify the recorded invariant transitions and checkpoint hashes.
+**We give the model examples of sums and a place to remember something. It must learn what that memory means.** Unlike Rule 30's neighboring-bit memory, addition requires a state that summarizes a computation over the preceding operand bits.
+
+### The unspecified mechanism
+
+Two binary operands arrive **least-significant bit first**. At each position, a single shared cell receives the current operand bits and a scalar state:
+
+$$ (p_i,h_{i+1})=F_\theta(a_i,b_i,h_i),\qquad h_0=0. $$
+
+The sum prediction is $\mathbf{1}[p_i\geq1/2]$. One final input pair `(0, 0)` exposes overflow. The loss supervises **only the sum bits**. There are no carry labels, prescribed carry encodings, teacher-forced states, or hand-installed arithmetic gates in the learned runs.
+
+```mermaid
+flowchart LR
+    A[Operand bit a_i] --> F[Shared learned cell]
+    B[Operand bit b_i] --> F
+    H[Learned memory h_i] --> F
+    F --> S[Sum prediction p_i]
+    F --> N[Next memory h_i+1]
+```
+
+The architectural prior is explicit: we supply binary encoding, processing order, one recurrent state coordinate, and a shared cell. **The meaning and update rule of that state are learned within this structure.** We do not claim the models discover an unrestricted algorithm from unstructured numerical inputs.
+
+### Why the current inputs are insufficient
+
+Consider a current input pair `(0, 0)`. If the previous position added `0 + 0`, the current sum bit should be `0`. If the previous position added `1 + 1`, it should be `1`. Identical current inputs require different outputs because of the earlier computation.
+
+For `0111 + 0001`, the model sees `(1,1)`, `(1,0)`, `(1,0)`, `(0,0)`, then the overflow pair. The supervised output stream is `0,0,0,1,0` in processing order. No intermediate carry stream is provided. To generalize to longer operands, the model must retain the relevant information through arbitrarily many propagation steps.
+
+### What was trained and tested
+
+- **Training:** 192 of the 256 possible four-bit operand pairs. The remaining 64 pairs monitor generalization to unseen short operands; another 64 sixteen-bit pairs monitor length generalization.
+- **Models:** logic and MLP cells with 16 or 32 hidden units and one scalar state. Logic models have 80/160 weights; MLPs have 98/194 parameters including biases. Hidden widths match, not parameter counts.
+- **Optimization:** full-batch Adam at 0.003, mean squared error, eight seeds per configuration. Logic uses positive or signed initial heads; MLP uses default initialization. All 48 initial runs receive 10,000 updates. The positive-head, width-32 logic group and both MLP groups are extended to 50,000 after short-training fits are observed; the other 24 logic runs remain at 10,000.
+- **Final validation:** new random 64- and 256-bit operands, plus explicit carry chains up to 256 bits. The final random seed differs from the screening validation seed. Monitoring and diagnostic sets are not described as untouched tests.
+
+The implementation is in [models/serial_addition.py](models/serial_addition.py); the full sampling and optimization details are in the [experiment findings](runs/serial_addition/findings.txt).
+
+### From a scalar state to a carry mechanism
+
+At the reported final checkpoints, **two logic models and nine MLPs receive inductive certificates for addition at arbitrary finite operand lengths**. The certificates establish more than a correlation between hidden state and carry.
+
+For one learned logic model, the certified post-step state regions are:
+
+```text
+carry 0: h in [0.145428, 0.203941]
+carry 1: h in [0.995000, 1.000000]
+```
+
+For one learned MLP, they are:
+
+```text
+carry 0: h in [0.000000, 0.003068]
+carry 1: h in [0.998890, 1.000000]
+```
+
+The logic model does not need to encode “no carry” as the number zero. The initial state `h = 0` is verified separately and need not lie in its post-step carry-0 interval. These are two different numerical representations of the same algorithmic state.
+
+The checker verifies **every state in each interval**, not only the observed samples. For all eight combinations of the two input bits and incoming carry, it checks that the sum lies on the correct side of the threshold and that the next state lies inside the correct next-carry interval. The four initial cases are also checked. The extracted transition implements
+
+$$s_i=a_i\oplus b_i\oplus c_i,$$
+
+$$c_{i+1}=(a_i\land b_i)\lor\bigl(c_i\land(a_i\oplus b_i)\bigr).$$
+
+Correct initialization plus closure of these transitions yields an induction over operand length, including the overflow step. Ground-truth carry is used **after training** to propose an interpretation and candidate intervals; the transition bounds then verify that interpretation. Merely separating sampled states would not establish this result.
+
+The proof uses exact stored weights interpreted in real arithmetic, rational interval bounds, and rigorous sigmoid enclosures for the MLP. It is not a proof-assistant formalization or a guarantee about all floating-point executions. See the [recorded transition certificates and checkpoint hashes](runs/serial_addition/certificates.json) and [certificate checker](analysis/serial_addition.py).
+
+### Seeing formation, failure, and stability
+
+![Learning curves and learned carry-state distributions for a logic model and an MLP](runs/serial_addition/carry_learning.png)
+
+The top panels show training, unseen short-operand, and longer-operand error for selected successful runs. The logic example has a long plateau, a brief error spike, and a sharp improvement. Its training error remains elevated during the plateau, so that visual pattern alone does **not** establish delayed grokking. We have not yet causally explained the spike through checkpoint-level interventions.
+
+The bottom panels retrospectively color the frozen scalar states by true carry. The interval certificate supplies the stronger evidence: the regions support the correct computation and remain stable under every allowed input transition.
+
+Failures are informative too. Some models fit short training examples perfectly but fail long carry chains. Two additional MLPs pass the finite final tests without receiving our interval certificate; failure of the certificate search is inconclusive. Under the configurations tested, the MLP learns more reliably than the logic model. Different training budgets and selected initialization schemes preclude a broad architectural ranking.
+
+**The result is a learned memory mechanism whose meaning, output behavior, and state transitions can be checked.** The central story is examples of sums → a need for memory → learned carry representations → an inductive certificate. A synchronized interactive adder and causal analysis around the error spike remain follow-up work; the current interactive HTML covers Experiment 1.
+
+### Verify or reproduce Experiment 2
+
+The committed checkpoints let you verify the result without retraining:
+
+```bash
+python -m tests.test_serial_addition
+python -m tests.test_serial_certificate
+python -m analysis.plot_serial_addition
+```
+
+The first test also checks an explicitly constructed seven-clause capacity witness against independent integer sums. That witness is separate from—and is not counted among—the randomly initialized learned successes. The certificate test verifies checkpoint hashes, all invariant transitions and initial cases, and rejects corrupted sum heads.
+
+To train from scratch, use a clean checkout without generated run folders, or preserve and move the relevant existing folder first; the trainer refuses to overwrite an existing run:
+
+```bash
+python -m experiments.serial_addition --kind logic --width 32
+python -m experiments.serial_addition --kind logic --width 32 --resume --steps 50000
+```
+
+Use `--kind mlp` for the baseline, `--width 16` for the smaller cell, and `--init signed` for the alternate logic initialization. After all six configurations have outputs, `python -m analysis.serial_addition --validation-seed 928177` regenerates the final validation and certificate report. Per-run settings, metrics, and final resumable checkpoints are under [runs/serial_addition/](runs/serial_addition/).
+
+## Other experiments and repository scope
 
 **Attempt to induce a generalization gap.** We screened 64 runs across both architectures, two moderate widths, eight initialization seeds, and 16 or 32 training sequences. Every training subset contained all eight local neighborhoods. No run met the declared sustained-gap criterion: perfect training with at least 1% held-out or long-sequence error for five consecutive checks spanning 1,000 updates. At the 250-update evaluation resolution, 61 runs first showed perfect train and monitoring predictions at update 250; the other three did so at 500. One run had a short observed lag from 250 to 500. All final models passed a new 64-by-1,000 sequence validation set without errors. These results cover one nested dataset split and selected initialization schemes, not all possible settings. Consequently, no run qualified for the conditional 200k-update extension. See [protocol and findings](runs/rule30_gap/findings.txt), [all trial results](runs/rule30_gap/results.json), and [learning curves](runs/rule30_gap/gap_screen.png).
 
