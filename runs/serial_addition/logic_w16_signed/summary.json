@@ -1,0 +1,100 @@
+{
+  "plan": {
+    "kind": "logic",
+    "width": 16,
+    "state": 1,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "parameters": 80,
+    "lr": 0.003,
+    "steps": 10000,
+    "loss": "MSE on sum bits only",
+    "batch_size": 192,
+    "training": "192 of256 four-bit operand pairs; LSB-first; one zero-input overflow step",
+    "init": "signed-uniform scale.5; signed heads",
+    "eval_every": 250
+  },
+  "step": 10000,
+  "final": [
+    {
+      "seed": 0,
+      "train_errors": 102,
+      "held_errors": 34,
+      "long_errors": 235,
+      "train_sequence_errors": 67,
+      "held_sequence_errors": 25,
+      "long_sequence_errors": 56
+    },
+    {
+      "seed": 1,
+      "train_errors": 238,
+      "held_errors": 86,
+      "long_errors": 390,
+      "train_sequence_errors": 145,
+      "held_sequence_errors": 54,
+      "long_sequence_errors": 63
+    },
+    {
+      "seed": 2,
+      "train_errors": 98,
+      "held_errors": 34,
+      "long_errors": 129,
+      "train_sequence_errors": 83,
+      "held_sequence_errors": 28,
+      "long_sequence_errors": 55
+    },
+    {
+      "seed": 3,
+      "train_errors": 238,
+      "held_errors": 86,
+      "long_errors": 390,
+      "train_sequence_errors": 145,
+      "held_sequence_errors": 54,
+      "long_sequence_errors": 63
+    },
+    {
+      "seed": 4,
+      "train_errors": 238,
+      "held_errors": 86,
+      "long_errors": 389,
+      "train_sequence_errors": 146,
+      "held_sequence_errors": 54,
+      "long_sequence_errors": 63
+    },
+    {
+      "seed": 5,
+      "train_errors": 238,
+      "held_errors": 86,
+      "long_errors": 390,
+      "train_sequence_errors": 145,
+      "held_sequence_errors": 54,
+      "long_sequence_errors": 63
+    },
+    {
+      "seed": 6,
+      "train_errors": 238,
+      "held_errors": 86,
+      "long_errors": 389,
+      "train_sequence_errors": 146,
+      "held_sequence_errors": 54,
+      "long_sequence_errors": 63
+    },
+    {
+      "seed": 7,
+      "train_errors": 192,
+      "held_errors": 72,
+      "long_errors": 249,
+      "train_sequence_errors": 138,
+      "held_sequence_errors": 50,
+      "long_sequence_errors": 61
+    }
+  ]
+}

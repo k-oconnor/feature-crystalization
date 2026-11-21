@@ -1,0 +1,23 @@
+{
+  "kind": "logic",
+  "width": 32,
+  "state": 1,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "parameters": 160,
+  "lr": 0.003,
+  "steps": 10000,
+  "loss": "MSE on sum bits only",
+  "batch_size": 192,
+  "training": "192 of256 four-bit operand pairs; LSB-first; one zero-input overflow step",
+  "init": "signed-uniform scale.5; signed heads",
+  "eval_every": 250
+}

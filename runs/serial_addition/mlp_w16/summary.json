@@ -1,0 +1,100 @@
+{
+  "plan": {
+    "kind": "mlp",
+    "width": 16,
+    "state": 1,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "parameters": 98,
+    "lr": 0.003,
+    "steps": 50000,
+    "loss": "MSE on sum bits only",
+    "batch_size": 192,
+    "training": "192 of256 four-bit operand pairs; LSB-first; one zero-input overflow step",
+    "init": "default PyTorch Linear",
+    "eval_every": 250
+  },
+  "step": 50000,
+  "final": [
+    {
+      "seed": 0,
+      "train_errors": 0,
+      "held_errors": 0,
+      "long_errors": 0,
+      "train_sequence_errors": 0,
+      "held_sequence_errors": 0,
+      "long_sequence_errors": 0
+    },
+    {
+      "seed": 1,
+      "train_errors": 0,
+      "held_errors": 0,
+      "long_errors": 0,
+      "train_sequence_errors": 0,
+      "held_sequence_errors": 0,
+      "long_sequence_errors": 0
+    },
+    {
+      "seed": 2,
+      "train_errors": 0,
+      "held_errors": 0,
+      "long_errors": 0,
+      "train_sequence_errors": 0,
+      "held_sequence_errors": 0,
+      "long_sequence_errors": 0
+    },
+    {
+      "seed": 3,
+      "train_errors": 46,
+      "held_errors": 22,
+      "long_errors": 118,
+      "train_sequence_errors": 39,
+      "held_sequence_errors": 17,
+      "long_sequence_errors": 51
+    },
+    {
+      "seed": 4,
+      "train_errors": 0,
+      "held_errors": 0,
+      "long_errors": 0,
+      "train_sequence_errors": 0,
+      "held_sequence_errors": 0,
+      "long_sequence_errors": 0
+    },
+    {
+      "seed": 5,
+      "train_errors": 0,
+      "held_errors": 0,
+      "long_errors": 0,
+      "train_sequence_errors": 0,
+      "held_sequence_errors": 0,
+      "long_sequence_errors": 0
+    },
+    {
+      "seed": 6,
+      "train_errors": 0,
+      "held_errors": 0,
+      "long_errors": 0,
+      "train_sequence_errors": 0,
+      "held_sequence_errors": 0,
+      "long_sequence_errors": 0
+    },
+    {
+      "seed": 7,
+      "train_errors": 115,
+      "held_errors": 48,
+      "long_errors": 324,
+      "train_sequence_errors": 73,
+      "held_sequence_errors": 28,
+      "long_sequence_errors": 61
+    }
+  ]
+}

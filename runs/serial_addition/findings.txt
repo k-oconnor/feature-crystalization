@@ -1,0 +1,85 @@
+Bit-serial addition with a learned recurrent state, 2026-11-21
+
+Task and supervision
+Operands arrive as pairs of bits, least significant first. A single shared
+cell receives(a_i,b_i,h_i) and emits(sum probability,h_{i+1}). The scalar
+initial state is0. One final(0,0) input exposes overflow. Only sum bits are
+supervised: no carry labels, carry state resets, teacher forcing, or gate
+circuits are supplied during training. Ground-truth carry is used only
+after training for diagnostics and proposed invariant intervals.
+
+Training:192 randomly selected pairs of4-bit operands out of256 possible
+pairs; remaining64 pairs monitor generalization. Another64 random pairs of
+16-bit operands monitor length generalization. Full-batch Adam.003, MSE,
+no weight decay.8 initialization seeds per configuration. One recurrent
+state coordinate; one hidden layer of16 or32 units. Logic has80/160 weights;
+MLP has98/194 parameters including biases. Widths match, not parameter counts.
+
+Initial48 runs: logic widths16/32 with positive or signed initial heads
+(32 runs), and MLP widths16/32 with default initialization(16 runs).
+All received10000 updates. Positive-head logic width32 and both MLP groups
+were extended to50000 updates after short-training fits were observed.
+The other24 logic runs remain at10000. Thus budgets differ between groups.
+
+Final results
+Logic width32 positive heads:2/8 certified, seeds2 and4 at50000 updates.
+Other logic configurations:0/24 fit training by their10000-update budget.
+MLP width16:4/8 certified; width32:5/8 certified, both at50000 updates.
+Two additional MLP width32 models pass the finite long tests but do not
+receive our interval certificate. Three other MLP models fit training yet
+fail long tests. Failure of the interval search alone is inconclusive.
+
+Validation and proof
+Final random tests use256 pairs of64-bit operands and64 pairs of256-bit
+operands, seed928177. Explicit carry-chain tests at8,16,64,256 bits include
+(all ones)+1, swapped operands, (all ones)+(all ones), and alternating
+operand contributions that must propagate carry. This final random seed
+differs from the10000-update screening validation seed921268. Monitors,
+carry-chain diagnostics, and final tests are distinguished in the records.
+
+All11 certified models pass those tests without errors. More strongly,
+the checker proves an inductive state invariant for arbitrary finite
+operand lengths in real arithmetic using exact stored dyadic weights.
+Candidate carry0/carry1 intervals are proposed from observed states, but
+every bound is then checked with rational interval arithmetic:
+  - four initial cases from h=0;
+  - all8 combinations of(a,b,carry) over every state in the carry interval;
+  - correct sum threshold and containment in the next-carry interval.
+The zero-input overflow step is covered by these same transitions.
+MLP sigmoid bounds use rational exponential Taylor bounds.
+This is not a proof-assistant formalization or a universal guarantee of
+floating-point execution behavior.
+
+Example certified representations
+Logic width32 seed2: carry0 interval[.145428,.203941], carry1[.995,1].
+MLP width16 seed0: carry0[0,.003068], carry1[.99889,1].
+Initial h=0 is checked separately; it need not belong to the post-step
+carry0 interval. Both representations implement the full-adder transition:
+sum=a XOR b XOR carry; next carry=floor((a+b+carry)/2).
+The logic model need not represent carry0 by the number0.
+
+What this establishes
+Both model classes can learn a recurrent representation of carry from sum
+supervision alone, with an inductively certified algorithm. Optimization
+was much less reliable for the tested logic initializations than for the
+tested MLP initializations. This does not establish architectural superiority
+or minimal network size. A separate hand-constructed7-clause logic witness
+shows capacity; it is not counted as a learned success.
+Training-perfect but long-failing models occur, unlike the earlier CA screen.
+We have not established a robust delayed-grokking transition from those runs.
+
+Reproduce from repository root
+python -m experiments.serial_addition --kind logic --width 32
+Widths used in this study are16 and32.
+Use --init signed for the alternate logic initialization and --kind mlp
+for the baseline. Existing output directories are protected; use --resume
+and --steps 50000 to extend existing10000-update runs.
+python -m analysis.serial_addition --validation-seed 928177
+python -m tests.test_serial_addition
+python -m tests.test_serial_certificate
+python -m analysis.plot_serial_addition
+
+Artifacts: results.json, certificates.json (checkpoint hashes and rational
+transition bounds), screen10000_* records, certified checkpoints, per-group
+plans/metrics/final resumable checkpoints, and carry_learning.png/pdf.
+Intermediate250-update checkpoint archives remain local and are regenerable.

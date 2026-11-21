@@ -1,0 +1,1233 @@
+[
+  {
+    "group": "logic_w16",
+    "seed": 0,
+    "parameters": 80,
+    "final": {
+      "seed": 0,
+      "train_errors": 238,
+      "held_errors": 86,
+      "long_errors": 390,
+      "train_sequence_errors": 145,
+      "held_sequence_errors": 54,
+      "long_sequence_errors": 63
+    }
+  },
+  {
+    "group": "logic_w16",
+    "seed": 1,
+    "parameters": 80,
+    "final": {
+      "seed": 1,
+      "train_errors": 238,
+      "held_errors": 86,
+      "long_errors": 390,
+      "train_sequence_errors": 145,
+      "held_sequence_errors": 54,
+      "long_sequence_errors": 63
+    }
+  },
+  {
+    "group": "logic_w16",
+    "seed": 2,
+    "parameters": 80,
+    "final": {
+      "seed": 2,
+      "train_errors": 98,
+      "held_errors": 34,
+      "long_errors": 129,
+      "train_sequence_errors": 83,
+      "held_sequence_errors": 28,
+      "long_sequence_errors": 55
+    }
+  },
+  {
+    "group": "logic_w16",
+    "seed": 3,
+    "parameters": 80,
+    "final": {
+      "seed": 3,
+      "train_errors": 238,
+      "held_errors": 86,
+      "long_errors": 390,
+      "train_sequence_errors": 145,
+      "held_sequence_errors": 54,
+      "long_sequence_errors": 63
+    }
+  },
+  {
+    "group": "logic_w16",
+    "seed": 4,
+    "parameters": 80,
+    "final": {
+      "seed": 4,
+      "train_errors": 102,
+      "held_errors": 34,
+      "long_errors": 235,
+      "train_sequence_errors": 67,
+      "held_sequence_errors": 25,
+      "long_sequence_errors": 56
+    }
+  },
+  {
+    "group": "logic_w16",
+    "seed": 5,
+    "parameters": 80,
+    "final": {
+      "seed": 5,
+      "train_errors": 102,
+      "held_errors": 34,
+      "long_errors": 235,
+      "train_sequence_errors": 67,
+      "held_sequence_errors": 25,
+      "long_sequence_errors": 56
+    }
+  },
+  {
+    "group": "logic_w16",
+    "seed": 6,
+    "parameters": 80,
+    "final": {
+      "seed": 6,
+      "train_errors": 102,
+      "held_errors": 34,
+      "long_errors": 235,
+      "train_sequence_errors": 67,
+      "held_sequence_errors": 25,
+      "long_sequence_errors": 56
+    }
+  },
+  {
+    "group": "logic_w16",
+    "seed": 7,
+    "parameters": 80,
+    "final": {
+      "seed": 7,
+      "train_errors": 102,
+      "held_errors": 34,
+      "long_errors": 235,
+      "train_sequence_errors": 67,
+      "held_sequence_errors": 25,
+      "long_sequence_errors": 56
+    }
+  },
+  {
+    "group": "logic_w16_signed",
+    "seed": 0,
+    "parameters": 80,
+    "final": {
+      "seed": 0,
+      "train_errors": 102,
+      "held_errors": 34,
+      "long_errors": 235,
+      "train_sequence_errors": 67,
+      "held_sequence_errors": 25,
+      "long_sequence_errors": 56
+    }
+  },
+  {
+    "group": "logic_w16_signed",
+    "seed": 1,
+    "parameters": 80,
+    "final": {
+      "seed": 1,
+      "train_errors": 238,
+      "held_errors": 86,
+      "long_errors": 390,
+      "train_sequence_errors": 145,
+      "held_sequence_errors": 54,
+      "long_sequence_errors": 63
+    }
+  },
+  {
+    "group": "logic_w16_signed",
+    "seed": 2,
+    "parameters": 80,
+    "final": {
+      "seed": 2,
+      "train_errors": 98,
+      "held_errors": 34,
+      "long_errors": 129,
+      "train_sequence_errors": 83,
+      "held_sequence_errors": 28,
+      "long_sequence_errors": 55
+    }
+  },
+  {
+    "group": "logic_w16_signed",
+    "seed": 3,
+    "parameters": 80,
+    "final": {
+      "seed": 3,
+      "train_errors": 238,
+      "held_errors": 86,
+      "long_errors": 390,
+      "train_sequence_errors": 145,
+      "held_sequence_errors": 54,
+      "long_sequence_errors": 63
+    }
+  },
+  {
+    "group": "logic_w16_signed",
+    "seed": 4,
+    "parameters": 80,
+    "final": {
+      "seed": 4,
+      "train_errors": 238,
+      "held_errors": 86,
+      "long_errors": 389,
+      "train_sequence_errors": 146,
+      "held_sequence_errors": 54,
+      "long_sequence_errors": 63
+    }
+  },
+  {
+    "group": "logic_w16_signed",
+    "seed": 5,
+    "parameters": 80,
+    "final": {
+      "seed": 5,
+      "train_errors": 238,
+      "held_errors": 86,
+      "long_errors": 390,
+      "train_sequence_errors": 145,
+      "held_sequence_errors": 54,
+      "long_sequence_errors": 63
+    }
+  },
+  {
+    "group": "logic_w16_signed",
+    "seed": 6,
+    "parameters": 80,
+    "final": {
+      "seed": 6,
+      "train_errors": 238,
+      "held_errors": 86,
+      "long_errors": 389,
+      "train_sequence_errors": 146,
+      "held_sequence_errors": 54,
+      "long_sequence_errors": 63
+    }
+  },
+  {
+    "group": "logic_w16_signed",
+    "seed": 7,
+    "parameters": 80,
+    "final": {
+      "seed": 7,
+      "train_errors": 192,
+      "held_errors": 72,
+      "long_errors": 249,
+      "train_sequence_errors": 138,
+      "held_sequence_errors": 50,
+      "long_sequence_errors": 61
+    }
+  },
+  {
+    "group": "logic_w32",
+    "seed": 0,
+    "parameters": 160,
+    "final": {
+      "seed": 0,
+      "train_errors": 102,
+      "held_errors": 34,
+      "long_errors": 235,
+      "train_sequence_errors": 67,
+      "held_sequence_errors": 25,
+      "long_sequence_errors": 56
+    }
+  },
+  {
+    "group": "logic_w32",
+    "seed": 1,
+    "parameters": 160,
+    "final": {
+      "seed": 1,
+      "train_errors": 146,
+      "held_errors": 50,
+      "long_errors": 150,
+      "train_sequence_errors": 112,
+      "held_sequence_errors": 34,
+      "long_sequence_errors": 57
+    }
+  },
+  {
+    "group": "logic_w32",
+    "seed": 2,
+    "parameters": 160,
+    "final": {
+      "seed": 2,
+      "train_errors": 0,
+      "held_errors": 0,
+      "long_errors": 0,
+      "train_sequence_errors": 0,
+      "held_sequence_errors": 0,
+      "long_sequence_errors": 0
+    },
+    "validation": {
+      "random64": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 16640
+      },
+      "random256": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 16448
+      },
+      "carry8": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 36
+      },
+      "carry16": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 68
+      },
+      "carry64": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 260
+      },
+      "carry256": {
+        "bit_errors": 77,
+        "sequence_errors": 3,
+        "bits": 1028
+      }
+    },
+    "carry_state_ranges": [
+      [
+        0.014860210940241814,
+        0.0627746731042862
+      ],
+      [
+        0.5191797018051147,
+        1.0
+      ]
+    ],
+    "certified": false
+  },
+  {
+    "group": "logic_w32",
+    "seed": 3,
+    "parameters": 160,
+    "final": {
+      "seed": 3,
+      "train_errors": 102,
+      "held_errors": 34,
+      "long_errors": 235,
+      "train_sequence_errors": 67,
+      "held_sequence_errors": 25,
+      "long_sequence_errors": 56
+    }
+  },
+  {
+    "group": "logic_w32",
+    "seed": 4,
+    "parameters": 160,
+    "final": {
+      "seed": 4,
+      "train_errors": 102,
+      "held_errors": 34,
+      "long_errors": 235,
+      "train_sequence_errors": 67,
+      "held_sequence_errors": 25,
+      "long_sequence_errors": 56
+    }
+  },
+  {
+    "group": "logic_w32",
+    "seed": 5,
+    "parameters": 160,
+    "final": {
+      "seed": 5,
+      "train_errors": 102,
+      "held_errors": 34,
+      "long_errors": 235,
+      "train_sequence_errors": 67,
+      "held_sequence_errors": 25,
+      "long_sequence_errors": 56
+    }
+  },
+  {
+    "group": "logic_w32",
+    "seed": 6,
+    "parameters": 160,
+    "final": {
+      "seed": 6,
+      "train_errors": 102,
+      "held_errors": 34,
+      "long_errors": 235,
+      "train_sequence_errors": 67,
+      "held_sequence_errors": 25,
+      "long_sequence_errors": 56
+    }
+  },
+  {
+    "group": "logic_w32",
+    "seed": 7,
+    "parameters": 160,
+    "final": {
+      "seed": 7,
+      "train_errors": 238,
+      "held_errors": 86,
+      "long_errors": 390,
+      "train_sequence_errors": 145,
+      "held_sequence_errors": 54,
+      "long_sequence_errors": 63
+    }
+  },
+  {
+    "group": "logic_w32_signed",
+    "seed": 0,
+    "parameters": 160,
+    "final": {
+      "seed": 0,
+      "train_errors": 98,
+      "held_errors": 34,
+      "long_errors": 129,
+      "train_sequence_errors": 83,
+      "held_sequence_errors": 28,
+      "long_sequence_errors": 55
+    }
+  },
+  {
+    "group": "logic_w32_signed",
+    "seed": 1,
+    "parameters": 160,
+    "final": {
+      "seed": 1,
+      "train_errors": 48,
+      "held_errors": 20,
+      "long_errors": 136,
+      "train_sequence_errors": 38,
+      "held_sequence_errors": 18,
+      "long_sequence_errors": 47
+    }
+  },
+  {
+    "group": "logic_w32_signed",
+    "seed": 2,
+    "parameters": 160,
+    "final": {
+      "seed": 2,
+      "train_errors": 48,
+      "held_errors": 20,
+      "long_errors": 136,
+      "train_sequence_errors": 38,
+      "held_sequence_errors": 18,
+      "long_sequence_errors": 47
+    }
+  },
+  {
+    "group": "logic_w32_signed",
+    "seed": 3,
+    "parameters": 160,
+    "final": {
+      "seed": 3,
+      "train_errors": 148,
+      "held_errors": 56,
+      "long_errors": 353,
+      "train_sequence_errors": 82,
+      "held_sequence_errors": 32,
+      "long_sequence_errors": 62
+    }
+  },
+  {
+    "group": "logic_w32_signed",
+    "seed": 4,
+    "parameters": 160,
+    "final": {
+      "seed": 4,
+      "train_errors": 238,
+      "held_errors": 86,
+      "long_errors": 390,
+      "train_sequence_errors": 145,
+      "held_sequence_errors": 54,
+      "long_sequence_errors": 63
+    }
+  },
+  {
+    "group": "logic_w32_signed",
+    "seed": 5,
+    "parameters": 160,
+    "final": {
+      "seed": 5,
+      "train_errors": 102,
+      "held_errors": 34,
+      "long_errors": 235,
+      "train_sequence_errors": 67,
+      "held_sequence_errors": 25,
+      "long_sequence_errors": 56
+    }
+  },
+  {
+    "group": "logic_w32_signed",
+    "seed": 6,
+    "parameters": 160,
+    "final": {
+      "seed": 6,
+      "train_errors": 102,
+      "held_errors": 34,
+      "long_errors": 235,
+      "train_sequence_errors": 67,
+      "held_sequence_errors": 25,
+      "long_sequence_errors": 56
+    }
+  },
+  {
+    "group": "logic_w32_signed",
+    "seed": 7,
+    "parameters": 160,
+    "final": {
+      "seed": 7,
+      "train_errors": 102,
+      "held_errors": 34,
+      "long_errors": 235,
+      "train_sequence_errors": 67,
+      "held_sequence_errors": 25,
+      "long_sequence_errors": 56
+    }
+  },
+  {
+    "group": "mlp_w16",
+    "seed": 0,
+    "parameters": 98,
+    "final": {
+      "seed": 0,
+      "train_errors": 0,
+      "held_errors": 0,
+      "long_errors": 0,
+      "train_sequence_errors": 0,
+      "held_sequence_errors": 0,
+      "long_sequence_errors": 0
+    },
+    "validation": {
+      "random64": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 16640
+      },
+      "random256": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 16448
+      },
+      "carry8": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 36
+      },
+      "carry16": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 68
+      },
+      "carry64": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 260
+      },
+      "carry256": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 1028
+      }
+    },
+    "carry_state_ranges": [
+      [
+        3.2243275200016797e-05,
+        0.010476473718881607
+      ],
+      [
+        0.9953567385673523,
+        0.9999366998672485
+      ]
+    ],
+    "certified": true
+  },
+  {
+    "group": "mlp_w16",
+    "seed": 1,
+    "parameters": 98,
+    "final": {
+      "seed": 1,
+      "train_errors": 0,
+      "held_errors": 0,
+      "long_errors": 0,
+      "train_sequence_errors": 0,
+      "held_sequence_errors": 0,
+      "long_sequence_errors": 0
+    },
+    "validation": {
+      "random64": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 16640
+      },
+      "random256": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 16448
+      },
+      "carry8": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 36
+      },
+      "carry16": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 68
+      },
+      "carry64": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 260
+      },
+      "carry256": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 1028
+      }
+    },
+    "carry_state_ranges": [
+      [
+        7.448521500919014e-06,
+        0.016745951026678085
+      ],
+      [
+        0.9929482936859131,
+        0.999984622001648
+      ]
+    ],
+    "certified": true
+  },
+  {
+    "group": "mlp_w16",
+    "seed": 2,
+    "parameters": 98,
+    "final": {
+      "seed": 2,
+      "train_errors": 0,
+      "held_errors": 0,
+      "long_errors": 0,
+      "train_sequence_errors": 0,
+      "held_sequence_errors": 0,
+      "long_sequence_errors": 0
+    },
+    "validation": {
+      "random64": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 16640
+      },
+      "random256": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 16448
+      },
+      "carry8": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 36
+      },
+      "carry16": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 68
+      },
+      "carry64": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 260
+      },
+      "carry256": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 1028
+      }
+    },
+    "carry_state_ranges": [
+      [
+        8.662852451379877e-06,
+        0.026596898213028908
+      ],
+      [
+        0.9950620532035828,
+        0.999997615814209
+      ]
+    ],
+    "certified": true
+  },
+  {
+    "group": "mlp_w16",
+    "seed": 3,
+    "parameters": 98,
+    "final": {
+      "seed": 3,
+      "train_errors": 46,
+      "held_errors": 22,
+      "long_errors": 118,
+      "train_sequence_errors": 39,
+      "held_sequence_errors": 17,
+      "long_sequence_errors": 51
+    }
+  },
+  {
+    "group": "mlp_w16",
+    "seed": 4,
+    "parameters": 98,
+    "final": {
+      "seed": 4,
+      "train_errors": 0,
+      "held_errors": 0,
+      "long_errors": 0,
+      "train_sequence_errors": 0,
+      "held_sequence_errors": 0,
+      "long_sequence_errors": 0
+    },
+    "validation": {
+      "random64": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 16640
+      },
+      "random256": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 16448
+      },
+      "carry8": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 36
+      },
+      "carry16": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 68
+      },
+      "carry64": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 260
+      },
+      "carry256": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 1028
+      }
+    },
+    "carry_state_ranges": [
+      [
+        3.32785354828502e-08,
+        0.006329941563308239
+      ],
+      [
+        0.9972163438796997,
+        0.9999687671661377
+      ]
+    ],
+    "certified": true
+  },
+  {
+    "group": "mlp_w16",
+    "seed": 5,
+    "parameters": 98,
+    "final": {
+      "seed": 5,
+      "train_errors": 237,
+      "held_errors": 87,
+      "long_errors": 390,
+      "train_sequence_errors": 148,
+      "held_sequence_errors": 55,
+      "long_sequence_errors": 64
+    }
+  },
+  {
+    "group": "mlp_w16",
+    "seed": 6,
+    "parameters": 98,
+    "final": {
+      "seed": 6,
+      "train_errors": 0,
+      "held_errors": 0,
+      "long_errors": 1,
+      "train_sequence_errors": 0,
+      "held_sequence_errors": 0,
+      "long_sequence_errors": 1
+    },
+    "validation": {
+      "random64": {
+        "bit_errors": 4,
+        "sequence_errors": 3,
+        "bits": 16640
+      },
+      "random256": {
+        "bit_errors": 6,
+        "sequence_errors": 3,
+        "bits": 16448
+      },
+      "carry8": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 36
+      },
+      "carry16": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 68
+      },
+      "carry64": {
+        "bit_errors": 10,
+        "sequence_errors": 1,
+        "bits": 260
+      },
+      "carry256": {
+        "bit_errors": 202,
+        "sequence_errors": 1,
+        "bits": 1028
+      }
+    },
+    "carry_state_ranges": [
+      [
+        0.937330961227417,
+        0.9999992847442627
+      ],
+      [
+        0.425686240196228,
+        0.9932546019554138
+      ]
+    ],
+    "certified": false
+  },
+  {
+    "group": "mlp_w16",
+    "seed": 7,
+    "parameters": 98,
+    "final": {
+      "seed": 7,
+      "train_errors": 108,
+      "held_errors": 48,
+      "long_errors": 311,
+      "train_sequence_errors": 69,
+      "held_sequence_errors": 28,
+      "long_sequence_errors": 61
+    }
+  },
+  {
+    "group": "mlp_w32",
+    "seed": 0,
+    "parameters": 194,
+    "final": {
+      "seed": 0,
+      "train_errors": 0,
+      "held_errors": 0,
+      "long_errors": 0,
+      "train_sequence_errors": 0,
+      "held_sequence_errors": 0,
+      "long_sequence_errors": 0
+    },
+    "validation": {
+      "random64": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 16640
+      },
+      "random256": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 16448
+      },
+      "carry8": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 36
+      },
+      "carry16": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 68
+      },
+      "carry64": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 260
+      },
+      "carry256": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 1028
+      }
+    },
+    "carry_state_ranges": [
+      [
+        0.0004123366088606417,
+        0.012339284643530846
+      ],
+      [
+        0.9967549443244934,
+        1.0
+      ]
+    ],
+    "certified": true
+  },
+  {
+    "group": "mlp_w32",
+    "seed": 1,
+    "parameters": 194,
+    "final": {
+      "seed": 1,
+      "train_errors": 0,
+      "held_errors": 0,
+      "long_errors": 0,
+      "train_sequence_errors": 0,
+      "held_sequence_errors": 0,
+      "long_sequence_errors": 0
+    },
+    "validation": {
+      "random64": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 16640
+      },
+      "random256": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 16448
+      },
+      "carry8": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 36
+      },
+      "carry16": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 68
+      },
+      "carry64": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 260
+      },
+      "carry256": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 1028
+      }
+    },
+    "carry_state_ranges": [
+      [
+        2.0106276679143775e-06,
+        0.012393930926918983
+      ],
+      [
+        0.9955281615257263,
+        0.9999996423721313
+      ]
+    ],
+    "certified": true
+  },
+  {
+    "group": "mlp_w32",
+    "seed": 2,
+    "parameters": 194,
+    "final": {
+      "seed": 2,
+      "train_errors": 0,
+      "held_errors": 0,
+      "long_errors": 0,
+      "train_sequence_errors": 0,
+      "held_sequence_errors": 0,
+      "long_sequence_errors": 0
+    },
+    "validation": {
+      "random64": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 16640
+      },
+      "random256": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 16448
+      },
+      "carry8": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 36
+      },
+      "carry16": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 68
+      },
+      "carry64": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 260
+      },
+      "carry256": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 1028
+      }
+    },
+    "carry_state_ranges": [
+      [
+        2.556785894114455e-08,
+        0.0011959871044382453
+      ],
+      [
+        0.9984442591667175,
+        0.9999995231628418
+      ]
+    ],
+    "certified": true
+  },
+  {
+    "group": "mlp_w32",
+    "seed": 3,
+    "parameters": 194,
+    "final": {
+      "seed": 3,
+      "train_errors": 0,
+      "held_errors": 0,
+      "long_errors": 0,
+      "train_sequence_errors": 0,
+      "held_sequence_errors": 0,
+      "long_sequence_errors": 0
+    },
+    "validation": {
+      "random64": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 16640
+      },
+      "random256": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 16448
+      },
+      "carry8": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 36
+      },
+      "carry16": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 68
+      },
+      "carry64": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 260
+      },
+      "carry256": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 1028
+      }
+    },
+    "carry_state_ranges": [
+      [
+        0.9923655390739441,
+        1.0
+      ],
+      [
+        0.4972406029701233,
+        0.4994320869445801
+      ]
+    ],
+    "certified": false
+  },
+  {
+    "group": "mlp_w32",
+    "seed": 4,
+    "parameters": 194,
+    "final": {
+      "seed": 4,
+      "train_errors": 0,
+      "held_errors": 0,
+      "long_errors": 0,
+      "train_sequence_errors": 0,
+      "held_sequence_errors": 0,
+      "long_sequence_errors": 0
+    },
+    "validation": {
+      "random64": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 16640
+      },
+      "random256": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 16448
+      },
+      "carry8": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 36
+      },
+      "carry16": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 68
+      },
+      "carry64": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 260
+      },
+      "carry256": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 1028
+      }
+    },
+    "carry_state_ranges": [
+      [
+        6.214478162291925e-06,
+        0.011999229900538921
+      ],
+      [
+        0.9963697195053101,
+        1.0
+      ]
+    ],
+    "certified": true
+  },
+  {
+    "group": "mlp_w32",
+    "seed": 5,
+    "parameters": 194,
+    "final": {
+      "seed": 5,
+      "train_errors": 0,
+      "held_errors": 0,
+      "long_errors": 0,
+      "train_sequence_errors": 0,
+      "held_sequence_errors": 0,
+      "long_sequence_errors": 0
+    },
+    "validation": {
+      "random64": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 16640
+      },
+      "random256": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 16448
+      },
+      "carry8": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 36
+      },
+      "carry16": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 68
+      },
+      "carry64": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 260
+      },
+      "carry256": {
+        "bit_errors": 0,
+        "sequence_errors": 0,
+        "bits": 1028
+      }
+    },
+    "carry_state_ranges": [
+      [
+        0.00011063901911256835,
+        0.007012881338596344
+      ],
+      [
+        0.9981133937835693,
+        0.9999998807907104
+      ]
+    ],
+    "certified": true
+  },
+  {
+    "group": "mlp_w32",
+    "seed": 6,
+    "parameters": 194,
+    "final": {
+      "seed": 6,
+      "train_errors": 237,
+      "held_errors": 87,
+      "long_errors": 390,
+      "train_sequence_errors": 148,
+      "held_sequence_errors": 55,
+      "long_sequence_errors": 64
+    }
+  },
+  {
+    "group": "mlp_w32",
+    "seed": 7,
+    "parameters": 194,
+    "final": {
+      "seed": 7,
+      "train_errors": 0,
+      "held_errors": 0,
+      "long_errors": 59,
+      "train_sequence_errors": 0,
+      "held_sequence_errors": 0,
+      "long_sequence_errors": 23
+    },
+    "validation": {
+      "random64": {
+        "bit_errors": 1210,
+        "sequence_errors": 240,
+        "bits": 16640
+      },
+      "random256": {
+        "bit_errors": 1315,
+        "sequence_errors": 64,
+        "bits": 16448
+      },
+      "carry8": {
+        "bit_errors": 2,
+        "sequence_errors": 2,
+        "bits": 36
+      },
+      "carry16": {
+        "bit_errors": 18,
+        "sequence_errors": 2,
+        "bits": 68
+      },
+      "carry64": {
+        "bit_errors": 114,
+        "sequence_errors": 2,
+        "bits": 260
+      },
+      "carry256": {
+        "bit_errors": 498,
+        "sequence_errors": 2,
+        "bits": 1028
+      }
+    },
+    "carry_state_ranges": [
+      [
+        0.017330659553408623,
+        0.9999996423721313
+      ],
+      [
+        0.021526528522372246,
+        0.9999955892562866
+      ]
+    ],
+    "certified": false
+  }
+]
