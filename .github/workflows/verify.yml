@@ -22,6 +22,7 @@ jobs:
           python -m tests.test_rule30_gap
           python -m tests.test_serial_addition
           python -m tests.test_serial_certificate
+          python -m tests.test_accumulator
       - name: Rebuild the interactive DAG
         run: python -m tools.build_rule30_dag
       - name: Verify comparison data and MLP replay certificates

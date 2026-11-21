@@ -334,6 +334,25 @@ python -m experiments.serial_addition --kind logic --width 32 --resume --steps 5
 
 Use `--kind mlp` for the baseline, `--width 16` for the smaller cell, and `--init signed` for the alternate logic initialization. After all six configurations have outputs, `python -m analysis.serial_addition --validation-seed 928177` regenerates the final validation and certificate report. Per-run settings, metrics, and final resumable checkpoints are under [runs/serial_addition/](runs/serial_addition/).
 
+## Experiment 3: Learning a programmable accumulator (in progress)
+
+The next experiment expands learned carry into a four-bit register machine. Each instruction is `ADD x`, `HOLD`, or `RESET`: addition wraps modulo 16, hold preserves the register, and reset clears it. The model sees the command and four operand bits together and predicts the four register bits after each instruction. A separate four-dimensional recurrent state starts at zero and receives **no direct supervision**. Its coordinates are not assigned register-bit meanings, and true register values are never fed back during training.
+
+Both architectures use one shared recurrent cell: eleven inputs (three command indicators, four operand bits, four latent coordinates), a hidden layer, and eight outputs (four visible predictions and four next-state coordinates). Logic widths 64 and 128 have 1,216 and 2,432 parameters; the corresponding MLPs have 1,288 and 2,568. Four initialization seeds per configuration give 16 runs. Training uses Adam at 0.003, batches of 64, and output-only mean squared error, with a planned budget of 50,000 updates and checkpoints every 500.
+
+The fixed training set contains 512 eight-instruction programs and covers all 288 valid register/instruction transitions. Monitoring uses 128 unseen eight-instruction programs and 64 programs of length 32. This tests new compositions of familiar transitions, rather than withholding individual instructions. The generator uses ADD/HOLD/RESET probabilities 0.60/0.25/0.15, with uniform ADD operands. Only one dataset split is currently tested.
+
+Fresh stress tests include 256-instruction programs with and without resets, 1,024 repeated increments, repeated additions of 15, long holds beginning from every register value, and reset/overflow combinations. These distinguish short-example fitting from stable memory over long programs. Passing them is finite evidence, not an arbitrary-length certificate. Training is in progress; no successful accumulator or grokking claim is made yet.
+
+```bash
+python -m tests.test_accumulator
+python -m experiments.accumulator --kind logic --width 128 --steps 50000
+python -m experiments.accumulator --kind mlp --width 128 --steps 50000
+python -m analysis.accumulator
+```
+
+Use width 64 for the smaller models and `--resume` to extend an existing run. The tests independently check all 288 transitions, disjoint training/held-out programs, and gradient flow into the unsupervised memory outputs.
+
 ## Other experiments and repository scope
 
 **Attempt to induce a generalization gap.** We screened 64 runs across both architectures, two moderate widths, eight initialization seeds, and 16 or 32 training sequences. Every training subset contained all eight local neighborhoods. No run met the declared sustained-gap criterion: perfect training with at least 1% held-out or long-sequence error for five consecutive checks spanning 1,000 updates. At the 250-update evaluation resolution, 61 runs first showed perfect train and monitoring predictions at update 250; the other three did so at 500. One run had a short observed lag from 250 to 500. All final models passed a new 64-by-1,000 sequence validation set without errors. These results cover one nested dataset split and selected initialization schemes, not all possible settings. Consequently, no run qualified for the conditional 200k-update extension. See [protocol and findings](runs/rule30_gap/findings.txt), [all trial results](runs/rule30_gap/results.json), and [learning curves](runs/rule30_gap/gap_screen.png).
