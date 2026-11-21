@@ -367,14 +367,14 @@
       "sha256": "5cf60cbf4e815bbe4246b62792e36611c0c09aa63bd11f96aa2707eac5ae6a45"
     },
     {
+      "path": "runs/rule30_weight_space/comparison-template.html",
+      "bytes": 11309,
+      "sha256": "f827dc664dcf4a1688895ea6e3db9698f1c08354635b8da20ba6a64ae7ccd4e1"
+    },
+    {
       "path": "runs/rule30_weight_space/crossing.pt",
       "bytes": 51928,
       "sha256": "48c833471f8d44f697c1ef69c195bb8652fe4e04aa623f45f977bf2d58bac8bf"
-    },
-    {
-      "path": "runs/rule30_weight_space/dag-template.html",
-      "bytes": 7471,
-      "sha256": "a029ec487dd50390ab4356177665a0a5c76d710205a1a48619a98386cce5ce93"
     },
     {
       "path": "runs/rule30_weight_space/findings.txt",
@@ -397,14 +397,24 @@
       "sha256": "7c5278380ec8f120fc195119a04a4345e62e6d438e097bceebe26e5eeb694d3b"
     },
     {
+      "path": "runs/rule30_weight_space/mlp_analysis.json",
+      "bytes": 526186,
+      "sha256": "20d97b709275df3de7bf2ca53d0a6d8211808ff1932a22d99e67dc483b73b041"
+    },
+    {
+      "path": "runs/rule30_weight_space/mlp_trajectory.pt",
+      "bytes": 130074,
+      "sha256": "112620ae79ec284a1f029c40378761618a1936e77092de3e92c3fe6a90230fbe"
+    },
+    {
       "path": "runs/rule30_weight_space/original_large_model.json",
       "bytes": 6613,
       "sha256": "011f30efd9c909c08a77a846e465ec7c17dad58141f26c00f963d76d85a6a700"
     },
     {
       "path": "runs/rule30_weight_space/rule30-weighted-dag.html",
-      "bytes": 479101,
-      "sha256": "8da911d9a06b0170d7f9ab582ccad4918db5d89d4226cd3e9108eb147d3cafa3"
+      "bytes": 395863,
+      "sha256": "5752b385bd69221746a1a77a4aeffaab339e9ace306d41cec838be7e5b6bbff8"
     },
     {
       "path": "runs/rule30_weight_space/trajectory.pt",

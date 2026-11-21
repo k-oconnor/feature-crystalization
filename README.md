@@ -23,9 +23,11 @@ Run commands from the repository root using `python -m package.module`; no edita
 
 ## Explore the extracted DAG
 
-Download or clone the repository and open [docs/weighted-dag.html](docs/weighted-dag.html) in a browser. GitHub's file viewer shows HTML source, so download it to interact. The standalone view contains all 2,001 checkpoints, a step slider, all eight input neighborhoods, actual learned weights, and intermediate activations. No Python server is required.
+Download or clone the repository and open [docs/weighted-dag.html](docs/weighted-dag.html) in a browser. GitHub's file viewer shows HTML source, so download it to interact. The standalone view compares the **11-parameter logic network and 16-parameter MLP side by side**, with 2,001 frozen updates per model, a shared step slider and neighborhood selector, every weight and bias, hidden activations, outputs, and all-length certificate status. No Python server or network connection is required.
 
 Select neighborhood **100**, then compare updates **509**, **510**, and **1,250**. Before exact memory forms, the visualization evaluates an isolated three-cell probe with zero outer recurrent states; it does not assume that a general sequence already reduces to three bits. Its all-length certificate status is computed separately.
+
+The selected MLP replay first reaches perfect training and a positive all-length certificate at **642**; compare **641 → 642** as well. Both runs use Adam 0.003, the same data, batch size, and shuffle schedule, but different selected successful initializations. This is a mechanistic comparison, not evidence of typical speed superiority. At update 1,250, the MLP replay differs from its original batched-search checkpoint by at most 0.000327 per weight; it is certified independently. Logic certificate margins are in output units, MLP margins in pre-sigmoid logit units, so their signs—but not their raw magnitudes—are directly comparable.
 
 ## 1. The task: whole sequences, local teacher
 
@@ -203,7 +205,9 @@ python -m tests.test_rule30_weight_space
 python -m analysis.explore_rule30_weights
 python -m analysis.rule30_weight_mechanism
 python -m tests.test_rule30_weight_space
+python -m analysis.replay_mlp_weights
 python -m tools.build_rule30_dag
+python -m tests.test_dag_comparison
 ```
 
 The analysis scripts regenerate their named output files under `runs/rule30_weight_space/`. The bundled checkpoints and results permit verification without retraining. `build_rule30_dag.py` writes both an inline fragment and the self-contained browser version under `docs/`, with no external resources or server required.

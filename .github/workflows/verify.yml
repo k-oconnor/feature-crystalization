@@ -21,3 +21,5 @@ jobs:
           python -m tests.test_rule30_weight_space
       - name: Rebuild the interactive DAG
         run: python -m tools.build_rule30_dag
+      - name: Verify comparison data and MLP replay certificates
+        run: python -m tests.test_dag_comparison

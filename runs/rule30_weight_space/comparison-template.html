@@ -1,0 +1,74 @@
+<div id="comparison">
+<h2>Rule 30: two learned computations</h2>
+<div class="controls"><label>Checkpoint<select id="preset"><option value="0">Initialization</option><option value="279">279 · logic exact memory</option><option value="509">509 · before logic switch</option><option value="510" selected>510 · logic certified</option><option value="641">641 · before MLP certificate</option><option value="642">642 · MLP certified</option><option value="1250">1250 · settled circuits</option><option value="2000">2000 · late</option></select></label><label>Optimizer update <output id="step-label">510</output><input id="step" type="range" min="0" max="2000" value="510"></label></div>
+<div id="patterns" aria-label="Select the same neighborhood for both models"></div>
+<div class="panels"><section id="logic"><h3>Logic · 11 parameters · seed 8</h3><div class="status" aria-live="polite"></div><svg role="img" aria-label="Weighted logic DAG"></svg><div class="result"></div></section><section id="mlp"><h3>MLP · 16 parameters · seed 6</h3><div class="status" aria-live="polite"></div><svg role="img" aria-label="ReLU and sigmoid DAG"></svg><div class="result"></div></section></div>
+<div id="detail" aria-live="polite"></div>
+<details><summary>All eight neighborhoods</summary><div class="table-wrap"><table><thead><tr><th>LCR</th><th>Target</th><th>Logic output</th><th>MLP output</th><th>Logic A / B</th><th>MLP H1 / H2</th></tr></thead><tbody id="truth"></tbody></table></div></details>
+<details><summary>Protocol, arithmetic, and replay qualifications</summary>
+<p>Both models use one recurrent state, one encoder hidden unit, and two decoder hidden units; the encoder is shared across positions and scan directions. Same exhaustive length-eight training set, Adam 0.003, batch 128, and shuffle seed 7191. These are selected successful initializations, not a comparison of typical learning speed or success probability.</p>
+<p>The diagrams evaluate isolated three-cell probes with zero outer recurrent states. Before locality is learned, these activations may differ in longer contexts. All-length certificates separately bound every prior state in [0,1] and all boundary cases.</p>
+<p>Logic: AND = clip(1 − Σ |w| × unsatisfied literal); OR = clip(Σ |w| × satisfied literal). Negative weights select complemented inputs. Clip restricts values to [0,1]. MLP: hidden = ReLU(weighted sum + bias); encoder state and output = sigmoid(weighted sum + bias). ReLU activations are not capped at one.</p>
+<p>Certificate units differ: logic uses signed output distance from ½; MLP uses signed pre-sigmoid logit. Signs establish correctness; the magnitudes are not directly comparable. Nonpositive bounds are inconclusive. Certificates interpret stored weights in real arithmetic; the browser uses double precision for probe activations.</p>
+<p id="replay"></p></details>
+<div class="caption">Frozen replay weights · 2,001 updates per model · weights displayed rounded · shared selected input</div>
+</div>
+<style>
+#comparison{display:flex;flex-direction:column;gap:16px}#comparison h3{font-size:18px;margin:0 0 8px}
+#comparison .controls{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:end}#comparison label{display:flex;flex-direction:column;gap:6px}
+#comparison input,#comparison select,#comparison button{font:inherit}#comparison select,#comparison button{padding:9px;border:1px solid var(--border);border-radius:6px;color:var(--foreground);background:var(--background)}
+#comparison input{width:100%;accent-color:var(--viz-series-1)}#comparison button[aria-pressed=true]{background:var(--foreground);color:var(--background)}
+#comparison .panels{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}#comparison #patterns{display:grid;grid-template-columns:repeat(8,1fr);gap:8px}
+#comparison svg{display:block;width:100%}#comparison .status,#comparison .result{line-height:1.5;font-variant-numeric:tabular-nums}
+#comparison .node{fill:var(--card);stroke:var(--border)}#comparison .edge{fill:none;stroke:var(--muted-foreground);stroke-width:1.2}#comparison .label{fill:var(--foreground);font-size:12px}
+#comparison .caption{color:var(--muted-foreground);font-size:12px}#comparison .table-wrap{overflow-x:auto}#comparison table{width:100%;border-collapse:collapse}#comparison td,#comparison th{padding:8px;text-align:right;border-bottom:1px solid var(--border)}#comparison p{line-height:1.55}
+@media(max-width:950px){#comparison .panels{grid-template-columns:1fr}}@media(max-width:500px){#comparison .controls{grid-template-columns:1fr}#comparison #patterns{grid-template-columns:repeat(4,1fr)}}
+</style>
+<script>
+(()=>{
+const data=__DAG_DATA__,root=document.getElementById('comparison');
+for(const k of ['logic','mlp'])data[k].weights=new Float32Array(Uint8Array.from(atob(data[k].packed),c=>c.charCodeAt(0)).buffer);
+let step=510,pattern=4;const slider=root.querySelector('#step'),preset=root.querySelector('#preset');
+const clip=x=>Math.max(0,Math.min(1,x)),relu=x=>Math.max(0,x),sigmoid=x=>1/(1+Math.exp(-x));
+const and=(x,w)=>clip(1-x.reduce((s,v,i)=>s+Math.abs(w[i])*(w[i]>=0?1-v:v),0));
+const head=(x,w)=>clip(x.reduce((s,v,i)=>s+Math.abs(w[i])*(w[i]>=0?v:1-v),0));
+function weights(k){const d=data[k];return d.weights.subarray(step*d.count,(step+1)*d.count);}
+function compute(k,w,n){
+const L=(n>>2)&1,C=(n>>1)&1,R=n&1;let l,r,A,B,z,y;
+if(k==='logic'){const enc=b=>head([and([b,0],[w[0],w[1]])],[w[2]]);l=enc(L);r=enc(R);A=and([l,C,r],[w[3],w[5],w[7]]);B=and([l,C,r],[w[4],w[6],w[8]]);y=head([A,B],[w[9],w[10]]);z=null;}
+else{const enc=b=>sigmoid(w[3]*relu(w[0]*b+w[2])+w[4]);l=enc(L);r=enc(R);A=relu(w[5]*l+w[6]*C+w[7]*r+w[11]);B=relu(w[8]*l+w[9]*C+w[10]*r+w[12]);z=w[13]*A+w[14]*B+w[15];y=sigmoid(z);}
+return{L,C,R,l,r,A,B,z,y,pred:Number(y>=.5),target:L^(C|R)};}
+const fmt=x=>x.toFixed(6),signed=x=>(x>=0?'+':'')+x.toFixed(5);
+const text=(x,y,t)=>`<text class="label" x="${x}" y="${y}" text-anchor="middle">${t}</text>`;
+const box=(x,y,w,h,title,lines)=>`<rect class="node" x="${x-w/2}" y="${y}" width="${w}" height="${h}" rx="6"/>`+text(x,y+21,title)+lines.map((t,i)=>text(x,y+43+i*20,t)).join('');
+const edge=(x,y,a,b)=>`<path class="edge" d="M${x},${y} C${x},${(y+b)/2} ${a},${(y+b)/2} ${a},${b}"/>`;
+function graph(k,w,v){
+const panel=root.querySelector('#'+k),svg=panel.querySelector('svg'),W=Math.max(280,svg.clientWidth),small=W<460,mid=W/2,ay=330,by=small?520:330,ax=small?mid:W*.25,bx=small?mid:W*.75,cw=small?Math.min(W-36,300):W*.46,outY=small?730:550;
+svg.setAttribute('viewBox',`0 0 ${W} ${outY+110}`);svg.setAttribute('height',outY+110);
+const enc=k==='logic'?[`bit ${signed(w[0])} · history ${signed(w[1])}`,`AND → head ${signed(w[2])} → clip`]:[`bit ${signed(w[0])} · history ${signed(w[1])}`,`ReLU bias ${signed(w[2])}`,`sigmoid head ${signed(w[3])} · bias ${signed(w[4])}`];
+let s=`<title>${k}, update ${step}, input ${pattern.toString(2).padStart(3,'0')}</title>`+box(mid,8,Math.min(W-12,490),145,`Shared encoder · ${k==='logic'?3:5} weights`,enc);
+const xs=[W*.16,W*.5,W*.84];
+for(const[i,name,value]of [[0,`L = ${v.L}`,v.l],[1,`C = ${v.C}`,v.C],[2,`R = ${v.R}`,v.r]]){
+if(i!==1)s+=edge(mid+(i===0?-W*.2:W*.2),153,xs[i],205);
+s+=box(xs[i],205,W*.29,65,i===1?'Center input':name+' → state',[fmt(value)]);s+=edge(xs[i],270,ax+(i-1)*cw*.25,ay);
+if(!small)s+=edge(xs[i],270,bx+(i-1)*cw*.25,by);else{const lane=i===2?W-5:5+i*6,end=i===2?bx+cw/2:bx-cw/2;s+=`<path class="edge" d="M${xs[i]},270 V${285+i*12} H${lane} V${by+25+i*15} H${end}"/>`;}}
+const a=k==='logic'?[w[3],w[5],w[7]]:[w[5],w[6],w[7]],b=k==='logic'?[w[4],w[6],w[8]]:[w[8],w[9],w[10]];
+for(const[x,y,ws,j,value]of [[ax,ay,a,0,v.A],[bx,by,b,1,v.B]]){const lines=[`L ${signed(ws[0])}`,`C ${signed(ws[1])} · R ${signed(ws[2])}`,k==='mlp'?`bias ${signed(w[11+j])}`:'signed literals → clip',`activation ${fmt(value)}`,`head ${signed(w[(k==='logic'?9:13)+j])}`];s+=box(x,y,cw,160,k==='logic'?`Weighted AND ${j?'B':'A'}`:`ReLU H${j+1}`,lines);}
+if(!small)s+=edge(ax,ay+160,mid-30,outY);else s+=`<path class="edge" d="M${ax-cw/2},${ay+130} H18 V${outY+25} H${mid-Math.min(W-20,390)/2}"/>`;
+s+=edge(bx,by+160,mid+30,outY);
+const lines=k==='logic'?[`output ${fmt(v.y)} → prediction ${v.pred}`]:[`bias ${signed(w[15])} · logit ${fmt(v.z)}`,`output ${fmt(v.y)} → prediction ${v.pred}`];
+s+=box(mid,outY,Math.min(W-20,390),95,k==='logic'?'Weighted OR → clip → threshold ½':'Affine → sigmoid → threshold ½',lines);svg.innerHTML=s;
+const m=data[k].metrics[step];panel.querySelector('.status').textContent=`${m[0]>0?'Certified for all lengths':'Not certified'} · train errors ${m[1]}/2,048 · ${k==='logic'?'output':'logit'} margin ${fmt(m[0])}`;
+panel.querySelector('.result').textContent=`${pattern.toString(2).padStart(3,'0')} → ${v.pred}; target ${v.target} · ${v.pred===v.target?'correct':'incorrect'} · output ${fmt(v.y)}`;}
+function render(){slider.value=step;root.querySelector('#step-label').textContent=step;preset.value=[...preset.options].some(o=>+o.value===step)?String(step):'';
+const lw=weights('logic'),mw=weights('mlp'),l=compute('logic',lw,pattern),m=compute('mlp',mw,pattern);graph('logic',lw,l);graph('mlp',mw,m);
+const buttons=root.querySelector('#patterns');buttons.replaceChildren();for(let n=0;n<8;n++){const b=document.createElement('button');b.type='button';b.textContent=n.toString(2).padStart(3,'0');b.setAttribute('aria-pressed',String(n===pattern));b.setAttribute('aria-label','Select neighborhood '+b.textContent);b.onclick=()=>{pattern=n;render();save();};buttons.appendChild(b);}
+root.querySelector('#detail').textContent=`Same input ${pattern.toString(2).padStart(3,'0')} · logic ${fmt(l.y)} · MLP ${fmt(m.y)} · target ${l.target}`;
+root.querySelector('#truth').innerHTML=Array.from({length:8},(_,n)=>{const a=compute('logic',lw,n),b=compute('mlp',mw,n);return `<tr><td>${n.toString(2).padStart(3,'0')}</td><td>${a.target}</td><td>${fmt(a.y)} (${a.pred})</td><td>${fmt(b.y)} (${b.pred})</td><td>${fmt(a.A)} / ${fmt(a.B)}</td><td>${fmt(b.A)} / ${fmt(b.B)}</td></tr>`;}).join('');}
+function save(){window.openai?.setWidgetState?.({modelContent:{step,neighborhood:pattern.toString(2).padStart(3,'0'),comparison:'11-parameter logic / 16-parameter MLP'},privateContent:{step,pattern}})?.catch(()=>{});}
+function restore(s){const p=s?.privateContent;if(p&&Number.isInteger(p.step)&&p.step>=0&&p.step<=2000&&Number.isInteger(p.pattern)&&p.pattern>=0&&p.pattern<8){step=p.step;pattern=p.pattern;}}
+root.querySelector('#replay').textContent=`Independent single-model replays of selected batched-search runs. Maximum weight differences at update 1,250: logic ${data.logic.deviation.toExponential(3)}, MLP ${data.mlp.deviation.toExponential(3)}. Neither replay is claimed to be bitwise identical. MLP first perfect training and positive certificate: ${data.mlp.first}; logic: 510.`;
+slider.oninput=()=>{step=+slider.value;render();};slider.onchange=save;preset.onchange=()=>{if(preset.value!==''){step=+preset.value;render();save();}};
+restore(window.openai?.widgetState);render();window.addEventListener('openai:set_globals',e=>{restore(e.detail?.globals?.widgetState);render();});let lastWidth=0;new ResizeObserver(()=>{const width=root.clientWidth;if(width!==lastWidth){lastWidth=width;render();}}).observe(root);
+})();
+</script>
