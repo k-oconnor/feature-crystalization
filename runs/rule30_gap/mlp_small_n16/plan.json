@@ -1,0 +1,89 @@
+{
+  "configs": [
+    {
+      "kind": "mlp",
+      "s": 4,
+      "e": 8,
+      "d": 32,
+      "seed": 0,
+      "init": "default"
+    },
+    {
+      "kind": "mlp",
+      "s": 4,
+      "e": 8,
+      "d": 32,
+      "seed": 1,
+      "init": "default"
+    },
+    {
+      "kind": "mlp",
+      "s": 4,
+      "e": 8,
+      "d": 32,
+      "seed": 2,
+      "init": "default"
+    },
+    {
+      "kind": "mlp",
+      "s": 4,
+      "e": 8,
+      "d": 32,
+      "seed": 3,
+      "init": "default"
+    },
+    {
+      "kind": "mlp",
+      "s": 4,
+      "e": 8,
+      "d": 32,
+      "seed": 4,
+      "init": "default"
+    },
+    {
+      "kind": "mlp",
+      "s": 4,
+      "e": 8,
+      "d": 32,
+      "seed": 5,
+      "init": "default"
+    },
+    {
+      "kind": "mlp",
+      "s": 4,
+      "e": 8,
+      "d": 32,
+      "seed": 6,
+      "init": "default"
+    },
+    {
+      "kind": "mlp",
+      "s": 4,
+      "e": 8,
+      "d": 32,
+      "seed": 7,
+      "init": "default"
+    }
+  ],
+  "parameters": 437,
+  "lr": 0.003,
+  "optimizer": "Adam",
+  "weight_decay": 0,
+  "batch_size": 16,
+  "loss": "MSE",
+  "data_seed": 20261121,
+  "steps": 5000,
+  "eval_every": 250,
+  "gap_definition": "Train errors = 0 and >=1% error on held-out length8 or length100 screen, at five consecutive checks spanning1000 updates.",
+  "pattern_counts": [
+    20,
+    11,
+    15,
+    18,
+    13,
+    12,
+    18,
+    21
+  ],
+  "evaluation": "240 unseen length8 strings and fixed64x100 sequences are monitoring sets."
+}

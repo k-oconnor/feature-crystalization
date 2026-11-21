@@ -1,0 +1,175 @@
+{
+  "plan": {
+    "configs": [
+      {
+        "kind": "mlp",
+        "s": 8,
+        "e": 16,
+        "d": 128,
+        "seed": 0,
+        "init": "default"
+      },
+      {
+        "kind": "mlp",
+        "s": 8,
+        "e": 16,
+        "d": 128,
+        "seed": 1,
+        "init": "default"
+      },
+      {
+        "kind": "mlp",
+        "s": 8,
+        "e": 16,
+        "d": 128,
+        "seed": 2,
+        "init": "default"
+      },
+      {
+        "kind": "mlp",
+        "s": 8,
+        "e": 16,
+        "d": 128,
+        "seed": 3,
+        "init": "default"
+      },
+      {
+        "kind": "mlp",
+        "s": 8,
+        "e": 16,
+        "d": 128,
+        "seed": 4,
+        "init": "default"
+      },
+      {
+        "kind": "mlp",
+        "s": 8,
+        "e": 16,
+        "d": 128,
+        "seed": 5,
+        "init": "default"
+      },
+      {
+        "kind": "mlp",
+        "s": 8,
+        "e": 16,
+        "d": 128,
+        "seed": 6,
+        "init": "default"
+      },
+      {
+        "kind": "mlp",
+        "s": 8,
+        "e": 16,
+        "d": 128,
+        "seed": 7,
+        "init": "default"
+      }
+    ],
+    "parameters": 2729,
+    "lr": 0.003,
+    "optimizer": "Adam",
+    "weight_decay": 0,
+    "batch_size": 32,
+    "loss": "MSE",
+    "data_seed": 20261121,
+    "steps": 5000,
+    "eval_every": 250,
+    "gap_definition": "Train errors = 0 and >=1% error on held-out length8 or length100 screen, at five consecutive checks spanning1000 updates.",
+    "pattern_counts": [
+      44,
+      31,
+      42,
+      28,
+      35,
+      21,
+      28,
+      27
+    ],
+    "evaluation": "224 unseen length8 strings and fixed64x100 sequences are monitoring sets."
+  },
+  "step": 5000,
+  "qualified": [],
+  "final": [
+    {
+      "seed": 0,
+      "train_errors": 0,
+      "heldout_errors": 0,
+      "long_errors": 0,
+      "train_mse": 2.784805417377356e-07,
+      "heldout_mse": 2.9300400683496264e-07,
+      "long_mse": 2.601560993298335e-07,
+      "gap_streak": 0
+    },
+    {
+      "seed": 1,
+      "train_errors": 0,
+      "heldout_errors": 0,
+      "long_errors": 0,
+      "train_mse": 2.2328967475004902e-07,
+      "heldout_mse": 2.2966253254708136e-07,
+      "long_mse": 1.9655482219604892e-07,
+      "gap_streak": 0
+    },
+    {
+      "seed": 2,
+      "train_errors": 0,
+      "heldout_errors": 0,
+      "long_errors": 0,
+      "train_mse": 2.624336161716201e-07,
+      "heldout_mse": 2.807382486480492e-07,
+      "long_mse": 2.2270070587637747e-07,
+      "gap_streak": 0
+    },
+    {
+      "seed": 3,
+      "train_errors": 0,
+      "heldout_errors": 0,
+      "long_errors": 0,
+      "train_mse": 3.69043497983057e-08,
+      "heldout_mse": 3.9494398862416347e-08,
+      "long_mse": 1.4452393948261033e-08,
+      "gap_streak": 0
+    },
+    {
+      "seed": 4,
+      "train_errors": 0,
+      "heldout_errors": 0,
+      "long_errors": 0,
+      "train_mse": 4.141663794143824e-07,
+      "heldout_mse": 4.2096795027646294e-07,
+      "long_mse": 3.276785776051838e-07,
+      "gap_streak": 0
+    },
+    {
+      "seed": 5,
+      "train_errors": 0,
+      "heldout_errors": 0,
+      "long_errors": 0,
+      "train_mse": 1.581927904226177e-07,
+      "heldout_mse": 1.6495712884534441e-07,
+      "long_mse": 1.2992067865980061e-07,
+      "gap_streak": 0
+    },
+    {
+      "seed": 6,
+      "train_errors": 0,
+      "heldout_errors": 0,
+      "long_errors": 0,
+      "train_mse": 2.1578243547537568e-07,
+      "heldout_mse": 2.2500891816434887e-07,
+      "long_mse": 1.894836003657474e-07,
+      "gap_streak": 0
+    },
+    {
+      "seed": 7,
+      "train_errors": 0,
+      "heldout_errors": 0,
+      "long_errors": 0,
+      "train_mse": 2.400812206815317e-07,
+      "heldout_mse": 2.538943988383835e-07,
+      "long_mse": 2.2704861635247653e-07,
+      "gap_streak": 0
+    }
+  ]
+}
