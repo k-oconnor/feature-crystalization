@@ -26,3 +26,7 @@ jobs:
         run: python -m tools.build_rule30_dag
       - name: Verify comparison data and MLP replay certificates
         run: python -m tests.test_dag_comparison
+      - name: Rebuild and verify the learned-adder explorer
+        run: |
+          python -m tools.build_serial_viz
+          python -m tests.test_serial_visualization

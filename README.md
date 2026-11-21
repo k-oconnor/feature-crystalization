@@ -229,6 +229,10 @@ The search requires three consecutive perfect train/screen evaluations 250 updat
 
 **We give the model examples of sums and a place to remember something. It must learn what that memory means.** Unlike Rule 30's neighboring-bit memory, addition requires a state that summarizes a computation over the preceding operand bits.
 
+**[Explore: Inside a learned adder](docs/learned-adder.html).** Download or clone the repository and open this self-contained HTML file in a browser; GitHub's file viewer shows its source. Compare logic and MLP checkpoints, step through an addition, inspect the learned memory and carry regions, and replace memory at a chosen position to see its effect on the remaining sum. The checkpoint selector includes the plateau, error spike, recovery, and final certified models. Input operands can contain up to 64 binary digits.
+
+[![The interactive adder compares cell computations, memory regions, and carry interventions](docs/learned-adder-preview.png)](docs/learned-adder.html)
+
 ### The unspecified mechanism
 
 Two binary operands arrive **least-significant bit first**. At each position, a single shared cell receives the current operand bits and a scalar state:
@@ -303,7 +307,7 @@ The bottom panels retrospectively color the frozen scalar states by true carry. 
 
 Failures are informative too. Some models fit short training examples perfectly but fail long carry chains. Two additional MLPs pass the finite final tests without receiving our interval certificate; failure of the certificate search is inconclusive. Under the configurations tested, the MLP learns more reliably than the logic model. Different training budgets and selected initialization schemes preclude a broad architectural ranking.
 
-**The result is a learned memory mechanism whose meaning, output behavior, and state transitions can be checked.** The central story is examples of sums → a need for memory → learned carry representations → an inductive certificate. A synchronized interactive adder and causal analysis around the error spike remain follow-up work; the current interactive HTML covers Experiment 1.
+**The result is a learned memory mechanism whose meaning, output behavior, and state transitions can be checked.** The central story is examples of sums → a need for memory → learned carry representations → an inductive certificate. The interactive adder now supports state interventions and synchronized checkpoint inspection. A causal explanation of the error spike remains follow-up work. The selected logic run first receives a certificate at sampled update 7,500, but certification is not continuous afterward; the viewer displays checkpoint-specific status rather than assuming permanent success.
 
 ### Verify or reproduce Experiment 2
 
@@ -313,9 +317,13 @@ The committed checkpoints let you verify the result without retraining:
 python -m tests.test_serial_addition
 python -m tests.test_serial_certificate
 python -m analysis.plot_serial_addition
+python -m tools.build_serial_viz
+python -m tests.test_serial_visualization
 ```
 
 The first test also checks an explicitly constructed seven-clause capacity witness against independent integer sums. That witness is separate from—and is not counted among—the randomly initialized learned successes. The certificate test verifies checkpoint hashes, all invariant transitions and initial cases, and rejects corrupted sum heads.
+
+The explorer rebuilds from the committed compact [visualization data](runs/serial_addition/visualization_data.json), containing 201 frozen checkpoints for each selected model. Its test rechecks all 289 displayed positive invariant certificates and creates numerical fixtures; browser validation separately compared 196 displayed sum/state values against PyTorch and checked interventions. Regenerating that compact dataset with `python -m analysis.export_serial_viz` requires the intermediate training checkpoints, which are retained locally or recreated by training.
 
 To train from scratch, use a clean checkout without generated run folders, or preserve and move the relevant existing folder first; the trainer refuses to overwrite an existing run:
 

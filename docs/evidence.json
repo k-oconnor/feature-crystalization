@@ -990,6 +990,11 @@
       "path": "runs/serial_addition/screen10000_results.json",
       "bytes": 25007,
       "sha256": "ca0ba261b2a8d6ffa60d01a464495208d20df385ef3c6e213ce0abc4a476faf7"
+    },
+    {
+      "path": "runs/serial_addition/visualization_data.json",
+      "bytes": 397977,
+      "sha256": "48d4520bb80e4b4f73b35926b037ec5285e21bdc6408ab644ede1205ee5dc281"
     }
   ]
 }
