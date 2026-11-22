@@ -402,12 +402,35 @@ The rollout results are finite validation. They use seed 902671; initial rows ar
 
 All16 runs are being extended to one million updates with the final Adam learning rate, 0.000003, and preserved moments. The reported plots and validation above describe the saved100k checkpoints. Longer training tests stability and possible further learning; finite training duration alone cannot establish arbitrary generalization.
 
+### When the interpreter crystallizes
+
+We replayed every update0–3000 of the successful99-weight Logic run (seed1), retaining the selected model's weights at every step. All four independently saved checkpoints at0,1000,2000,3000 match the replay bit for bit across all four training seeds. The replay preserves Adam moments and the original minibatch RNG.
+
+![Per-update formation of neighbor memory, all-rule correctness, and individual clause predicates](runs/rule_interpreter_crystallization/formation.png)
+
+Three milestones separate distinct properties:
+
+- **Update546:** the recurrent encoder becomes exactly `h_next = x` on binary inputs for every prior state in [0,1]. It now remembers the adjacent bit and discards earlier history.
+- **Update1509:** the complete decoder first passes our exact arbitrary-row-length binary decision certificate across all256 rules and all boundary cases. Every earlier replayed update has an exact nonpositive bound witness for this certificate. This statement concerns the certificate's onset, not a claim that an interval failure alone proves behavioral failure.
+- **Update1969:** all eight individually thresholded weighted clause contributions match their eventual WSP predicates over all2048 Boolean inputs, as checked in float64 at every update. Those matches persist through the end of the3000-update replay. At100k, all eight predicates are additionally verified with exact rational arithmetic.
+
+The last actual error at1508 is **Rule150, neighborhood100**, whose correct output is1. Its prediction moves from0.4965402316 to0.5002331066 at1509. Only clause4 contributes to that case at those two checkpoints. Replacing all clause weights while retaining the old heads does not fix it, nor does replacing the heads alone. Reverting either of two individual program-input weights (r2 or r6 into clause4), or its head weight, independently restores the error; these reversions are also checked with exact rational arithmetic. No single changed decoder weight suffices to fix the old model on all2048 binary cases. The complete update has L2 norm0.006733 against a weight norm6.31739.
+
+The whole computation becomes correct before every clause has its final individual Boolean interpretation. At1509, **85 positive rule/neighborhood cases** have no individual weighted clause contribution above0.5, but their sum crosses the decision threshold. For example, Rule17 on100 produces0.83771 by combining contributions0.36231 and0.47540. These are measured contributions, not an inferred hidden program.
+
+![WSP and learned decoder weights, with columns aligned by their verified Boolean predicates](runs/rule_interpreter_crystallization/wsp_weight_comparison.png)
+
+At100k, the learned clauses correspond to neighborhoods `110, 010, 000, 101, 100, 001, 111, 011`, respectively. For each clause j, thresholding its weighted contribution at0.5 is exactly equivalent to **“the neighborhood matches its assigned pattern AND that pattern's rule bit is1.”** This is the same Boolean basis used in WSP, up to clause permutation. The analog activations are not identical: learned clauses can retain subthreshold responses on other cases, and head weights compensate for different activation scales. We therefore distinguish exact Boolean predicate equivalence from equality of the continuous computations.
+
+The [mechanism report](runs/rule_interpreter_crystallization/mechanism.json), [exact bounds and clause alignment](runs/rule_interpreter_crystallization/analysis.json), and frozen before/after checkpoints support these claims. They describe one selected successful seed and do not establish delayed grokking or a universal learning trajectory.
+
 ### Verify or reproduce Experiment 4
 
 ```bash
 python -m tests.test_learn_all_rules
 python -m analysis.validate_learned_rules --kind logic --width 8 --seed 1 --step 100000
 python -m analysis.certify_rule_interpreter
+python -m tests.test_rule_interpreter_crystallization
 python -m analysis.plot_learn_all_rules
 ```
 

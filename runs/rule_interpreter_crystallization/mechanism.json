@@ -1,0 +1,206 @@
+{
+  "hybrids": {
+    "before": {
+      "errors": 1,
+      "min_margin": -0.0034597684301118647
+    },
+    "after": {
+      "errors": 0,
+      "min_margin": 0.0002331065668315091
+    },
+    "new_clauses_old_heads": {
+      "errors": 1,
+      "min_margin": -5.793906780127145e-05
+    },
+    "old_clauses_new_heads": {
+      "errors": 1,
+      "min_margin": -0.003170703200136016
+    }
+  },
+  "single_weight_interventions": [
+    {
+      "flat_index": 47,
+      "parameter": "decoder.clause_weights",
+      "coordinate": [
+        5,
+        4
+      ],
+      "before": -0.062125880271196365,
+      "after": -0.06101793423295021,
+      "replacing_only_this": {
+        "errors": 1,
+        "min_margin": -0.0023299292320828613
+      },
+      "reverting_only_this": {
+        "errors": 1,
+        "min_margin": -0.0008973903769486924
+      }
+    },
+    {
+      "flat_index": 79,
+      "parameter": "decoder.clause_weights",
+      "coordinate": [
+        9,
+        4
+      ],
+      "before": 0.4054672420024872,
+      "after": 0.40371355414390564,
+      "replacing_only_this": {
+        "errors": 1,
+        "min_margin": -0.0016714274682456676
+      },
+      "reverting_only_this": {
+        "errors": 1,
+        "min_margin": -0.0015562754933355905
+      }
+    },
+    {
+      "flat_index": 95,
+      "parameter": "decoder.head_weights",
+      "coordinate": [
+        4,
+        0
+      ],
+      "before": 1.0197601318359375,
+      "after": 1.0203537940979004,
+      "replacing_only_this": {
+        "errors": 1,
+        "min_margin": -0.003170703200136016
+      },
+      "reverting_only_this": {
+        "errors": 1,
+        "min_margin": -5.793906780127145e-05
+      }
+    }
+  ],
+  "last_errors": [
+    {
+      "rule": 150,
+      "pattern": "100",
+      "target": 1,
+      "before": 0.49654023156988814,
+      "after": 0.5002331065668315,
+      "before_contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.49654023156988814,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "after_contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5002331065668315,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "clause_milestones": [
+    {
+      "clause": 0,
+      "pattern": "110",
+      "first_exact_boolean_match_in_float64": 1969,
+      "stable_through_3000_from": 1969
+    },
+    {
+      "clause": 1,
+      "pattern": "010",
+      "first_exact_boolean_match_in_float64": 778,
+      "stable_through_3000_from": 778
+    },
+    {
+      "clause": 2,
+      "pattern": "000",
+      "first_exact_boolean_match_in_float64": 1285,
+      "stable_through_3000_from": 1285
+    },
+    {
+      "clause": 3,
+      "pattern": "101",
+      "first_exact_boolean_match_in_float64": 1266,
+      "stable_through_3000_from": 1266
+    },
+    {
+      "clause": 4,
+      "pattern": "100",
+      "first_exact_boolean_match_in_float64": 1631,
+      "stable_through_3000_from": 1631
+    },
+    {
+      "clause": 5,
+      "pattern": "001",
+      "first_exact_boolean_match_in_float64": 1316,
+      "stable_through_3000_from": 1316
+    },
+    {
+      "clause": 6,
+      "pattern": "111",
+      "first_exact_boolean_match_in_float64": 1244,
+      "stable_through_3000_from": 1244
+    },
+    {
+      "clause": 7,
+      "pattern": "011",
+      "first_exact_boolean_match_in_float64": 952,
+      "stable_through_3000_from": 952
+    }
+  ],
+  "cooperative_positive_cases_at_first_certificate": 85,
+  "cooperative_examples": [
+    {
+      "rule": 17,
+      "pattern": "100",
+      "contributions": [
+        0.0,
+        0.0,
+        0.36230709842060227,
+        0.0,
+        0.47539952925238804,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "output": 0.8377066276729903
+    },
+    {
+      "rule": 19,
+      "pattern": "100",
+      "contributions": [
+        0.0,
+        0.0,
+        0.359412196196928,
+        0.0,
+        0.46688629185921204,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "output": 0.82629848805614
+    },
+    {
+      "rule": 21,
+      "pattern": "100",
+      "contributions": [
+        0.0,
+        0.0,
+        0.36346789021696907,
+        0.0,
+        0.41313964854978114,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "output": 0.7766075387667501
+    }
+  ],
+  "update_l2": 0.006733205862622881,
+  "weight_norm": 6.3173888210149,
+  "scope": "Float64 evaluations of stored weights on all2048 binary rule/neighborhood inputs; encoder is already certified identity at both crossing checkpoints. Per-clause threshold is applied to weighted contribution, not raw activation. Final100k clause equivalence has separate exact rational verification."
+}

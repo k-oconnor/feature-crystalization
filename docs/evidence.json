@@ -102,9 +102,24 @@
       "sha256": "35a1c59858ff0afbed5bb1b4863c840ea26f3b6bf7f8f4120617a3f10566e062"
     },
     {
+      "path": "runs/learn_all_rules/logic_w8/step_000000.pt",
+      "bytes": 9541,
+      "sha256": "5ecaac605acb490b4ec83d5cad208c103b3e21d57be595c01b4ff00cd3406000"
+    },
+    {
+      "path": "runs/learn_all_rules/logic_w8/step_001000.pt",
+      "bytes": 15628,
+      "sha256": "111b60a797b6847e39c6f3e7326b74167ea5e4312a4c095943226f34c841d8be"
+    },
+    {
       "path": "runs/learn_all_rules/logic_w8/step_002000.pt",
       "bytes": 15628,
       "sha256": "87ccb71ac9c1023e9ad78168a5c03f286559736696d7b67bebe6041b722cc6fe"
+    },
+    {
+      "path": "runs/learn_all_rules/logic_w8/step_003000.pt",
+      "bytes": 15628,
+      "sha256": "9e2306fe122aa006a9ce6530f257b9865110e339418adc84f924a5ddbd1677f9"
     },
     {
       "path": "runs/learn_all_rules/logic_w8/step_100000.pt",
@@ -840,6 +855,61 @@
       "path": "runs/rule30_weight_space/weight_space.png",
       "bytes": 362681,
       "sha256": "b1f229880bb6695e21cbafb0223c7a3bc6df1e2809e60bea27df49b638df737f"
+    },
+    {
+      "path": "runs/rule_interpreter_crystallization/analysis.json",
+      "bytes": 4571,
+      "sha256": "13c91619548b227872734b7fe87765142a83acfe589796f3e8d680434714d6c5"
+    },
+    {
+      "path": "runs/rule_interpreter_crystallization/before_certificate.pt",
+      "bytes": 2891,
+      "sha256": "dd9b6ff138f80aac3c062285a07c2df1948c09665d27275857cc980b8b556bc2"
+    },
+    {
+      "path": "runs/rule_interpreter_crystallization/clause_trajectory.json",
+      "bytes": 1058393,
+      "sha256": "395f16f3d74626f707c4a87930b5131130dde50765f3f4a28dcfa3ba7927d89e"
+    },
+    {
+      "path": "runs/rule_interpreter_crystallization/first_certified.pt",
+      "bytes": 17212,
+      "sha256": "28b6ff9d33cb80a1245e33db46c4d73313dc6b738c7389fa8106438d46ca1d7d"
+    },
+    {
+      "path": "runs/rule_interpreter_crystallization/formation.pdf",
+      "bytes": 104128,
+      "sha256": "523819a01e9ad2ef1c104c1f1356fa860912186fd94cc8c4cf781b399de825fc"
+    },
+    {
+      "path": "runs/rule_interpreter_crystallization/formation.png",
+      "bytes": 275941,
+      "sha256": "aa60d06b1094d84289d3673553ff9aceb97b3618253ccb9b1f0fce43c7ff6af2"
+    },
+    {
+      "path": "runs/rule_interpreter_crystallization/mechanism.json",
+      "bytes": 4612,
+      "sha256": "bc8a1d662560adf6824b50ade17e1c834738087ac6791b4a5d0fd48c84077c17"
+    },
+    {
+      "path": "runs/rule_interpreter_crystallization/trajectory.json",
+      "bytes": 701325,
+      "sha256": "428c6cff4198e8fc15fc2bf05c451ee8e50b3a3ae626992a36445e512d388f3a"
+    },
+    {
+      "path": "runs/rule_interpreter_crystallization/trajectory.pt",
+      "bytes": 1214461,
+      "sha256": "7020da2f5f70e919f39b66c3d97da576d9967cc812cb9da8040fcf755e9ac9ae"
+    },
+    {
+      "path": "runs/rule_interpreter_crystallization/wsp_weight_comparison.pdf",
+      "bytes": 28233,
+      "sha256": "07210b3e7a99ecc732930491239fcf071c1eb541263d2f368bf7e793efdc6bb0"
+    },
+    {
+      "path": "runs/rule_interpreter_crystallization/wsp_weight_comparison.png",
+      "bytes": 87161,
+      "sha256": "e4a2f58a54139ddc738d5e24a7b68201c10da6f636488f0eff3128b927e7db26"
     },
     {
       "path": "runs/sequence_mlp_comparison/comparison.pdf",
