@@ -368,6 +368,19 @@ python -m tools.build_universal_ca
 
 The [verification report](runs/universal_ca/verification.json) and [fixed weights](runs/universal_ca/weights.json) distinguish this capacity construction from the learned results above. Rule numbering and enumeration follow [Wolfram's elementary CA classification](https://www.wolframscience.com/nks/p55--more-cellular-automata/).
 
+### Learning the shared rule interpreter (in progress)
+
+We are also training a single randomly initialized network per run to execute all 256 rules. The eight rule bits are supplied as inputs; neither neighbor-memory states nor conjunction activations are supervised, and the constructed weights are never used for initialization. Each rule contributes the same 32 eight-cell training strings (8,192 rule/string pairs total), covering all eight local neighborhoods. The remaining 224 strings per rule form the held-out set, and one fixed 64-cell row per rule monitors length generalization. All rules appear in training: this tests generalization to sequences and lengths, not to unseen rules.
+
+The screen uses four initialization seeds for each combination of logic/MLP and decoder width 8/32. Logic models have 99/387 parameters; the MLP counterparts have 110/422. The scalar recurrent encoder is learned in every run. Logic heads are initialized positive with random signed clause weights; MLP hidden biases start at 0.1. Adam uses learning rates 0.003 through update 20k, 0.0003 through 50k, 0.00003 through 80k, and 0.000003 through 100k. Every 1,000 updates we record MSE, per-rule errors, and full optimizer checkpoints. These are experimental settings, not an established successful recipe.
+
+```bash
+python -m tests.test_learn_all_rules
+python -m experiments.learn_all_rules --kind logic --width 8
+```
+
+Use `--kind mlp` or `--width 32` for the controls, and `--resume --steps N` to extend a run. The [trainer](experiments/learn_all_rules.py) saves the exact data split and settings under `runs/learn_all_rules/`.
+
 ## Other experiments and repository scope
 
 **Attempt to induce a generalization gap.** We screened 64 runs across both architectures, two moderate widths, eight initialization seeds, and 16 or 32 training sequences. Every training subset contained all eight local neighborhoods. No run met the declared sustained-gap criterion: perfect training with at least 1% held-out or long-sequence error for five consecutive checks spanning 1,000 updates. At the 250-update evaluation resolution, 61 runs first showed perfect train and monitoring predictions at update 250; the other three did so at 500. One run had a short observed lag from 250 to 500. All final models passed a new 64-by-1,000 sequence validation set without errors. These results cover one nested dataset split and selected initialization schemes, not all possible settings. Consequently, no run qualified for the conditional 200k-update extension. See [protocol and findings](runs/rule30_gap/findings.txt), [all trial results](runs/rule30_gap/results.json), and [learning curves](runs/rule30_gap/gap_screen.png).

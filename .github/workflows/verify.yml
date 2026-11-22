@@ -24,6 +24,7 @@ jobs:
           python -m tests.test_serial_certificate
           python -m tests.test_accumulator
           python -m tests.test_universal_ca
+          python -m tests.test_learn_all_rules
           python -m tools.build_universal_ca
       - name: Rebuild the interactive DAG
         run: python -m tools.build_rule30_dag
