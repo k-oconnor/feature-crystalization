@@ -396,13 +396,18 @@ All nine successful learned final checkpoints pass every binary input sequence o
 
 The 99-weight Logic checkpoint at 2k already passes the exhaustive binary-sequence checks and binary-feedback rollouts, but makes 46,662 bit errors in the continuous-feedback rollout. Its final 100k checkpoint makes zero errors in that same diagnostic. Thus binary decision accuracy precedes stable continuous-feedback behavior on this test.
 
-These learned-model results are finite validation, **not arbitrary-length certificates**. The final validation uses rollout seed 902671; its initial rows are fresh relative to training and monitoring, but the same diagnostic is reused across models and the early/final comparison. Exact construction supports the stronger claim for WSP only. The [validation script](analysis/validate_learned_rules.py) records checkpoint hashes and all error counts in per-checkpoint JSON reports under [the experiment evidence](runs/learn_all_rules/).
+The rollout results are finite validation. They use seed 902671; initial rows are fresh relative to training and monitoring, but the same diagnostic is reused across models and the early/final comparison. The [validation script](analysis/validate_learned_rules.py) records checkpoint hashes and all error counts in per-checkpoint JSON reports under [the experiment evidence](runs/learn_all_rules/).
+
+**The learned 99-weight Logic model now also has an arbitrary-row-length decision certificate at update 100k.** Exact rational bounds show that its encoder maps every binary input to that same bit regardless of previous state in [0,1]. The decoder passes all 4,608 combinations of rule and interior/boundary neighborhoods with strict decision margins. This establishes all256 rules for arbitrary finite binary rows and repeated evolution **with binary thresholding between generations**. It does not certify raw continuous-feedback dynamics, floating-point rounding, or the other learned models. See the [certificate](runs/learn_all_rules/logic_w8/certificate_seed1_step100000.json) and [checker](analysis/certify_rule_interpreter.py). Stored floating-point weights are treated as exact real numbers using rational arithmetic; this is not a proof-assistant formalization.
+
+All16 runs are being extended to one million updates with the final Adam learning rate, 0.000003, and preserved moments. The reported plots and validation above describe the saved100k checkpoints. Longer training tests stability and possible further learning; finite training duration alone cannot establish arbitrary generalization.
 
 ### Verify or reproduce Experiment 4
 
 ```bash
 python -m tests.test_learn_all_rules
 python -m analysis.validate_learned_rules --kind logic --width 8 --seed 1 --step 100000
+python -m analysis.certify_rule_interpreter
 python -m analysis.plot_learn_all_rules
 ```
 

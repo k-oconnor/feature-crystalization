@@ -1,0 +1,19 @@
+{
+  "seed": 1,
+  "step": 100000,
+  "checkpoint_sha256": "15caca7345a1f5260795c99bab4deb7d16f0c463bba1bfe341a4b11103a8830a",
+  "long_row": {
+    "width": 4096,
+    "rules": 256,
+    "bit_errors": 0,
+    "bits": 1048576
+  },
+  "raw_feedback": {
+    "width": 1025,
+    "generations": 256,
+    "rules": 256,
+    "bit_errors": 0,
+    "bits": 67174400
+  },
+  "scope": "Finite float32 stress tests; raw outputs are fed back without thresholding. Fresh generator seed2026112401."
+}

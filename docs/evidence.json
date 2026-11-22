@@ -82,6 +82,11 @@
       "sha256": "52f4b7b5bb58217dfc35ee7848c099b40590339179c3e44b3394204ef2d23efa"
     },
     {
+      "path": "runs/learn_all_rules/logic_w8/certificate_seed1_step100000.json",
+      "bytes": 1056,
+      "sha256": "38130c35400dfb1a35d096e5443acb5697f5429753ef9724458c23f02759d45a"
+    },
+    {
       "path": "runs/learn_all_rules/logic_w8/data.pt",
       "bytes": 6962947,
       "sha256": "800a1aee6d6625b1129a6abeb112d3345260cfa47514bbc9da5248498edf4945"
@@ -105,6 +110,11 @@
       "path": "runs/learn_all_rules/logic_w8/step_100000.pt",
       "bytes": 15628,
       "sha256": "15caca7345a1f5260795c99bab4deb7d16f0c463bba1bfe341a4b11103a8830a"
+    },
+    {
+      "path": "runs/learn_all_rules/logic_w8/stress_seed1_step100000.json",
+      "bytes": 473,
+      "sha256": "fb429799c55916c46bbe92b298896a45d760191b72266c0fc8d5ddf24cb3e850"
     },
     {
       "path": "runs/learn_all_rules/logic_w8/summary.json",

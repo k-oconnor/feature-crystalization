@@ -1,0 +1,24 @@
+{
+  "kind": "logic",
+  "width": 8,
+  "seed": 1,
+  "step": 100000,
+  "checkpoint_sha256": "15caca7345a1f5260795c99bab4deb7d16f0c463bba1bfe341a4b11103a8830a",
+  "certified": true,
+  "cases": 4608,
+  "encoder_intervals": {
+    "0": [
+      "0",
+      "0"
+    ],
+    "1": [
+      "1",
+      "1"
+    ]
+  },
+  "minimum_signed_margin": "70368738346781/140737488355328",
+  "unresolved_count": 0,
+  "unresolved_examples": [],
+  "scope": "All256 rules; arbitrary finite binary row lengths; zero boundaries; repeated evolution with thresholded binary feedback. Exact stored weights interpreted in real arithmetic, not a floating-point or proof-assistant guarantee. Does not certify raw continuous feedback.",
+  "argument": "Encoder outputs remain in [0,1]. Bound its output for each binary cell over every prior state in [0,1]. Check all256 rule programs and all18 boundary/interior neighborhood cases over these intervals. Strict decoder decision margins establish the local rule for every sequence history; binary thresholding closes the update under repetition."
+}
