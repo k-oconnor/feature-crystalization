@@ -419,6 +419,22 @@ python -m experiments.learn_all_rules --kind logic --width 8
 
 Use `--kind mlp` or `--width 32` for the controls, and `--resume --steps N` to extend a run. The [trainer](experiments/learn_all_rules.py) saves the exact data split and settings under `runs/learn_all_rules/`.
 
+### Follow-up: CA feature transfer to addition (in progress)
+
+We are testing whether the learned CA decoder supplies useful features for bit-serial addition. Four conditions use the same 104-parameter logic adder: random features, learned-CA features, WSP features, and shuffled learned-CA features. The decoder's L/C/R inputs map to operand bits a/b and latent memory h; its eight rule inputs are fixed to one. All 88 clause weights remain in the model, and 16 fresh head weights produce the sum and next memory. The CA encoder and original output head are discarded. Positive clause weights on constant-one inputs contribute nothing and may have zero gradients; the 104 figure counts parameter slots, not independent effective degrees of freedom.
+
+Eight paired seeds per condition share identical new heads, the original192/64 four-bit addition split, full-batch sum-only supervision, and an Adam schedule of 0.003/0.0003/0.00003/0.000003 at updates0/20k/50k/80k, for100k updates. Shuffling independently permutes each input row of the learned clause matrix, preserving its exact weight distribution while disrupting the feature arrangement. The learned source is the selected99-weight CA seed1 checkpoint at100k; the eight transfer seeds are not independent pretraining replications. These conditions test decoder-feature transfer through a declared interface, not whole-network transfer or transfer of the bidirectional encoder.
+
+The [trainer](experiments/ca_transfer_addition.py) saves per-seed MSE, accuracy, and optimizer checkpoints every250 updates. The [validator](analysis/ca_transfer_addition.py) tests fresh64/256/1024-bit sums and long carry chains, then searches for exact inductive carry-state certificates. Carry labels are used only for post-training analysis. Runs are in progress; no transfer advantage is claimed yet.
+
+```bash
+python -m tests.test_ca_transfer_addition
+python -m experiments.ca_transfer_addition --condition learned
+python -m analysis.ca_transfer_addition --step 100000
+```
+
+Use `random`, `wsp`, or `shuffled` for the other conditions. Validation requires the requested checkpoints for all four arms.
+
 ## Other experiments and repository scope
 
 **Attempt to induce a generalization gap.** We screened 64 runs across both architectures, two moderate widths, eight initialization seeds, and 16 or 32 training sequences. Every training subset contained all eight local neighborhoods. No run met the declared sustained-gap criterion: perfect training with at least 1% held-out or long-sequence error for five consecutive checks spanning 1,000 updates. At the 250-update evaluation resolution, 61 runs first showed perfect train and monitoring predictions at update 250; the other three did so at 500. One run had a short observed lag from 250 to 500. All final models passed a new 64-by-1,000 sequence validation set without errors. These results cover one nested dataset split and selected initialization schemes, not all possible settings. Consequently, no run qualified for the conditional 200k-update extension. See [protocol and findings](runs/rule30_gap/findings.txt), [all trial results](runs/rule30_gap/results.json), and [learning curves](runs/rule30_gap/gap_screen.png).

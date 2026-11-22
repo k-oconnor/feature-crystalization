@@ -10,6 +10,9 @@ ROOT=Path('runs/serial_addition')
 def cell_bounds(kind,w,a,b,interval):
     lo=[Q(a),Q(b),interval[0]];hi=[Q(a),Q(b),interval[1]]
     if kind=='logic':
+        # CA-transfer cells append eight constant-one rule inputs.
+        if len(w['cell.clause_weights'])==11:
+            lo += [Q(1)]*8;hi += [Q(1)]*8
         l,h=logic_block(lo,hi,w['cell.clause_weights'],w['cell.head_weights'])
         return (l[0]-Q(1,2),h[0]-Q(1,2)),(l[1],h[1])
     l,h=affine(lo,hi,w['cell.hidden.weight'],w['cell.hidden.bias'])
