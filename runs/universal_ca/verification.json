@@ -1,0 +1,22 @@
+{
+  "rules": 256,
+  "local_cases": 2048,
+  "exhaustive_sequence_lengths": [
+    1,
+    8
+  ],
+  "sequence_output_bits": 918016,
+  "rollout": {
+    "rules": 256,
+    "width": 129,
+    "steps": 64,
+    "output_bits": 2113536
+  },
+  "parameters": 99,
+  "nonzero_weights": 42,
+  "learned": false,
+  "weights_unchanged": true,
+  "boundaries": "zero outside finite row at every time step",
+  "proof": "Encoder maps (x,h) to x. Each decoder clause is neighborhood equality AND its supplied rule bit; OR selects the unique matching clause. Binary states are closed under the update, so the construction composes for arbitrary finite widths and time steps.",
+  "checkpoint_sha256": "a95a148c5ada48af2b307fc1f651fb9e0b28dfa895217bd228d956aec585b6ab"
+}

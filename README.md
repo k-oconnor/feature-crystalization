@@ -353,6 +353,21 @@ python -m analysis.accumulator
 
 Use width 64 for the smaller models and `--resume` to extend an existing run. The tests independently check all 288 transitions, disjoint training/held-out programs, and gradient flow into the unsupervised memory outputs.
 
+## Constructive demonstration: one network for all 256 elementary CA rules
+
+Open [the fixed-network explorer](docs/universal-ca.html), change the rule bits, and click a cell to inspect its clause activations. The displayed evolution is computed from exported network weights, with an independent rule lookup checking every output.
+
+This is **one hand-programmed network**, not 256 separately fitted networks. Eight rule bits are additional inputs. The weights remain fixed: a shared recurrent encoder copies each input bit into its scalar state, supplying left and right neighbors in two scans. An 11-input, eight-clause decoder tests each neighborhood together with its corresponding rule bit; an OR head combines the results. There are **99 dense weight slots, 42 nonzero weights**, and no training. No minimality claim is made.
+
+The [construction](models/universal_ca.py) uses the existing signed Lukasiewicz gates. The [verification](tests/test_universal_ca.py) exhausts all 2,048 rule/neighborhood combinations, checks every binary input sequence of lengths 1–8 for every rule (918,016 output bits), and checks another 2,113,536 bits in repeated evolution. The encoder identity and the exhaustive binary decoder map establish closure under repeated updates, giving arbitrary finite widths and numbers of updates with zero boundaries. This covers all elementary binary radius-one rules; it does not cover arbitrary CA alphabets or neighborhoods.
+
+```bash
+python -m tests.test_universal_ca
+python -m tools.build_universal_ca
+```
+
+The [verification report](runs/universal_ca/verification.json) and [fixed weights](runs/universal_ca/weights.json) distinguish this capacity construction from the learned results above. Rule numbering and enumeration follow [Wolfram's elementary CA classification](https://www.wolframscience.com/nks/p55--more-cellular-automata/).
+
 ## Other experiments and repository scope
 
 **Attempt to induce a generalization gap.** We screened 64 runs across both architectures, two moderate widths, eight initialization seeds, and 16 or 32 training sequences. Every training subset contained all eight local neighborhoods. No run met the declared sustained-gap criterion: perfect training with at least 1% held-out or long-sequence error for five consecutive checks spanning 1,000 updates. At the 250-update evaluation resolution, 61 runs first showed perfect train and monitoring predictions at update 250; the other three did so at 500. One run had a short observed lag from 250 to 500. All final models passed a new 64-by-1,000 sequence validation set without errors. These results cover one nested dataset split and selected initialization schemes, not all possible settings. Consequently, no run qualified for the conditional 200k-update extension. See [protocol and findings](runs/rule30_gap/findings.txt), [all trial results](runs/rule30_gap/results.json), and [learning curves](runs/rule30_gap/gap_screen.png).

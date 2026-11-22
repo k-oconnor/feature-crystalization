@@ -995,6 +995,21 @@
       "path": "runs/serial_addition/visualization_data.json",
       "bytes": 397977,
       "sha256": "48d4520bb80e4b4f73b35926b037ec5285e21bdc6408ab644ede1205ee5dc281"
+    },
+    {
+      "path": "runs/universal_ca/fixed_network.pt",
+      "bytes": 2905,
+      "sha256": "a95a148c5ada48af2b307fc1f651fb9e0b28dfa895217bd228d956aec585b6ab"
+    },
+    {
+      "path": "runs/universal_ca/verification.json",
+      "bytes": 741,
+      "sha256": "2644956509c5f5421e2da157bae15153334ad6cf7d27f706bc19912caaaacd71"
+    },
+    {
+      "path": "runs/universal_ca/weights.json",
+      "bytes": 659,
+      "sha256": "30b33b3e03a725a7bb3ef611f7439586a1d67e425a0641cc0ffea452de0ba73d"
     }
   ]
 }
