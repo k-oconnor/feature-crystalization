@@ -1,0 +1,90 @@
+{
+  "logic_w8": [
+    {
+      "seed": 0,
+      "first_all_monitors_perfect": null,
+      "final_rules_passing_all_monitors": 240
+    },
+    {
+      "seed": 1,
+      "first_all_monitors_perfect": 2000,
+      "final_rules_passing_all_monitors": 256
+    },
+    {
+      "seed": 2,
+      "first_all_monitors_perfect": null,
+      "final_rules_passing_all_monitors": 4
+    },
+    {
+      "seed": 3,
+      "first_all_monitors_perfect": null,
+      "final_rules_passing_all_monitors": 4
+    }
+  ],
+  "logic_w32": [
+    {
+      "seed": 0,
+      "first_all_monitors_perfect": 1000,
+      "final_rules_passing_all_monitors": 256
+    },
+    {
+      "seed": 1,
+      "first_all_monitors_perfect": 1000,
+      "final_rules_passing_all_monitors": 256
+    },
+    {
+      "seed": 2,
+      "first_all_monitors_perfect": 1000,
+      "final_rules_passing_all_monitors": 256
+    },
+    {
+      "seed": 3,
+      "first_all_monitors_perfect": 1000,
+      "final_rules_passing_all_monitors": 256
+    }
+  ],
+  "mlp_w8": [
+    {
+      "seed": 0,
+      "first_all_monitors_perfect": null,
+      "final_rules_passing_all_monitors": 4
+    },
+    {
+      "seed": 1,
+      "first_all_monitors_perfect": null,
+      "final_rules_passing_all_monitors": 185
+    },
+    {
+      "seed": 2,
+      "first_all_monitors_perfect": null,
+      "final_rules_passing_all_monitors": 240
+    },
+    {
+      "seed": 3,
+      "first_all_monitors_perfect": null,
+      "final_rules_passing_all_monitors": 240
+    }
+  ],
+  "mlp_w32": [
+    {
+      "seed": 0,
+      "first_all_monitors_perfect": 1000,
+      "final_rules_passing_all_monitors": 256
+    },
+    {
+      "seed": 1,
+      "first_all_monitors_perfect": 1000,
+      "final_rules_passing_all_monitors": 256
+    },
+    {
+      "seed": 2,
+      "first_all_monitors_perfect": 2000,
+      "final_rules_passing_all_monitors": 256
+    },
+    {
+      "seed": 3,
+      "first_all_monitors_perfect": 1000,
+      "final_rules_passing_all_monitors": 256
+    }
+  ]
+}

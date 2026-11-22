@@ -1,0 +1,54 @@
+{
+  "kind": "logic",
+  "width": 32,
+  "seed": 2,
+  "step": 100000,
+  "checkpoint_sha256": "6fb9ce996c834d5312a0307b695056daab53729bcd79653f5a5dcfd1192e0c0d",
+  "tests": {
+    "exhaustive_length1": {
+      "bit_errors": 0,
+      "bits": 512
+    },
+    "exhaustive_length2": {
+      "bit_errors": 0,
+      "bits": 2048
+    },
+    "exhaustive_length3": {
+      "bit_errors": 0,
+      "bits": 6144
+    },
+    "exhaustive_length4": {
+      "bit_errors": 0,
+      "bits": 16384
+    },
+    "exhaustive_length5": {
+      "bit_errors": 0,
+      "bits": 40960
+    },
+    "exhaustive_length6": {
+      "bit_errors": 0,
+      "bits": 98304
+    },
+    "exhaustive_length7": {
+      "bit_errors": 0,
+      "bits": 229376
+    },
+    "exhaustive_length8": {
+      "bit_errors": 0,
+      "bits": 524288
+    },
+    "fresh_soft_feedback_rollout": {
+      "bit_errors": 0,
+      "bits": 2113536,
+      "steps": 64,
+      "width": 129
+    },
+    "fresh_binary_feedback_rollout": {
+      "bit_errors": 0,
+      "bits": 2113536,
+      "steps": 64,
+      "width": 129
+    }
+  },
+  "scope": "Finite checks, not an arbitrary-length certificate. Initial checkpoint selected on monitoring performance. Fresh rollout seed902671."
+}

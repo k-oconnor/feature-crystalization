@@ -12,6 +12,186 @@
       "sha256": "c5e5e9864ab741391cee4642d37f7cf50870a0256f52e149f552906b03e30d72"
     },
     {
+      "path": "runs/learn_all_rules/curve_summary.json",
+      "bytes": 1962,
+      "sha256": "1a6185b1adc7580dbc3c434351b94009ea78e6bcf462dbdc8b82a77778fceba2"
+    },
+    {
+      "path": "runs/learn_all_rules/learning_curves_99_weights.pdf",
+      "bytes": 21029,
+      "sha256": "d6f7dea0560bcd826491f1b454c42f16c5a2dc75529f412b26b7b3100bf92ad9"
+    },
+    {
+      "path": "runs/learn_all_rules/learning_curves_99_weights.png",
+      "bytes": 143316,
+      "sha256": "7f7f3b0d866a4ddc67967522e38703578b4c7ebdf1eb81feeeadaee3aaf14145"
+    },
+    {
+      "path": "runs/learn_all_rules/learning_curves_all.pdf",
+      "bytes": 58858,
+      "sha256": "7a90d5af7bb2f3411847b537272200154aa2ca38b7936285b98c7afee433ff64"
+    },
+    {
+      "path": "runs/learn_all_rules/learning_curves_all.png",
+      "bytes": 350919,
+      "sha256": "f3018123c5c12333e39b4b7a459d5fba50c93f528f1e9994cad07953292c95a9"
+    },
+    {
+      "path": "runs/learn_all_rules/logic_w32/data.pt",
+      "bytes": 6962947,
+      "sha256": "800a1aee6d6625b1129a6abeb112d3345260cfa47514bbc9da5248498edf4945"
+    },
+    {
+      "path": "runs/learn_all_rules/logic_w32/metrics.jsonl",
+      "bytes": 1073981,
+      "sha256": "90306483ad0faa17ea095b429d44f7f42fdef4f47681b8add0e56e8ed4b6718f"
+    },
+    {
+      "path": "runs/learn_all_rules/logic_w32/plan.json",
+      "bytes": 794,
+      "sha256": "b3e599b5736ee79f9b535f9705caa47664c96eef7eb0f020fa76d40e6fd1dfe5"
+    },
+    {
+      "path": "runs/learn_all_rules/logic_w32/step_100000.pt",
+      "bytes": 29516,
+      "sha256": "6fb9ce996c834d5312a0307b695056daab53729bcd79653f5a5dcfd1192e0c0d"
+    },
+    {
+      "path": "runs/learn_all_rules/logic_w32/summary.json",
+      "bytes": 42933,
+      "sha256": "c6135dbfc4bd79f2c9916e5407c2675016b36dab7e2e2cf616a05daf92bf8de1"
+    },
+    {
+      "path": "runs/learn_all_rules/logic_w32/validation_seed0_step100000.json",
+      "bytes": 1202,
+      "sha256": "fc73c6862c2c4de07649441a1a5594ebe086e85e55f9c68806547d9006a0b2bb"
+    },
+    {
+      "path": "runs/learn_all_rules/logic_w32/validation_seed1_step100000.json",
+      "bytes": 1202,
+      "sha256": "11dda857ed0715ac32c546ff141c8a54e3913a1ee90fdd0dd7c538f137edcecd"
+    },
+    {
+      "path": "runs/learn_all_rules/logic_w32/validation_seed2_step100000.json",
+      "bytes": 1202,
+      "sha256": "3f42b219e24a8b3870e0edbe6faa82ea16532dbbfdb7ba846874e6f43f9e1e32"
+    },
+    {
+      "path": "runs/learn_all_rules/logic_w32/validation_seed3_step100000.json",
+      "bytes": 1202,
+      "sha256": "52f4b7b5bb58217dfc35ee7848c099b40590339179c3e44b3394204ef2d23efa"
+    },
+    {
+      "path": "runs/learn_all_rules/logic_w8/data.pt",
+      "bytes": 6962947,
+      "sha256": "800a1aee6d6625b1129a6abeb112d3345260cfa47514bbc9da5248498edf4945"
+    },
+    {
+      "path": "runs/learn_all_rules/logic_w8/metrics.jsonl",
+      "bytes": 1237531,
+      "sha256": "2be4f3f5c4d9555335def15789404bed054cc24fcbd083bfd29d4e293e005598"
+    },
+    {
+      "path": "runs/learn_all_rules/logic_w8/plan.json",
+      "bytes": 792,
+      "sha256": "35a1c59858ff0afbed5bb1b4863c840ea26f3b6bf7f8f4120617a3f10566e062"
+    },
+    {
+      "path": "runs/learn_all_rules/logic_w8/step_002000.pt",
+      "bytes": 15628,
+      "sha256": "87ccb71ac9c1023e9ad78168a5c03f286559736696d7b67bebe6041b722cc6fe"
+    },
+    {
+      "path": "runs/learn_all_rules/logic_w8/step_100000.pt",
+      "bytes": 15628,
+      "sha256": "15caca7345a1f5260795c99bab4deb7d16f0c463bba1bfe341a4b11103a8830a"
+    },
+    {
+      "path": "runs/learn_all_rules/logic_w8/summary.json",
+      "bytes": 44589,
+      "sha256": "df9afcef437095501a5dd64fb22d8eb6f53049cebe9961fa5a359e0574f78b45"
+    },
+    {
+      "path": "runs/learn_all_rules/logic_w8/validation_seed1_step100000.json",
+      "bytes": 1201,
+      "sha256": "c4ae68731c7afc8b6607d5a6f31c87cc36a0ec1d31d4b168ba76e2ba2643aaf9"
+    },
+    {
+      "path": "runs/learn_all_rules/logic_w8/validation_seed1_step2000.json",
+      "bytes": 1203,
+      "sha256": "2d3cce621c5409be16cb8de4395805919312c0caae1bf33f250687cf4027005a"
+    },
+    {
+      "path": "runs/learn_all_rules/mlp_w32/data.pt",
+      "bytes": 6962947,
+      "sha256": "800a1aee6d6625b1129a6abeb112d3345260cfa47514bbc9da5248498edf4945"
+    },
+    {
+      "path": "runs/learn_all_rules/mlp_w32/metrics.jsonl",
+      "bytes": 1084464,
+      "sha256": "b9cdcc502e37e9c7b53fea0c360516db7fb398e63778c1b16b9ec26c095082a3"
+    },
+    {
+      "path": "runs/learn_all_rules/mlp_w32/plan.json",
+      "bytes": 783,
+      "sha256": "63368d0523ebfc636c77cc93d1708e80328516f68b3f10e95c324755f428f453"
+    },
+    {
+      "path": "runs/learn_all_rules/mlp_w32/step_100000.pt",
+      "bytes": 34972,
+      "sha256": "4a3c397873fef191dc31b08485d3b4163b8b6cc98bfdadd7d8c1c74a8e0bb80b"
+    },
+    {
+      "path": "runs/learn_all_rules/mlp_w32/summary.json",
+      "bytes": 43081,
+      "sha256": "7d4c7342a99125676b8226c271e82dc4b874fb9faa60ac622b10c3d83c68d9a9"
+    },
+    {
+      "path": "runs/learn_all_rules/mlp_w32/validation_seed0_step100000.json",
+      "bytes": 1200,
+      "sha256": "33726e55901c5039f8fde8dbd7992873aedf5118ad90ad55ccaba45ebda11c18"
+    },
+    {
+      "path": "runs/learn_all_rules/mlp_w32/validation_seed1_step100000.json",
+      "bytes": 1200,
+      "sha256": "d47e56744cfbde48539d37e1a853b30ec866d7fdc5a991f49b2ea4e55f490391"
+    },
+    {
+      "path": "runs/learn_all_rules/mlp_w32/validation_seed2_step100000.json",
+      "bytes": 1200,
+      "sha256": "a4651f31c0c7ff68d469b2183ec92c4e8ac0b6c7c9214ac76a0871ed0a97f12a"
+    },
+    {
+      "path": "runs/learn_all_rules/mlp_w32/validation_seed3_step100000.json",
+      "bytes": 1200,
+      "sha256": "4b46f17e7b8e19a42a0a9f61615d263544bc3225bc9d29eecb9bce316da8d87a"
+    },
+    {
+      "path": "runs/learn_all_rules/mlp_w8/data.pt",
+      "bytes": 6962947,
+      "sha256": "800a1aee6d6625b1129a6abeb112d3345260cfa47514bbc9da5248498edf4945"
+    },
+    {
+      "path": "runs/learn_all_rules/mlp_w8/metrics.jsonl",
+      "bytes": 1199084,
+      "sha256": "fa8e75e6ff8c997c4fc25b6ce7841e9f09dde51fe9c03d5f025d0cfdf089d9db"
+    },
+    {
+      "path": "runs/learn_all_rules/mlp_w8/plan.json",
+      "bytes": 782,
+      "sha256": "217e05b3f56e0a2f4d2cd9295e40cc7139254f8909ba24e1866090cd84410582"
+    },
+    {
+      "path": "runs/learn_all_rules/mlp_w8/step_100000.pt",
+      "bytes": 19996,
+      "sha256": "eb2054b0c2ee2487c5e3c58772b0d4cca8e4d6f65611393e71565b8788e3e087"
+    },
+    {
+      "path": "runs/learn_all_rules/mlp_w8/summary.json",
+      "bytes": 44179,
+      "sha256": "b3f29b66125a0dbc37f19ebef3665a11ea3c7fb31f7b2ca1c2fb288dd85349a4"
+    },
+    {
       "path": "runs/minimal_sequence/capacity.json",
       "bytes": 3707,
       "sha256": "ddf6b1009e90de5b129467689ec2843c7ace6f8db487fb9a271934a50a4fbe72"

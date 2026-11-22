@@ -353,7 +353,11 @@ python -m analysis.accumulator
 
 Use width 64 for the smaller models and `--resume` to extend an existing run. The tests independently check all 288 transitions, disjoint training/held-out programs, and gradient flow into the unsupervised memory outputs.
 
-## Constructive demonstration: one network for all 256 elementary CA rules
+## Experiment 4: One network, all 256 rules — WSP, MLP, and Logic
+
+Can one small network execute every elementary cellular automaton rule, with the rule supplied as an eight-bit input? We compare **weight-space programming (WSP)**, which directly constructs a correct set of weights, with **MLP** and **Logic** networks trained from random initialization. Each network shares its weights across all 256 rules. The task is to learn or implement the rule interpreter, rather than train a separate model for each rule.
+
+### WSP: an exact constructed reference
 
 Open [the fixed-network explorer](docs/universal-ca.html), change the rule bits, and click a cell to inspect its clause activations. The displayed evolution is computed from exported network weights, with an independent rule lookup checking every output.
 
@@ -368,14 +372,43 @@ python -m tools.build_universal_ca
 
 The [verification report](runs/universal_ca/verification.json) and [fixed weights](runs/universal_ca/weights.json) distinguish this capacity construction from the learned results above. Rule numbering and enumeration follow [Wolfram's elementary CA classification](https://www.wolframscience.com/nks/p55--more-cellular-automata/).
 
-### Learning the shared rule interpreter (in progress)
+### MLP and Logic: learning the shared interpreter
 
-We are also training a single randomly initialized network per run to execute all 256 rules. The eight rule bits are supplied as inputs; neither neighbor-memory states nor conjunction activations are supervised, and the constructed weights are never used for initialization. Each rule contributes the same 32 eight-cell training strings (8,192 rule/string pairs total), covering all eight local neighborhoods. The remaining 224 strings per rule form the held-out set, and one fixed 64-cell row per rule monitors length generalization. All rules appear in training: this tests generalization to sequences and lengths, not to unseen rules.
+We trained a single randomly initialized network per run to execute all 256 rules. The eight rule bits are supplied as inputs; neither neighbor-memory states nor conjunction activations are supervised, and the constructed weights are never used for initialization. Each rule contributes the same 32 eight-cell training strings (8,192 rule/string pairs total), covering all eight local neighborhoods. The remaining 224 strings per rule form the held-out set, and one fixed 64-cell row per rule monitors length generalization. All rules appear in training: this tests generalization to sequences and lengths, not to unseen rules.
 
-The screen uses four initialization seeds for each combination of logic/MLP and decoder width 8/32. Logic models have 99/387 parameters; the MLP counterparts have 110/422. The scalar recurrent encoder is learned in every run. Logic heads are initialized positive with random signed clause weights; MLP hidden biases start at 0.1. Adam uses learning rates 0.003 through update 20k, 0.0003 through 50k, 0.00003 through 80k, and 0.000003 through 100k. Every 1,000 updates we record MSE, per-rule errors, and full optimizer checkpoints. These are experimental settings, not an established successful recipe.
+The screen uses four initialization seeds for each combination of logic/MLP and decoder width 8/32. Logic models have 99/387 parameters; the MLP counterparts have 110/422. The scalar recurrent encoder is learned in every run. Logic heads are initialized positive with random signed clause weights; MLP hidden biases start at 0.1. Adam uses learning rates 0.003 through update 20k, 0.0003 through 50k, 0.00003 through 80k, and 0.000003 through 100k. Every 1,000 updates we record MSE, per-rule errors, and full optimizer checkpoints. All 16 runs completed 100k updates. These results cover one data split and selected initialization settings.
+
+### Results and training curves
+
+- **WSP:** one 99-weight network, with 42 nonzero weights, implements all 256 rules exactly without training. Its encoder and decoder construction establish correctness for arbitrary finite binary rows and repeated updates with zero boundaries.
+- **MLP:** 0/4 runs succeed at 110 parameters; 4/4 succeed at 422 parameters. Successful runs first pass all monitoring sets at sampled updates 1k–2k.
+- **Logic:** 1/4 runs succeeds at 99 weights; 4/4 succeed at 387 weights. The small successful run first passes all monitors at 2k; every wider run passes by the first 1k evaluation.
+
+Success here means zero output-bit errors on training, held-out, and long-row monitoring sets at the final checkpoint. WSP is a capacity reference, not another learned success. The smaller Logic result demonstrates that training can find a solution in the same 99-weight architecture as WSP; it does not establish a minimal parameter count or a broad architectural advantage.
+
+![Training and held-out MSE, and rules passing all monitoring sets, for every seed](runs/learn_all_rules/learning_curves_all.png)
+
+Training and held-out losses closely track each other. Successful runs generalize while fitting; these curves do **not** establish delayed grokking. Unsuccessful small models plateau, with several reaching 240 of 256 rules. Evaluations every 1,000 updates only coarsely resolve the early transitions. The plot includes all seeds, raw measurements without smoothing, and explicit learning-rate change markers. See the [selected 99-weight run](runs/learn_all_rules/learning_curves_99_weights.png) and [per-seed curve summary](runs/learn_all_rules/curve_summary.json).
+
+### Validation: binary decisions versus repeated continuous feedback
+
+All nine successful learned final checkpoints pass every binary input sequence of lengths 1–8 for every rule (918,016 output bits per model). Each also passes 64-generation, 129-cell rollouts for all 256 rules from fixed fresh random initial rows, both with binary thresholding between generations and with raw continuous outputs fed back (2,113,536 output bits per feedback mode). The latter is stronger than a one-step classification check because numerical output deviations can propagate through later updates.
+
+The 99-weight Logic checkpoint at 2k already passes the exhaustive binary-sequence checks and binary-feedback rollouts, but makes 46,662 bit errors in the continuous-feedback rollout. Its final 100k checkpoint makes zero errors in that same diagnostic. Thus binary decision accuracy precedes stable continuous-feedback behavior on this test.
+
+These learned-model results are finite validation, **not arbitrary-length certificates**. The final validation uses rollout seed 902671; its initial rows are fresh relative to training and monitoring, but the same diagnostic is reused across models and the early/final comparison. Exact construction supports the stronger claim for WSP only. The [validation script](analysis/validate_learned_rules.py) records checkpoint hashes and all error counts in per-checkpoint JSON reports under [the experiment evidence](runs/learn_all_rules/).
+
+### Verify or reproduce Experiment 4
 
 ```bash
 python -m tests.test_learn_all_rules
+python -m analysis.validate_learned_rules --kind logic --width 8 --seed 1 --step 100000
+python -m analysis.plot_learn_all_rules
+```
+
+To retrain, use a clean output directory (the trainer refuses to overwrite an existing run):
+
+```bash
 python -m experiments.learn_all_rules --kind logic --width 8
 ```
 

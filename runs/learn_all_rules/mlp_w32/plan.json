@@ -1,0 +1,28 @@
+{
+  "kind": "mlp",
+  "width": 32,
+  "seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "parameters": 422,
+  "task": "One shared network per seed; all256 rules supplied as8 input bits",
+  "training": "32 fixed length8 strings per rule;8192 examples",
+  "held": "Remaining224 strings per rule;57344 examples",
+  "long": "One fixed length64 row per rule; monitoring, not untouched final test",
+  "optimizer": "Adam",
+  "lr": 0.003,
+  "lr_schedule": {
+    "0": 0.003,
+    "20000": 0.0003,
+    "50000": 3e-05,
+    "80000": 3e-06
+  },
+  "steps": 100000,
+  "batch_size": 128,
+  "loss": "MSE on output cells only",
+  "initialization": "random MLP with hidden biases0.1",
+  "supervision": "No neighbor-state targets, gate targets, or hand-programmed weights; rule bits are legitimate task inputs"
+}
