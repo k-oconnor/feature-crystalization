@@ -1,0 +1,52 @@
+{
+  "config": {
+    "activation": "ste_clipped",
+    "bias_mode": "free",
+    "seed": 2,
+    "lr": 0.003,
+    "steps": 10000,
+    "init": "matched_logic",
+    "out": "runs\\hidden_bias_factorial\\free_ste_clipped_lr0.003_s2",
+    "parameters": 46517,
+    "torch": "2.14.1+cpu",
+    "batch": "full",
+    "weight_decay": 0.03,
+    "threads": 1,
+    "split": "original seed-2 MLP split"
+  },
+  "first_observed": {},
+  "final": {
+    "step": 10000,
+    "elapsed": 46.48231489997124,
+    "training_wall_seconds": 44.779123798944056,
+    "training_cpu_seconds": 44.546875,
+    "train_loss": 2.005816698074341,
+    "train_accuracy": 0.40830860534124624,
+    "train_errors": 997,
+    "hidden_low": 0.8464901447296143,
+    "hidden_high": 0.14781157672405243,
+    "hidden_variance": 0.11061756312847137,
+    "constant_units": 2,
+    "preactivation_rms": 136.2011260986328,
+    "heldout_loss": 13.033778190612793,
+    "heldout_accuracy": 0.0,
+    "heldout_errors": 1124,
+    "weight_norms": {
+      "w": 994.1465454101562,
+      "v": 129.92369079589844,
+      "bo": 12.141572952270508,
+      "bh": 24.12422752380371,
+      "embedding.weight": 411.25653076171875
+    },
+    "gradient_norms": {
+      "w": 0.9634037017822266,
+      "v": 0.027746595442295074,
+      "bo": 0.001586251542903483,
+      "bh": 0.029240550473332405,
+      "embedding.weight": 1.2450188398361206
+    },
+    "true_surrogate_gradient_cosine": 0.09683962911367416,
+    "true_gradient_norm": 0.7270401120185852,
+    "surrogate_gradient_norm": 13.286482810974121
+  }
+}

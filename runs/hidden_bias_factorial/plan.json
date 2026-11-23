@@ -1,0 +1,339 @@
+{
+  "configs": [
+    {
+      "activation": "relu",
+      "bias_mode": "tied",
+      "seed": 2,
+      "lr": 0.003,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\tied_relu_lr0.003_s2"
+    },
+    {
+      "activation": "clipped",
+      "bias_mode": "tied",
+      "seed": 2,
+      "lr": 0.003,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\tied_clipped_lr0.003_s2"
+    },
+    {
+      "activation": "ste_clipped",
+      "bias_mode": "tied",
+      "seed": 2,
+      "lr": 0.003,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\tied_ste_clipped_lr0.003_s2"
+    },
+    {
+      "activation": "relu",
+      "bias_mode": "free",
+      "seed": 2,
+      "lr": 0.003,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\free_relu_lr0.003_s2"
+    },
+    {
+      "activation": "clipped",
+      "bias_mode": "free",
+      "seed": 2,
+      "lr": 0.003,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\free_clipped_lr0.003_s2"
+    },
+    {
+      "activation": "ste_clipped",
+      "bias_mode": "free",
+      "seed": 2,
+      "lr": 0.003,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\free_ste_clipped_lr0.003_s2"
+    },
+    {
+      "activation": "relu",
+      "bias_mode": "tied",
+      "seed": 2,
+      "lr": 0.03,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\tied_relu_lr0.03_s2"
+    },
+    {
+      "activation": "clipped",
+      "bias_mode": "tied",
+      "seed": 2,
+      "lr": 0.03,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\tied_clipped_lr0.03_s2"
+    },
+    {
+      "activation": "ste_clipped",
+      "bias_mode": "tied",
+      "seed": 2,
+      "lr": 0.03,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\tied_ste_clipped_lr0.03_s2"
+    },
+    {
+      "activation": "relu",
+      "bias_mode": "free",
+      "seed": 2,
+      "lr": 0.03,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\free_relu_lr0.03_s2"
+    },
+    {
+      "activation": "clipped",
+      "bias_mode": "free",
+      "seed": 2,
+      "lr": 0.03,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\free_clipped_lr0.03_s2"
+    },
+    {
+      "activation": "ste_clipped",
+      "bias_mode": "free",
+      "seed": 2,
+      "lr": 0.03,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\free_ste_clipped_lr0.03_s2"
+    },
+    {
+      "activation": "relu",
+      "bias_mode": "tied",
+      "seed": 3,
+      "lr": 0.003,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\tied_relu_lr0.003_s3"
+    },
+    {
+      "activation": "clipped",
+      "bias_mode": "tied",
+      "seed": 3,
+      "lr": 0.003,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\tied_clipped_lr0.003_s3"
+    },
+    {
+      "activation": "ste_clipped",
+      "bias_mode": "tied",
+      "seed": 3,
+      "lr": 0.003,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\tied_ste_clipped_lr0.003_s3"
+    },
+    {
+      "activation": "relu",
+      "bias_mode": "free",
+      "seed": 3,
+      "lr": 0.003,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\free_relu_lr0.003_s3"
+    },
+    {
+      "activation": "clipped",
+      "bias_mode": "free",
+      "seed": 3,
+      "lr": 0.003,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\free_clipped_lr0.003_s3"
+    },
+    {
+      "activation": "ste_clipped",
+      "bias_mode": "free",
+      "seed": 3,
+      "lr": 0.003,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\free_ste_clipped_lr0.003_s3"
+    },
+    {
+      "activation": "relu",
+      "bias_mode": "tied",
+      "seed": 3,
+      "lr": 0.03,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\tied_relu_lr0.03_s3"
+    },
+    {
+      "activation": "clipped",
+      "bias_mode": "tied",
+      "seed": 3,
+      "lr": 0.03,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\tied_clipped_lr0.03_s3"
+    },
+    {
+      "activation": "ste_clipped",
+      "bias_mode": "tied",
+      "seed": 3,
+      "lr": 0.03,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\tied_ste_clipped_lr0.03_s3"
+    },
+    {
+      "activation": "relu",
+      "bias_mode": "free",
+      "seed": 3,
+      "lr": 0.03,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\free_relu_lr0.03_s3"
+    },
+    {
+      "activation": "clipped",
+      "bias_mode": "free",
+      "seed": 3,
+      "lr": 0.03,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\free_clipped_lr0.03_s3"
+    },
+    {
+      "activation": "ste_clipped",
+      "bias_mode": "free",
+      "seed": 3,
+      "lr": 0.03,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\free_ste_clipped_lr0.03_s3"
+    },
+    {
+      "activation": "relu",
+      "bias_mode": "tied",
+      "seed": 4,
+      "lr": 0.003,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\tied_relu_lr0.003_s4"
+    },
+    {
+      "activation": "clipped",
+      "bias_mode": "tied",
+      "seed": 4,
+      "lr": 0.003,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\tied_clipped_lr0.003_s4"
+    },
+    {
+      "activation": "ste_clipped",
+      "bias_mode": "tied",
+      "seed": 4,
+      "lr": 0.003,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\tied_ste_clipped_lr0.003_s4"
+    },
+    {
+      "activation": "relu",
+      "bias_mode": "free",
+      "seed": 4,
+      "lr": 0.003,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\free_relu_lr0.003_s4"
+    },
+    {
+      "activation": "clipped",
+      "bias_mode": "free",
+      "seed": 4,
+      "lr": 0.003,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\free_clipped_lr0.003_s4"
+    },
+    {
+      "activation": "ste_clipped",
+      "bias_mode": "free",
+      "seed": 4,
+      "lr": 0.003,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\free_ste_clipped_lr0.003_s4"
+    },
+    {
+      "activation": "relu",
+      "bias_mode": "tied",
+      "seed": 4,
+      "lr": 0.03,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\tied_relu_lr0.03_s4"
+    },
+    {
+      "activation": "clipped",
+      "bias_mode": "tied",
+      "seed": 4,
+      "lr": 0.03,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\tied_clipped_lr0.03_s4"
+    },
+    {
+      "activation": "ste_clipped",
+      "bias_mode": "tied",
+      "seed": 4,
+      "lr": 0.03,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\tied_ste_clipped_lr0.03_s4"
+    },
+    {
+      "activation": "relu",
+      "bias_mode": "free",
+      "seed": 4,
+      "lr": 0.03,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\free_relu_lr0.03_s4"
+    },
+    {
+      "activation": "clipped",
+      "bias_mode": "free",
+      "seed": 4,
+      "lr": 0.03,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\free_clipped_lr0.03_s4"
+    },
+    {
+      "activation": "ste_clipped",
+      "bias_mode": "free",
+      "seed": 4,
+      "lr": 0.03,
+      "steps": 10000,
+      "init": "matched_logic",
+      "out": "runs\\hidden_bias_factorial\\free_ste_clipped_lr0.03_s4"
+    }
+  ],
+  "question": "Effect of hidden bias tie and activation under matched logical initialization.",
+  "inputs": "Shared sigmoid-bounded learned embedding in every arm. This differs from the preceding unbounded-input activation sweep.",
+  "hidden": "256 inputs, 128 units; weights uniform +-0.006. Tied b=1-sum(positive W); free b initialized to the same value.",
+  "head": "128 -> 53, free linear weights and bias, no output clamp/logit. Weights uniform +-2/128; bias initialized to sum negative magnitudes.",
+  "parameters": {
+    "tied": 46389,
+    "free": 46517
+  },
+  "fixed": "Original modulo-53 split, full-batch AdamW lr per condition, weight decay 0.03 on all parameters; seed pairs share initial tensors and forward functions.",
+  "caveats": "Released hidden biases are also subject to AdamW decay; the contrast changes parameterization and its induced regularization, not only function class. Three initialization seeds, one split, 10k finite budget.",
+  "expected_identity": "On bounded inputs, tied ReLU equals tied clipped ReLU in real arithmetic; gradients agree away from kinks. This is a consistency control, not an independent expressive architecture."
+}

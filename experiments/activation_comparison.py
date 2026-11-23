@@ -44,10 +44,10 @@ class ActivationMLP(nn.Module):
         self.fc1.bias.copy_((self.fc1.bias-z.mean(0))*scale)
 
 
-def run(c):
+def run(c, model=None):
     torch.set_num_threads(1)
     d = torch.load('runs/mlp_grokking_control/grokking/split.pt',weights_only=True)
-    m = ActivationMLP(c['activation'],c['seed'])
+    m = ActivationMLP(c['activation'],c['seed']) if model is None else model
     if c['init'] == 'calibrated':
         m.calibrate(d['X_train'])
     opt = torch.optim.AdamW(m.parameters(),lr=c['lr'],weight_decay=.03)

@@ -1152,6 +1152,761 @@
       "sha256": "05cce1768371c65a1febc2ed79864c81cf921ad2777d41db7d1ab40d5a022125"
     },
     {
+      "path": "runs/hidden_bias_factorial/comparison.pdf",
+      "bytes": 24743,
+      "sha256": "86fc9a134589dfcfa61f018161a2da2c2be9097a7d2933c51559ba535d54ab4a"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/comparison.png",
+      "bytes": 85954,
+      "sha256": "95b1100efcc3b3452baf75cd9d8039b550d691e7d7e457946457f664197ad816"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/curves.pdf",
+      "bytes": 45281,
+      "sha256": "f2dd2170380879772aeb99d96615af0c3c98635d234644c8b88edf9271696edb"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/curves.png",
+      "bytes": 287554,
+      "sha256": "9be0898b2685c82734db2a902177cc4c18c3951905a5bb059397563f764956fb"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.003_s2/config.json",
+      "bytes": 337,
+      "sha256": "7ebba01557e7547ffd69a05b4e6907abc5c7f37bb02510e204a582f4b51286a1"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.003_s2/metrics.jsonl",
+      "bytes": 155444,
+      "sha256": "257d8e0d1d4f9b7ed5ba9e7cb360631cfd3d88114075359e032152ad92b45b01"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.003_s2/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "d582bceaf66733b7b3518af6a5b7ccc006977c7098f6d4967773c18dd8fedba2"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.003_s2/summary.json",
+      "bytes": 1805,
+      "sha256": "40f78b2be72691061fda218200589ee698cc856676c88f3ac424ad6f551aed84"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.003_s3/config.json",
+      "bytes": 337,
+      "sha256": "f936d4b779a056f7c0f5375d8d8f4029548192f963230c1a4e5f5026bb1b9195"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.003_s3/metrics.jsonl",
+      "bytes": 155811,
+      "sha256": "fe7582161cb3a5fa8906e25d4c72469454fe6e0cbf25f7ea89a54f4d4561363d"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.003_s3/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "727bf9d61e8b07f82d45dd2e4bf18c5c5e7b10ed87d93dd97232d331a16d185c"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.003_s3/summary.json",
+      "bytes": 1800,
+      "sha256": "336858588507603de860e75b223baaa987ae413cad38b0c23b61563954652083"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.003_s4/config.json",
+      "bytes": 337,
+      "sha256": "aa643e9b25cb20ece5dd58f4aa30e5a97ac2e6faa90c101726ec521ebde9bc20"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.003_s4/metrics.jsonl",
+      "bytes": 155360,
+      "sha256": "d126159980c87c5daf53b3ac2f4acb432ff8a95fc7179468957ac52a81ba1937"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.003_s4/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "3fa92f53f691ab7310d225e0a91d13636417d2b2769e2f9a83f9686672481d96"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.003_s4/summary.json",
+      "bytes": 1807,
+      "sha256": "e1ee988f9a1b76fa99704f3283bf39c6536f5a36fded3276e8b2ba90cdefe2c3"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.03_s2/config.json",
+      "bytes": 335,
+      "sha256": "142e99439822399e3b397844954d63c0fea322fe6eda3b35fa6b452ce822392c"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.03_s2/metrics.jsonl",
+      "bytes": 141578,
+      "sha256": "251cbdba7723f844f4e7458c3d41fa65d601e6808f628e5942edefd53bfd860e"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.03_s2/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "4bbd32fdb5d53902c945725eb9cbfc9f6bff7937cc7a92284f95b98725fd47b4"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.03_s2/summary.json",
+      "bytes": 1430,
+      "sha256": "5ea6cbd40243323ac96508b300401445d29d91151bf72acaab3551490d16e015"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.03_s3/config.json",
+      "bytes": 335,
+      "sha256": "8b4516901d361b14b932b9429a2465cad78f5ec3be087322f55e992956c20a03"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.03_s3/metrics.jsonl",
+      "bytes": 140902,
+      "sha256": "71d383bdb43d2cb0b9c44d1fb3f8bbbfde98891da3a4590453e2576f05b57389"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.03_s3/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "bdd0e7122f5c0b0f5229e8fe221b6b5f2ad1191c5a996b7280c0382280f9a36f"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.03_s3/summary.json",
+      "bytes": 1422,
+      "sha256": "9b9dd26484f4996ff39756b14e27e2f78112a6e67f31788866d1c3187cf2e5bd"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.03_s4/config.json",
+      "bytes": 335,
+      "sha256": "9a3a09731e46b07a79842d3aac7608689eda39805fd40840b0d7e85252b7e7f1"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.03_s4/metrics.jsonl",
+      "bytes": 142115,
+      "sha256": "7084e9d5c40f7d7e66fda649d7dbbfe0c4c2035cf0478712fdf5dca4903a7ee3"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.03_s4/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "31321c5da175deac86d9e1466a4057fe376895be1d0f931ab571fcda3554e4cc"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_clipped_lr0.03_s4/summary.json",
+      "bytes": 1414,
+      "sha256": "7e2dee1aa62cec070286dfbfe07e95951ab4534939c6e07cedfc5f9a612c8dfc"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.003_s2/config.json",
+      "bytes": 331,
+      "sha256": "e766e630ab4365f576287dc871313366907fa2cc75b84ba2ae80a1d5f6569579"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.003_s2/metrics.jsonl",
+      "bytes": 153534,
+      "sha256": "082a018e1fc76471811a35777d49d0894b02d920d5c2fb37a1d46347670804fc"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.003_s2/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "94a59201cd7aac456f57ed7614a918d55107c97be6fa2c9bb7bc7686b2de2716"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.003_s2/summary.json",
+      "bytes": 1785,
+      "sha256": "c91f462994a61103f60241632e9f5c4eb7c067eb766398a65806e68aa68b4cc4"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.003_s3/config.json",
+      "bytes": 331,
+      "sha256": "5db20af35522d6bceebc417d0f425043f0bcef01ed3a0d23b36f143be55db744"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.003_s3/metrics.jsonl",
+      "bytes": 153802,
+      "sha256": "e9c3f00494dcb70dce176f7e6efad303833f46ae2665703ac8ea17937a446652"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.003_s3/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "dd4b56a6037965ce13aedc5edf3567d26c6eb27bbde2e140a0fc83776f34dec1"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.003_s3/summary.json",
+      "bytes": 1808,
+      "sha256": "fc76feeedd0ee583184fcba551e7a0ddbd3c646e51049aafb58be8536f1b46a9"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.003_s4/config.json",
+      "bytes": 331,
+      "sha256": "2a33eff06a1dc137adb490a26259e49ce1d4cd3e208a658d4ec2c5ca2434a70b"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.003_s4/metrics.jsonl",
+      "bytes": 154116,
+      "sha256": "c42a39d3aab3f96d696b23c2221a37be0fcaf9725a7414476f4c08bb3e599961"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.003_s4/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "9762ce690aecaca6ad36ac7150e85bb06eeaa8981660d08fc243559e7bea9d3b"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.003_s4/summary.json",
+      "bytes": 1789,
+      "sha256": "c0f9d6cf903d06ca6b40a9afc0c89fdbdf8494918e96feab6902552a7093b1c9"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.03_s2/config.json",
+      "bytes": 329,
+      "sha256": "c8730c53a26833f231d1b5b8c2b8315c0ebe3f32291eb094b28be02755885297"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.03_s2/metrics.jsonl",
+      "bytes": 137495,
+      "sha256": "f93348fae982eb900071179ebfc8b157c6690b11fcb06eb85578dc914c2d57a2"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.03_s2/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "809860f796ad6d8a371de5c669157d0ca754eec2c1fd0161d8057078be42f18a"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.03_s2/summary.json",
+      "bytes": 1422,
+      "sha256": "f02e09d7510962ae533bf7bed181903a251f2fae87c02afb21d425cf97ec75fc"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.03_s3/config.json",
+      "bytes": 329,
+      "sha256": "1ad4163ed2eb56ce5832a9b694858958a65dc4e1508af40ec6ad12ad1ecb5535"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.03_s3/metrics.jsonl",
+      "bytes": 137488,
+      "sha256": "e3f7cdbfd4f9b9e6f850bac12de5a2ae084e99d4a2558c4e89bc2113a9d64903"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.03_s3/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "71964d0e7c2401c9d23195efdb331b750ede8661e46adb7783d94a2b8f41e98c"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.03_s3/summary.json",
+      "bytes": 1441,
+      "sha256": "5148aa82a809caa66519b1b5d61b28597a9623a343fa82b39d8a0be8ca7269e8"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.03_s4/config.json",
+      "bytes": 329,
+      "sha256": "2ecfd91813dd0dae1ec0a8ed78bde0cbd45cfbda429cb28ab8b17c7e2029ac07"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.03_s4/metrics.jsonl",
+      "bytes": 137495,
+      "sha256": "0275994f43093402f3cdb02fbef40e4bacd2adcf3282080eaa8b1be78e4cb3c8"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.03_s4/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "1328605dffc8516847cfb8582e83c4e5442ad4aae3c7725d2f7410db2237f4ed"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_relu_lr0.03_s4/summary.json",
+      "bytes": 1441,
+      "sha256": "fcfff99a23d94e45e5edac7fd4eb24d9dbe0f8b41e3fd5ba761f849bc7c1d1ac"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.003_s2/config.json",
+      "bytes": 345,
+      "sha256": "0fb5f14a68f9f5ec4a2b820f392b4c44d32f50af9b73b8a39d492f6061396e98"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.003_s2/metrics.jsonl",
+      "bytes": 155093,
+      "sha256": "85235e77306fc8cc202e377adf6e84a7f405cb467b95cf8a421099d7d26683fe"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.003_s2/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "744d2536fba3a8b6cb35a4ebd25c7bc5581892382a309f4f0df47c728313baf8"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.003_s2/summary.json",
+      "bytes": 1526,
+      "sha256": "f9ce278ba6aa6550036e562a6e3a6d347807f0d581d496e2e2c34afc4ceedaca"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.003_s3/config.json",
+      "bytes": 345,
+      "sha256": "ed7fa0e5e66e9e1510f1fa0ed0c761df52ae87fa635a1e48f37d59959dc3c42d"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.003_s3/metrics.jsonl",
+      "bytes": 155429,
+      "sha256": "ecb36085278438deed211c975416aa1f72b3f14bb2989aa12108a98d68638823"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.003_s3/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "be342a76c71ee4eac58d5916d8f83048f373c9a5b3ff54b30e826d9f42e24d47"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.003_s3/summary.json",
+      "bytes": 1522,
+      "sha256": "07ce215a8f7a83b77d803eff1495c24e82c4ea642a0eecb2436eee931c6687e3"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.003_s4/config.json",
+      "bytes": 345,
+      "sha256": "34e5b9f55d07e1896011421e2d937e04f2d06df8e895c4021ec11ccea073b4bf"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.003_s4/metrics.jsonl",
+      "bytes": 155678,
+      "sha256": "7dd0a88ac242cdb11c2fc8d8c6146832ddf61ac223d70f6ec38d9ae81ee28c8f"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.003_s4/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "a47c97e4c1186db29be33bd1dfad25b1a80b132d25113819917a267d6fa0d9b5"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.003_s4/summary.json",
+      "bytes": 1546,
+      "sha256": "e438b22e701036e843805ee3ff86b2a20d369a8f07949a44ed350b7ad75d0f99"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.03_s2/config.json",
+      "bytes": 343,
+      "sha256": "ca7abc0260fdbbc8794012ba0aa4cdbcec2ff1c2b988e4dafe09b3f30cf2823f"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.03_s2/metrics.jsonl",
+      "bytes": 157263,
+      "sha256": "e84fe9aaf346d8eba884ac7aebe63e2343e9a314c3dcc2e7082ee00b199b1f56"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.03_s2/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "bdf28969e49ad044bb6c7e98165b5b0cf6462b31942e5d3b7d10f84c7871346f"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.03_s2/summary.json",
+      "bytes": 1541,
+      "sha256": "886879d78e284f22e1440df10fc53b0633c18a6f39c3ca89c688f8660b30c194"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.03_s3/config.json",
+      "bytes": 343,
+      "sha256": "c2f7e64624c9c483e3cbbee50f4e9f8d7e6f3d09909e6f064d6da3913f62cb02"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.03_s3/metrics.jsonl",
+      "bytes": 157031,
+      "sha256": "b3203db1bd0f15e01b5628333bbccc75df430534fe33d3fea19cd4c25bf13518"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.03_s3/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "9cb0893c77e426714a5b7b951d462a3b2ea1f9bd398a6cd7455cc989264132f4"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.03_s3/summary.json",
+      "bytes": 1541,
+      "sha256": "83493ba54143b530398be50404c812b902bd2f078b4f373b1b786caa8801efb3"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.03_s4/config.json",
+      "bytes": 343,
+      "sha256": "9495c982aa69e7d30339c03f4738091bf0c279fd3b6db9774a8d77dde3f36c18"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.03_s4/metrics.jsonl",
+      "bytes": 156988,
+      "sha256": "60d44aeb32ee74f3cbdc8aee5ebab03682661a57045b93a1747e1c6ce39011da"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.03_s4/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "fe19bfec4fba5d0f6831a2c395349ab2ea166953f828de43e603500f4cc5fe3e"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/free_ste_clipped_lr0.03_s4/summary.json",
+      "bytes": 1535,
+      "sha256": "9feb40791f6d10799f82baf5b1b2d4fe3cb11fb44a17172cfc276c7b29d98b02"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/plan.json",
+      "bytes": 9384,
+      "sha256": "f08e4b30c8dcdc0d6cb3db0eeb609c75430c540ee49074c2ad19f3e0acb6db13"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/prior_control_verification.json",
+      "bytes": 228,
+      "sha256": "0b9e2219fd563677bd806610fbd9a3d41d19d1555edabfad116d2575ba6f4935"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/report.json",
+      "bytes": 64095,
+      "sha256": "a27a622a83d3b7bc6f30f1e683ad353f470803fbef4b8d768aeda7afd35e1e61"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.003_s2/config.json",
+      "bytes": 337,
+      "sha256": "18ff3c9d43216ef1fe9e0fe9779d0d30578a6490d6e03850fe13120bb1c0ba80"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.003_s2/metrics.jsonl",
+      "bytes": 142427,
+      "sha256": "5b6b72e28e0c3e6f528952dfcd58a7ab63e295203b7f1baabb9628f3369ced49"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.003_s2/step_010000.pt",
+      "bytes": 568140,
+      "sha256": "5acd64ce032ba0da5ecccfc1c6a92808e5e48af0ce3fd749985bd4f8a7f8b1fd"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.003_s2/summary.json",
+      "bytes": 1720,
+      "sha256": "48a26714ecbf7fe236cac2c301ba1eea37b780e5c408b69305f373a195c610d1"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.003_s3/config.json",
+      "bytes": 337,
+      "sha256": "5667103f1e86d5dd78c6039b1c15256bd0afae117f94128ad0cc461e173a289c"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.003_s3/metrics.jsonl",
+      "bytes": 142424,
+      "sha256": "7da188bf282651c0fc321f086788a052cd7abd222d944d8ce99235e14d9b6442"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.003_s3/step_010000.pt",
+      "bytes": 568140,
+      "sha256": "9657056ebd3d75951a753c1c8d90da5f33b0edf1f9d0e1240aedb48dc5808abe"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.003_s3/summary.json",
+      "bytes": 1722,
+      "sha256": "f303e1528bdb3593bfd043653f71c56b05093139692934c61cd179a33d10a437"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.003_s4/config.json",
+      "bytes": 337,
+      "sha256": "5c89da7f6b00ab0cb4348afacae40a6b5ddf16b57abf82421a470f6c863542fa"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.003_s4/metrics.jsonl",
+      "bytes": 142033,
+      "sha256": "2e6d71dc4a4008a5538548b34c56e753e9e1083e0483a70e599637ed2fd27f40"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.003_s4/step_010000.pt",
+      "bytes": 568140,
+      "sha256": "2f1157231eff89b3266b2b88d5829ecba93ffadfff3cc1698addd300c9df0bf0"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.003_s4/summary.json",
+      "bytes": 1717,
+      "sha256": "1074fcc7083fe7d586d9d6abf56e03abe5244d5f03b54179b6c73e2284e08ce7"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.03_s2/config.json",
+      "bytes": 335,
+      "sha256": "94daf94550f2f235ce5eb4672c47998b5b4b4a4983ede209372451a5e98c6f8d"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.03_s2/metrics.jsonl",
+      "bytes": 130217,
+      "sha256": "a9f0d644d03e78c5711dc168d45a828867c536df6f8bbd1477f9132efe8cddc9"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.03_s2/step_010000.pt",
+      "bytes": 568140,
+      "sha256": "af6ff6ac13c2d33e1913c384045edc97964d2199c457d527d80bd37cfa1e5f8e"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.03_s2/summary.json",
+      "bytes": 1361,
+      "sha256": "21be25bf2700170e0ea53dfa637b12323ac08ce54b5b5dd3163bff0c2ac2757b"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.03_s3/config.json",
+      "bytes": 335,
+      "sha256": "ab8a57a2b8b48bfe8a16dfbde7e33b46ff016f3a58ff359307a66b267eee3bfa"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.03_s3/metrics.jsonl",
+      "bytes": 130140,
+      "sha256": "4ea486f79bdfca87486bad11c8017c109bc62cb1f4651e52fe33426531574e34"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.03_s3/step_010000.pt",
+      "bytes": 568140,
+      "sha256": "487628acf3435730c68c12c47da0d343eaa0d1711e9dc5089eb3462248102869"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.03_s3/summary.json",
+      "bytes": 1379,
+      "sha256": "cb01ef17d1c1c59dc0f3161a7159bb8ca3fa102020adfb93a611eaed6156ade3"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.03_s4/config.json",
+      "bytes": 335,
+      "sha256": "7c9be9f41eaa6724ed4c1c5a2f8c13a8b74ce31e04880c7511a17d7f95860a45"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.03_s4/metrics.jsonl",
+      "bytes": 130338,
+      "sha256": "9c3a6c0794814d7d210f9f059a0349bbc39bf5c7e38af161055a78f20ae4cc8a"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.03_s4/step_010000.pt",
+      "bytes": 568140,
+      "sha256": "dafd0619843539fa5eb163e53211120786f1d159eeafea0866c7092ca28ffbe9"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_clipped_lr0.03_s4/summary.json",
+      "bytes": 1365,
+      "sha256": "d2d9f92bdf861fc15f479dcd9c6469cb021922514309db756be3e352ddebf82e"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.003_s2/config.json",
+      "bytes": 331,
+      "sha256": "030f87135c8a6dee87c76a8022b47e6dded0c06035f159ea4c1775ab19d4ec8d"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.003_s2/metrics.jsonl",
+      "bytes": 142461,
+      "sha256": "f01004231694fb5bc6f561289f96fc60e8037978fc87ea121c26bd27da1ce14d"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.003_s2/step_010000.pt",
+      "bytes": 568140,
+      "sha256": "5c39117bbc13d8c0522e06a238cd21c5bc9dea7b493c47289888914c1c0acc0a"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.003_s2/summary.json",
+      "bytes": 1721,
+      "sha256": "59e6cd22b4c834b43b173f1af7dbb7b117661432f3ca400bd642cb1a470abe7a"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.003_s3/config.json",
+      "bytes": 331,
+      "sha256": "e6da4da5a696eddb530c8e4c44ac11c31a4c05f34c487ec27696a4dd7ff1d5fc"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.003_s3/metrics.jsonl",
+      "bytes": 142420,
+      "sha256": "a00c280553fde359f6a616e2fca4d8ff185f7e722f7a1363a8da65526f1140bd"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.003_s3/step_010000.pt",
+      "bytes": 568140,
+      "sha256": "aec01e615d41cb9c0d7076bb267908f444d3671980719e78120051dc7d52d776"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.003_s3/summary.json",
+      "bytes": 1714,
+      "sha256": "24f1d08ca981781883286474c0dc7d4bb9e65e11dda4efe09c6220ddcf696e25"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.003_s4/config.json",
+      "bytes": 331,
+      "sha256": "5d47c4e2bb41e9d83c0e5836129b6eee79912f9cc2188aa8666bf11ff5e60bcf"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.003_s4/metrics.jsonl",
+      "bytes": 142068,
+      "sha256": "6c430bbf9f1be826a844eedb7e0cf80b00f43558579d9b3fa1f52afdf2f03953"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.003_s4/step_010000.pt",
+      "bytes": 568140,
+      "sha256": "afa9e4dc791cb8895004b12c5449cbbc7d4ea86f93ab5402e2883898325b93b2"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.003_s4/summary.json",
+      "bytes": 1713,
+      "sha256": "0c06761a8ae395c3b3801bd04ed20100c623a84349f9bfe15152a1d14a86967d"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.03_s2/config.json",
+      "bytes": 329,
+      "sha256": "667be1218cb15d1621e2b23e3673f93fd0221dfaa9e8581a92401ffdefd8e9d0"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.03_s2/metrics.jsonl",
+      "bytes": 130239,
+      "sha256": "5334d11c8c85e5db4101c93002aa3b059c740fb0269d69ff3a93da010f683523"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.03_s2/step_010000.pt",
+      "bytes": 568140,
+      "sha256": "fa388d19c60f5203d595e1c767c896759d880b8643037bacc6d50f77d4acfce8"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.03_s2/summary.json",
+      "bytes": 1360,
+      "sha256": "315bc67595ad6f46ecca2d4afb1e436f806dacbfba9a16e3682b864b99d9755b"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.03_s3/config.json",
+      "bytes": 329,
+      "sha256": "875f1b7d083a16b13b94d7c6ec129805b48c041ebdea2afbacd5429e280c4ada"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.03_s3/metrics.jsonl",
+      "bytes": 130141,
+      "sha256": "28e9dac334ef9d2f1ebd24696fe452fff5ed1b6b0d5e75c5a89583de102b0501"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.03_s3/step_010000.pt",
+      "bytes": 568140,
+      "sha256": "e3cf84206d98e3eacac58e86ccdf8ae0c23d7318c9e3ffbc8e7bd38cea0f9852"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.03_s3/summary.json",
+      "bytes": 1374,
+      "sha256": "c9b07fc7c68c88477599f8bedad6e387e5ec2207939178ae016d01c94eebaa1e"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.03_s4/config.json",
+      "bytes": 329,
+      "sha256": "5b457228da6ce3d03d4c7b24851aab2f3a34722b11fc8431e2067f78124f08d1"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.03_s4/metrics.jsonl",
+      "bytes": 130306,
+      "sha256": "bedd2165787369282bea47ecfea9894f56f35125e89a462fbdcc062721606f12"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.03_s4/step_010000.pt",
+      "bytes": 568140,
+      "sha256": "d1f0d2c35493333550334cafc8165777e34fdbd5aeddfc0943a8fbc78368d680"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_relu_lr0.03_s4/summary.json",
+      "bytes": 1360,
+      "sha256": "30140a4b2c851dff82c5a830c324af9ececb51f350ce5a8eae6b64dcbc84d2fe"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.003_s2/config.json",
+      "bytes": 345,
+      "sha256": "33d75ffe63c4bee8a02831ef3a28bf5b645aa714b3d08248a4abdf1ceaad7441"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.003_s2/metrics.jsonl",
+      "bytes": 137519,
+      "sha256": "6616cc7a05fc85ce7bbfd4305e19b1cb9fdfda6c4a8305a150574b3f81e65dd0"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.003_s2/step_010000.pt",
+      "bytes": 568140,
+      "sha256": "a60ce82144c62b667bf45a0ba35b9c2f7872eb0e6df560f8789064acc0eb63a2"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.003_s2/summary.json",
+      "bytes": 1471,
+      "sha256": "8a02dc6d9c4fabfb0296034fa910857610317b6ad8ba43fa22cd0f65242d88ee"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.003_s3/config.json",
+      "bytes": 345,
+      "sha256": "469bc55ed3636df6136e817c2550369d40848739c0e52470a87e1c3f02f7d0ad"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.003_s3/metrics.jsonl",
+      "bytes": 137298,
+      "sha256": "5c40634e34918959a668fd577f1a43979ce8ec27cbebe1b1889fb3f21c95358e"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.003_s3/step_010000.pt",
+      "bytes": 568140,
+      "sha256": "3ef8a5279506c59f683fc62cb2ac0a36bc1cc0b3748168d42a49d48f942164bf"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.003_s3/summary.json",
+      "bytes": 1460,
+      "sha256": "36b6ef802a6382825e2d3e99ee5753fda76bdd28e9fd1ef30bf6b1909cbd3cbd"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.003_s4/config.json",
+      "bytes": 345,
+      "sha256": "1e2add8b09b00c6fa6684303c871501a69c6e5baf8803d7f9a515928b6c2653a"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.003_s4/metrics.jsonl",
+      "bytes": 137625,
+      "sha256": "a967e6e2babe1758d4ff7879145281ee99ec0970aff61613d07377e4c07a901e"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.003_s4/step_010000.pt",
+      "bytes": 568140,
+      "sha256": "af02f20f26c3378505e5a96d5d2cef32c5dd5247bc52b04ecf38e4c177a8be95"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.003_s4/summary.json",
+      "bytes": 1465,
+      "sha256": "0e3b6f0b7b67e9e9c30ad154b46c0c88aa4bd58db654a1d039efc8636df3f6ae"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.03_s2/config.json",
+      "bytes": 343,
+      "sha256": "4ea2fe206d764e5d93999cb02e52f466b0b6ead4b45c46f4f407c4973f7ad012"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.03_s2/metrics.jsonl",
+      "bytes": 136019,
+      "sha256": "b944d953ade0ad4cf0f19b4cb286c3cd1c0cbe3536e74cc6597819a299c6a827"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.03_s2/step_010000.pt",
+      "bytes": 568140,
+      "sha256": "4452b484a92fad2e26533d445521ed41bff5688664c30b35c643d73ff56fdd6e"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.03_s2/summary.json",
+      "bytes": 1428,
+      "sha256": "0efbf705bb828dd2164d9c4d9fb8c36d690419bb4a633caf42ad32a63140f667"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.03_s3/config.json",
+      "bytes": 343,
+      "sha256": "14453f09e5685da5b80000c8b0236369e3700adf4baad104a721d41a9110ad93"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.03_s3/metrics.jsonl",
+      "bytes": 136067,
+      "sha256": "f1fa4c3e8f9ebe55dc097e0dcb53c2c47c8cc743bf6261d40cd470ee0cc569da"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.03_s3/step_010000.pt",
+      "bytes": 568140,
+      "sha256": "51284e65d4d447bc86755781691782e0e3d68b8168ee69bac10d249b5a22b662"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.03_s3/summary.json",
+      "bytes": 1427,
+      "sha256": "9548bb8d38e35303753116b65d764a89659cdfa34a2bafa4fc5bbc5e0da0aa79"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.03_s4/config.json",
+      "bytes": 343,
+      "sha256": "1dc21334e294378ac88137985cb73a82f4b9312bf348f5fb50d463ecb554c6e5"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.03_s4/metrics.jsonl",
+      "bytes": 136051,
+      "sha256": "b7496b687a9f4c13cea9142be2d86cc8458ea8dc26c350732ab1b4c216f2a771"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.03_s4/step_010000.pt",
+      "bytes": 568140,
+      "sha256": "3db3cb5e7fba69c89ffbb559f6119da5e1488774d678c66e924e59658c2af661"
+    },
+    {
+      "path": "runs/hidden_bias_factorial/tied_ste_clipped_lr0.03_s4/summary.json",
+      "bytes": 1426,
+      "sha256": "9702acc8bef44c87173a0afd0ffa101dddc48f3de94f20b74b88c0d8e2f8883a"
+    },
+    {
       "path": "runs/learn_all_rules/curve_summary.json",
       "bytes": 1962,
       "sha256": "1a6185b1adc7580dbc3c434351b94009ea78e6bcf462dbdc8b82a77778fceba2"

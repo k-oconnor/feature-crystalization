@@ -1,0 +1,12 @@
+[
+  {
+    "bias": "tied",
+    "prior_control": "free_head_bias",
+    "all_final_tensors_bitwise_equal": true
+  },
+  {
+    "bias": "free",
+    "prior_control": "free_both_biases",
+    "all_final_tensors_bitwise_equal": true
+  }
+]

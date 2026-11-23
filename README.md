@@ -544,6 +544,26 @@ python -m analysis.activation_comparison
 python -m analysis.clipped_capacity_witness
 ```
 
+### Hidden bias tie versus activation
+
+The [factorial experiment](experiments/hidden_bias_factorial.py) crosses a tied or free hidden bias with ReLU, clipped ReLU, or straight-through clipped ReLU. Each variant uses the same sigmoid-bounded learned embeddings, 256-input/128-unit hidden layer, and **free linear 53-class output head**. There is no output clamp or logit transformation. The bounded input interface differs from the preceding unbounded-embedding sweep; all conclusions here are within this new matched comparison.
+
+For each seed, hidden weights are initialized uniformly in `[-0.006, 0.006]`. Tied bias is `1 - sum(positive W)`; free bias starts at exactly that value but becomes an independent parameter. The output weights and bias are shared initially across all six arms. Thus every arm starts with identical outputs, and releasing the bias changes its subsequent optimization rather than its initial function. Tied models have 46,389 parameters and free-bias models 46,517. AdamW decays the additional free biases too, so this contrast includes the induced regularization difference.
+
+Thirty-six runs use three paired seeds (2/3/4), two learning rates (0.003/0.03), the original modulo-53 split, full-batch cross-entropy, weight decay 0.03, and 10,000 updates. Metrics and checkpoints follow the activation-comparison protocol. With bounded inputs, tied ReLU and tied clipped ReLU are algebraically equivalent away from derivative conventions at kinks; their duplicate runs are a consistency control, not independent evidence about two function classes. [Tests](tests/test_hidden_bias_factorial.py) verify all six initial functions, parameter counts, equivalence to the previous bias-release controls, and a paired optimization check. The [analysis](analysis/hidden_bias_factorial.py) also compares final tensors of the tied ReLU/clipped arms.
+
+**Results: all 36 runs completed.** At learning rate 0.003, both true-gradient activations fit all three seeds with either bias setting. Tied hidden bias reaches 55.96%, 79.00%, and 46.09% held-out accuracy across seeds 2/3/4, versus a median 0.44% for free-bias ReLU and 3.47% for free-bias clipped ReLU. Median first perfect training fit is update 1,300 with the tie, 610 for free-bias ReLU, and 520 for free-bias clipped ReLU. The tie therefore fits more slowly but generalizes better within this budget in all three paired seeds. Straight-through variants do not fit perfectly; at learning rate 0.03, none of the six variants fits perfectly in any seed.
+
+All six tied ReLU/clipped pairs have bitwise-identical final parameter tensors. The seed-2 tied/free ReLU runs also reproduce their previous bias-release controls bitwise at update 10,000. These controls support the intended isolation. Free-bias models contain the tied solutions in their function class, so the observed tied advantage concerns learning dynamics and/or induced regularization, not greater expressivity. The output head remains free and unclipped throughout; this is evidence about a constrained logical hidden layer, not a fully logical output network. Generalization is still incomplete, and only one data split was tested.
+
+[Learning curves](runs/hidden_bias_factorial/curves.png), [fit/generalization comparison](runs/hidden_bias_factorial/comparison.png), and [all results](runs/hidden_bias_factorial/report.json).
+
+```bash
+python -m tests.test_hidden_bias_factorial
+python -m experiments.hidden_bias_factorial
+python -m analysis.hidden_bias_factorial
+```
+
 **Attempt to induce a generalization gap.** We screened 64 runs across both architectures, two moderate widths, eight initialization seeds, and 16 or 32 training sequences. Every training subset contained all eight local neighborhoods. No run met the declared sustained-gap criterion: perfect training with at least 1% held-out or long-sequence error for five consecutive checks spanning 1,000 updates. At the 250-update evaluation resolution, 61 runs first showed perfect train and monitoring predictions at update 250; the other three did so at 500. One run had a short observed lag from 250 to 500. All final models passed a new 64-by-1,000 sequence validation set without errors. These results cover one nested dataset split and selected initialization schemes, not all possible settings. Consequently, no run qualified for the conditional 200k-update extension. See [protocol and findings](runs/rule30_gap/findings.txt), [all trial results](runs/rule30_gap/results.json), and [learning curves](runs/rule30_gap/gap_screen.png).
 
 - **MLP baseline:** the same shared recurrence with ReLU/sigmoid blocks. A learned 16-parameter Rule30 model is symbolically certified alongside the logic model.

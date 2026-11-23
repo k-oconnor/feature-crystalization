@@ -1,0 +1,15 @@
+{
+  "activation": "clipped",
+  "bias_mode": "free",
+  "seed": 2,
+  "lr": 0.003,
+  "steps": 10000,
+  "init": "matched_logic",
+  "out": "runs\\hidden_bias_factorial\\free_clipped_lr0.003_s2",
+  "parameters": 46517,
+  "torch": "2.14.1+cpu",
+  "batch": "full",
+  "weight_decay": 0.03,
+  "threads": 1,
+  "split": "original seed-2 MLP split"
+}
