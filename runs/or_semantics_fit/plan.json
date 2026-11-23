@@ -1,0 +1,297 @@
+{
+  "configs": [
+    {
+      "seed": 2,
+      "initialization": "standard",
+      "gradient": "true",
+      "loss": "ce",
+      "lr": 3e-05,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\standard_true_ce_lr3e-05"
+    },
+    {
+      "seed": 2,
+      "initialization": "standard",
+      "gradient": "true",
+      "loss": "ce",
+      "lr": 0.0003,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\standard_true_ce_lr0.0003"
+    },
+    {
+      "seed": 2,
+      "initialization": "standard",
+      "gradient": "true",
+      "loss": "temperature_ce",
+      "lr": 3e-05,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\standard_true_temperature_ce_lr3e-05"
+    },
+    {
+      "seed": 2,
+      "initialization": "standard",
+      "gradient": "true",
+      "loss": "temperature_ce",
+      "lr": 0.0003,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\standard_true_temperature_ce_lr0.0003"
+    },
+    {
+      "seed": 2,
+      "initialization": "standard",
+      "gradient": "true",
+      "loss": "balanced_mse",
+      "lr": 3e-05,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\standard_true_balanced_mse_lr3e-05"
+    },
+    {
+      "seed": 2,
+      "initialization": "standard",
+      "gradient": "true",
+      "loss": "balanced_mse",
+      "lr": 0.0003,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\standard_true_balanced_mse_lr0.0003"
+    },
+    {
+      "seed": 2,
+      "initialization": "standard",
+      "gradient": "true",
+      "loss": "temperature_ce_guard",
+      "lr": 3e-05,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\standard_true_temperature_ce_guard_lr3e-05"
+    },
+    {
+      "seed": 2,
+      "initialization": "standard",
+      "gradient": "true",
+      "loss": "temperature_ce_guard",
+      "lr": 0.0003,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\standard_true_temperature_ce_guard_lr0.0003"
+    },
+    {
+      "seed": 2,
+      "initialization": "standard",
+      "gradient": "ste",
+      "loss": "ce",
+      "lr": 3e-05,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\standard_ste_ce_lr3e-05"
+    },
+    {
+      "seed": 2,
+      "initialization": "standard",
+      "gradient": "ste",
+      "loss": "ce",
+      "lr": 0.0003,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\standard_ste_ce_lr0.0003"
+    },
+    {
+      "seed": 2,
+      "initialization": "standard",
+      "gradient": "ste",
+      "loss": "temperature_ce",
+      "lr": 3e-05,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\standard_ste_temperature_ce_lr3e-05"
+    },
+    {
+      "seed": 2,
+      "initialization": "standard",
+      "gradient": "ste",
+      "loss": "temperature_ce",
+      "lr": 0.0003,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\standard_ste_temperature_ce_lr0.0003"
+    },
+    {
+      "seed": 2,
+      "initialization": "standard",
+      "gradient": "ste",
+      "loss": "balanced_mse",
+      "lr": 3e-05,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\standard_ste_balanced_mse_lr3e-05"
+    },
+    {
+      "seed": 2,
+      "initialization": "standard",
+      "gradient": "ste",
+      "loss": "balanced_mse",
+      "lr": 0.0003,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\standard_ste_balanced_mse_lr0.0003"
+    },
+    {
+      "seed": 2,
+      "initialization": "standard",
+      "gradient": "ste",
+      "loss": "temperature_ce_guard",
+      "lr": 3e-05,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\standard_ste_temperature_ce_guard_lr3e-05"
+    },
+    {
+      "seed": 2,
+      "initialization": "standard",
+      "gradient": "ste",
+      "loss": "temperature_ce_guard",
+      "lr": 0.0003,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\standard_ste_temperature_ce_guard_lr0.0003"
+    },
+    {
+      "seed": 2,
+      "initialization": "class_prior",
+      "gradient": "true",
+      "loss": "ce",
+      "lr": 3e-05,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\class_prior_true_ce_lr3e-05"
+    },
+    {
+      "seed": 2,
+      "initialization": "class_prior",
+      "gradient": "true",
+      "loss": "ce",
+      "lr": 0.0003,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\class_prior_true_ce_lr0.0003"
+    },
+    {
+      "seed": 2,
+      "initialization": "class_prior",
+      "gradient": "true",
+      "loss": "temperature_ce",
+      "lr": 3e-05,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\class_prior_true_temperature_ce_lr3e-05"
+    },
+    {
+      "seed": 2,
+      "initialization": "class_prior",
+      "gradient": "true",
+      "loss": "temperature_ce",
+      "lr": 0.0003,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\class_prior_true_temperature_ce_lr0.0003"
+    },
+    {
+      "seed": 2,
+      "initialization": "class_prior",
+      "gradient": "true",
+      "loss": "balanced_mse",
+      "lr": 3e-05,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\class_prior_true_balanced_mse_lr3e-05"
+    },
+    {
+      "seed": 2,
+      "initialization": "class_prior",
+      "gradient": "true",
+      "loss": "balanced_mse",
+      "lr": 0.0003,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\class_prior_true_balanced_mse_lr0.0003"
+    },
+    {
+      "seed": 2,
+      "initialization": "class_prior",
+      "gradient": "true",
+      "loss": "temperature_ce_guard",
+      "lr": 3e-05,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\class_prior_true_temperature_ce_guard_lr3e-05"
+    },
+    {
+      "seed": 2,
+      "initialization": "class_prior",
+      "gradient": "true",
+      "loss": "temperature_ce_guard",
+      "lr": 0.0003,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\class_prior_true_temperature_ce_guard_lr0.0003"
+    },
+    {
+      "seed": 2,
+      "initialization": "class_prior",
+      "gradient": "ste",
+      "loss": "ce",
+      "lr": 3e-05,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\class_prior_ste_ce_lr3e-05"
+    },
+    {
+      "seed": 2,
+      "initialization": "class_prior",
+      "gradient": "ste",
+      "loss": "ce",
+      "lr": 0.0003,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\class_prior_ste_ce_lr0.0003"
+    },
+    {
+      "seed": 2,
+      "initialization": "class_prior",
+      "gradient": "ste",
+      "loss": "temperature_ce",
+      "lr": 3e-05,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\class_prior_ste_temperature_ce_lr3e-05"
+    },
+    {
+      "seed": 2,
+      "initialization": "class_prior",
+      "gradient": "ste",
+      "loss": "temperature_ce",
+      "lr": 0.0003,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\class_prior_ste_temperature_ce_lr0.0003"
+    },
+    {
+      "seed": 2,
+      "initialization": "class_prior",
+      "gradient": "ste",
+      "loss": "balanced_mse",
+      "lr": 3e-05,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\class_prior_ste_balanced_mse_lr3e-05"
+    },
+    {
+      "seed": 2,
+      "initialization": "class_prior",
+      "gradient": "ste",
+      "loss": "balanced_mse",
+      "lr": 0.0003,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\class_prior_ste_balanced_mse_lr0.0003"
+    },
+    {
+      "seed": 2,
+      "initialization": "class_prior",
+      "gradient": "ste",
+      "loss": "temperature_ce_guard",
+      "lr": 3e-05,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\class_prior_ste_temperature_ce_guard_lr3e-05"
+    },
+    {
+      "seed": 2,
+      "initialization": "class_prior",
+      "gradient": "ste",
+      "loss": "temperature_ce_guard",
+      "lr": 0.0003,
+      "steps": 10000,
+      "out": "runs\\or_semantics_fit\\class_prior_ste_temperature_ce_guard_lr0.0003"
+    }
+  ],
+  "invariant": "Shared sigmoid embedding; tied AND and signed OR, both clipped to [0,1]; no free biases, no linear output replacement, no logit conversion. Argmax of OR truth values is the prediction.",
+  "initialization": "Standard prior head weights vs positive column rescaling using unlabeled training inputs to mean OR support 1/53. All parameters remain trainable.",
+  "losses": "CE(p), CE(p/0.1), balanced truth MSE, CE(p/0.1)+mean(relu(q-1)^2). Temperature and guard change the objective, not the forward truth values.",
+  "gradient": "True clamp versus identity STE at both gates.",
+  "scope": "Single-seed exploratory fitting screen. Compare loss values only within the same objective; rank by fitting and saturation before extending and replicating. No absence of grokking conclusion at 10k."
+}

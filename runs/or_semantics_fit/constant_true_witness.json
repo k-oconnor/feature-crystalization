@@ -1,0 +1,14 @@
+{
+  "source": "runs\\hidden_bias_extended\\tied_relu_lr0.003_s3\\first_heldout_1.0.pt",
+  "source_sha256": "9d367a6068463ff8b382b6f1847e9c2f712c9a4911663b960ae2ac7d5e892615",
+  "shift": 105.46508263183594,
+  "scale": 0.004867494523385358,
+  "pairs": 2809,
+  "errors": 0,
+  "truth_min": 0.4095175862312317,
+  "truth_max": 0.6343097686767578,
+  "max_affine_equivalence_error": 2.384185791015625e-07,
+  "constant_true_weight_min": 3.7136036468155e-08,
+  "dense_parameter_slots": 46389,
+  "scope": "Constructed signed-OR readout with one added constant True predicate. Same parameter count as the free-bias head (constant weights replace biases). The fixed common shift/scale is absorbed into weights, not a dynamic normalization. This is not an OR training success or a capacity proof for the original head without True."
+}

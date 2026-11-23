@@ -1,0 +1,43 @@
+{
+  "checkpoints": [
+    {
+      "checkpoint": "runs\\or_semantics_extended\\standard_true_temperature_ce_guard_lr0.0003\\step_050000.pt",
+      "sha256": "b5563efea5c654917230f327076aa665349aed6b88e4ddc5647e2802df2601fc",
+      "step": 50000,
+      "train": {
+        "examples": 1685,
+        "errors": 0,
+        "truth_min": 0.00047259742859750986,
+        "truth_max": 1.0,
+        "max_equation_difference": 1.3709068298339844e-06
+      },
+      "heldout": {
+        "examples": 1124,
+        "errors": 1087,
+        "truth_min": 0.0005193178658373654,
+        "truth_max": 1.0,
+        "max_equation_difference": 1.3113021850585938e-06
+      }
+    },
+    {
+      "checkpoint": "runs\\or_semantics_extended\\standard_true_temperature_ce_lr0.0003\\step_050000.pt",
+      "sha256": "c40d035fb0ea1fbf3ead3113917b314793e363a473e3dab3aaa3dc60704e7f5d",
+      "step": 50000,
+      "train": {
+        "examples": 1685,
+        "errors": 0,
+        "truth_min": 0.0003646238474175334,
+        "truth_max": 1.0,
+        "max_equation_difference": 1.6689300537109375e-06
+      },
+      "heldout": {
+        "examples": 1124,
+        "errors": 1057,
+        "truth_min": 0.0003725657006725669,
+        "truth_max": 1.0,
+        "max_equation_difference": 1.5497207641601562e-06
+      }
+    }
+  ],
+  "scope": "Original signed weighted AND/OR equations, no free biases or constant predicate; zero training classification errors. Held-out errors are reported separately. Floating-point equivalence, not a rational certificate."
+}

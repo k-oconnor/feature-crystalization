@@ -1,0 +1,15 @@
+{
+  "seed": 2,
+  "initialization": "standard",
+  "gradient": "true",
+  "loss": "temperature_ce",
+  "lr": 0.0003,
+  "steps": 10000,
+  "out": "runs\\or_semantics_fit\\standard_true_temperature_ce_lr0.0003",
+  "parameters": 46336,
+  "torch": "2.14.1+cpu",
+  "weight_decay": 0.03,
+  "batch": "full",
+  "temperature": 0.1,
+  "overshoot_coefficient": 0.0
+}

@@ -1,0 +1,38 @@
+{
+  "config": {
+    "seed": 2,
+    "initialization": "standard",
+    "gradient": "true",
+    "loss": "temperature_ce",
+    "lr": 3e-05,
+    "steps": 10000,
+    "out": "runs\\or_semantics_fit\\standard_true_temperature_ce_lr3e-05",
+    "parameters": 46336,
+    "torch": "2.14.1+cpu",
+    "weight_decay": 0.03,
+    "batch": "full",
+    "temperature": 0.1,
+    "overshoot_coefficient": 0.0
+  },
+  "first_perfect": {},
+  "final": {
+    "step": 10000,
+    "elapsed": 61.5445669000037,
+    "train_errors": 1497,
+    "train_accuracy": 0.11157270029673594,
+    "train_loss": 3.2364399433135986,
+    "output_saturation": 0.13601702451705933,
+    "output_upper": 0.13601702451705933,
+    "output_overshoot": 0.0061439769342541695,
+    "output_mean": 0.8768323659896851,
+    "positive_truth_mean": 0.9842878580093384,
+    "negative_truth_mean": 0.8747659921646118,
+    "top_tie_fraction": 0.9086053371429443,
+    "hidden_saturation": 0.14835403859615326,
+    "prediction_classes": 52,
+    "heldout_errors": 1124,
+    "heldout_accuracy": 0.0,
+    "heldout_loss": 5.612297534942627,
+    "weight_norm": 93.15414101799259
+  }
+}

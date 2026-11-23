@@ -2742,6 +2742,766 @@
       "sha256": "b6baf88692dad729fd86b1f3ae3a172c634c8d87bf20ea145b3ff1325cbcf4c8"
     },
     {
+      "path": "runs/or_semantics_extended/fit_curves.pdf",
+      "bytes": 25065,
+      "sha256": "29486d349adf2dc394987c0d132d59f153b5e59982c3d5765170871d4759dc7f"
+    },
+    {
+      "path": "runs/or_semantics_extended/fit_curves.png",
+      "bytes": 89533,
+      "sha256": "5aaa96f297fdf89aba6cf48761734141fdc496e90740b0a25efad8817264a665"
+    },
+    {
+      "path": "runs/or_semantics_extended/plan.json",
+      "bytes": 1620,
+      "sha256": "e0db48189b8f7e1568d5de138993c3a1ac2b30f1436f754d91d6b60e40aa0eee"
+    },
+    {
+      "path": "runs/or_semantics_extended/report.json",
+      "bytes": 3324,
+      "sha256": "354d4d34a129ec2589e120f4cf11ca4960bcfc5897ef8eb1b8c97bee38a3db66"
+    },
+    {
+      "path": "runs/or_semantics_extended/standard_true_temperature_ce_guard_lr0.0003/config.json",
+      "bytes": 610,
+      "sha256": "2ccc4e403029ca4f23e7f8613fc9d443b068060ca2ddd55c4c56ae227ba08d97"
+    },
+    {
+      "path": "runs/or_semantics_extended/standard_true_temperature_ce_guard_lr0.0003/first_train.pt",
+      "bytes": 566920,
+      "sha256": "dfae9854c3d6fcc890a6cee6cf37b0100be1dbaa7c07178b7811a870e3a8f90f"
+    },
+    {
+      "path": "runs/or_semantics_extended/standard_true_temperature_ce_guard_lr0.0003/metrics.jsonl",
+      "bytes": 306315,
+      "sha256": "da212feff575d3c707918d1426edc9346ba2c2f0782199215b2ffec05bde88b0"
+    },
+    {
+      "path": "runs/or_semantics_extended/standard_true_temperature_ce_guard_lr0.0003/step_050000.pt",
+      "bytes": 566920,
+      "sha256": "b5563efea5c654917230f327076aa665349aed6b88e4ddc5647e2802df2601fc"
+    },
+    {
+      "path": "runs/or_semantics_extended/standard_true_temperature_ce_guard_lr0.0003/summary.json",
+      "bytes": 1390,
+      "sha256": "6e5179156f0450288822b9f8fe0bf7c158bae6d81e2a15c6a363cebe55884c4f"
+    },
+    {
+      "path": "runs/or_semantics_extended/standard_true_temperature_ce_lr0.0003/config.json",
+      "bytes": 592,
+      "sha256": "1e66e1e062aeed5db360be15b237824010466c60ad61a669e6a18c97aa21ecbe"
+    },
+    {
+      "path": "runs/or_semantics_extended/standard_true_temperature_ce_lr0.0003/first_train.pt",
+      "bytes": 566856,
+      "sha256": "61ff0acbbc1e4ba8e4d9cecc3cae41146702db8534a3460cb754da45a0211974"
+    },
+    {
+      "path": "runs/or_semantics_extended/standard_true_temperature_ce_lr0.0003/metrics.jsonl",
+      "bytes": 307770,
+      "sha256": "ea516cf96921206086f273e34bdef4aad0322ef9239aae7acab817c7a557b0a9"
+    },
+    {
+      "path": "runs/or_semantics_extended/standard_true_temperature_ce_lr0.0003/step_050000.pt",
+      "bytes": 566856,
+      "sha256": "c40d035fb0ea1fbf3ead3113917b314793e363a473e3dab3aaa3dc60704e7f5d"
+    },
+    {
+      "path": "runs/or_semantics_extended/standard_true_temperature_ce_lr0.0003/summary.json",
+      "bytes": 1375,
+      "sha256": "59c4b4f6a872c9fd014ef0784f19cc225cdade2c0c7bbafb48abce1876012837"
+    },
+    {
+      "path": "runs/or_semantics_extended/verification.json",
+      "bytes": 1521,
+      "sha256": "60bb921bda1e466c0f048855b306ff05b147930b0b0b1bd81167326a5a51f2bd"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_balanced_mse_lr0.0003/config.json",
+      "bytes": 350,
+      "sha256": "7e156e48d4491b628f6c9ed612c884d5a5207f07563167bb6a3a6528f762cb48"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_balanced_mse_lr0.0003/metrics.jsonl",
+      "bytes": 55398,
+      "sha256": "cd4e61975b60af2ca38cd498127303734c93f3c0156d147e4064e238f572573a"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_balanced_mse_lr0.0003/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "50c01f464fda2b3dbd5d8dd9f84e964c190ddf365c9be8c51719e9841d40b820"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_balanced_mse_lr0.0003/summary.json",
+      "bytes": 1056,
+      "sha256": "206ad9818f6e823d29b07ed0b4a2a5e7c7268ed9ab2329cd5d34b4494807d615"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_balanced_mse_lr3e-05/config.json",
+      "bytes": 348,
+      "sha256": "3e392c66505d64d220e6cb1fde98010a39b547b9e78979856d80733db62447bb"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_balanced_mse_lr3e-05/metrics.jsonl",
+      "bytes": 55647,
+      "sha256": "2046929f42312fd9bedad49837e66ff032dc3b3da08eb1da5573ff2dee8e0528"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_balanced_mse_lr3e-05/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "84ab121669416f63a7abc58fdc7361214da9f0caaa45db22b5b3ba45e17b74d2"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_balanced_mse_lr3e-05/summary.json",
+      "bytes": 1052,
+      "sha256": "73c28e01fbcd4edf7971ab0f30dde8de289db97f87ea6c6d62cd05288862c2d7"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_ce_lr0.0003/config.json",
+      "bytes": 330,
+      "sha256": "461d64eebf0eaa193aba22046c8cd5390dbf63ee5856ea23547d289b7fdff292"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_ce_lr0.0003/metrics.jsonl",
+      "bytes": 56506,
+      "sha256": "b7b550aba866dc6c18e1f5ec451c75e44794ecea6b6ca8209d9c39553106aeac"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_ce_lr0.0003/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "5f873f29da6ce38bec342b3fe5db1076193409a57e57fd84b73d6bc0f292a12a"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_ce_lr0.0003/summary.json",
+      "bytes": 1048,
+      "sha256": "339902649b347142c4b389eed09d1af23b197b2bc18ba3703000c1bd8b28ebcc"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_ce_lr3e-05/config.json",
+      "bytes": 328,
+      "sha256": "0d9d638ed35df393d8280ad6a4f004e809bd18f70db873e738c1df3488839bb6"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_ce_lr3e-05/metrics.jsonl",
+      "bytes": 56888,
+      "sha256": "d087e9a066769714b13940b61acb7741c810deae12a771fc976bec090d69ae35"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_ce_lr3e-05/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "4e61a863189200b3ffbc9c325295026d1d88d861ec60f8f96039cae9dae6f9b9"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_ce_lr3e-05/summary.json",
+      "bytes": 1046,
+      "sha256": "70cb8789833a1fb518bca9f1e322669595f2417f209576c014018d9eb8c57618"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_temperature_ce_guard_lr0.0003/config.json",
+      "bytes": 366,
+      "sha256": "51e87657f0e6c247e03d54b16f5d0c144d13740eb510c79c5e4e5666d690a452"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_temperature_ce_guard_lr0.0003/metrics.jsonl",
+      "bytes": 55311,
+      "sha256": "9a8636f9f76a6d145df9ceda9967178a1240d6134afdaab55829b433ee9bec14"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_temperature_ce_guard_lr0.0003/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "7d38ce1b56b8fdc3eae8cd4391450ec929f80b3562e8a060837837d365ac5665"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_temperature_ce_guard_lr0.0003/summary.json",
+      "bytes": 1070,
+      "sha256": "27eb0893da9af0708d8adb31a9883bd09ef54d02477232ee5b2efcd5cc4f71ce"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_temperature_ce_guard_lr3e-05/config.json",
+      "bytes": 364,
+      "sha256": "5b4067f266bd7a1a01d2bea947ab16250400cfe3c0713e190c3e52a675c4bb34"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_temperature_ce_guard_lr3e-05/metrics.jsonl",
+      "bytes": 55397,
+      "sha256": "25a78f1629b959c06162b12e137cec6828c679aec46907ea2aee89cec4fe54b2"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_temperature_ce_guard_lr3e-05/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "2fce114e76520f4fd4f96316fe68166b9fe40447a132be0dc0a05bb2ed84c62a"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_temperature_ce_guard_lr3e-05/summary.json",
+      "bytes": 1069,
+      "sha256": "b48bc8f895bcc8839884518c16a29b9cd7f5785189fcb8b82071f08c0f3401b2"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_temperature_ce_lr0.0003/config.json",
+      "bytes": 354,
+      "sha256": "be42064141f37e351116a1a0c0033276f85b15432845abce001dfe11b58f2c90"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_temperature_ce_lr0.0003/metrics.jsonl",
+      "bytes": 55311,
+      "sha256": "762769220e3c30dad28c6e1fbe5f52faa5289e1da8716be5fedd70af95b7e297"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_temperature_ce_lr0.0003/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "4c1f870922496d0f5c0aae832cb1c801ccde0741b9182a6e74ec406a055cea15"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_temperature_ce_lr0.0003/summary.json",
+      "bytes": 1058,
+      "sha256": "af8afa325a6a7705398ce2879dbc7b5981d46283c2f8a88ada1c6748f4be2539"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_temperature_ce_lr3e-05/config.json",
+      "bytes": 352,
+      "sha256": "f732c0ee348da083b1fc633ee36be64b138261dbbba6aeccc282f5df10e15918"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_temperature_ce_lr3e-05/metrics.jsonl",
+      "bytes": 55383,
+      "sha256": "f30d8ceb8246cbdbca982c4dbd2a0af9bae32f4d44f771b44bc18db3e7ec1561"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_temperature_ce_lr3e-05/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "651efd8adca8e8011034fc86910a6e113a0dccda12e20cf54f96763bd63829a7"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_ste_temperature_ce_lr3e-05/summary.json",
+      "bytes": 1057,
+      "sha256": "76ad4a4e949b78275f5fd00311a793f34dc82e9e135f1b2db2a6173f0a9856f6"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_balanced_mse_lr0.0003/config.json",
+      "bytes": 352,
+      "sha256": "92de8fb57148793c8ab388950c639e54abed05f3b2c9d26c03ef11d1792af23c"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_balanced_mse_lr0.0003/metrics.jsonl",
+      "bytes": 60639,
+      "sha256": "5ea52c90a59d0deca3a9ac17928f7767f420ddbd322e20a41fb0ef4ff561a816"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_balanced_mse_lr0.0003/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "ccda0c29bd848d8e0eedf2727125a03bab496e31a739a9f0854da13a7e3bddf3"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_balanced_mse_lr0.0003/summary.json",
+      "bytes": 1119,
+      "sha256": "45962c8c0d1328b5b334bd135277fb10549162f42c9bccae60147d91dda673f5"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_balanced_mse_lr3e-05/config.json",
+      "bytes": 350,
+      "sha256": "d97e1760bba55a34c10dbf3c11795664a96bd5435b121c364d6c79395fcd8663"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_balanced_mse_lr3e-05/metrics.jsonl",
+      "bytes": 55525,
+      "sha256": "d2faafa31a59e9a9d9ebdec28aaf2e58bd80e2975981f91adc4b1b6af206acc0"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_balanced_mse_lr3e-05/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "0c11edb9b39bdc46c1344aba593b19f198580823d747acf57f3d343d79775e7c"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_balanced_mse_lr3e-05/summary.json",
+      "bytes": 1052,
+      "sha256": "d812d7f3374729e366ce61ee30e3b42ec02ed6075d5448fe7f6c71a3219d8644"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_ce_lr0.0003/config.json",
+      "bytes": 332,
+      "sha256": "cedd351b6b78fdcb982d62dad82fdd0a75b799afbc680879d2e43165214f2000"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_ce_lr0.0003/metrics.jsonl",
+      "bytes": 61853,
+      "sha256": "661feae37d001c6115e266ccacc63715a812255cb08a4b9abbba5c707c2c30b4"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_ce_lr0.0003/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "b51b991797e5b3eecac0e6436bbc7d370a309f3dc6a3cc588571bf5c3f7a22f5"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_ce_lr0.0003/summary.json",
+      "bytes": 1098,
+      "sha256": "9301d7a8fbd6d140d9005387f387d6d8b9b4996752b61cbb04dd374b07a25179"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_ce_lr3e-05/config.json",
+      "bytes": 330,
+      "sha256": "c8aa1bc2ea6fdc8c05fdac68af75d686576243c810a052913579da3f68da1987"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_ce_lr3e-05/metrics.jsonl",
+      "bytes": 61983,
+      "sha256": "8b13b41d8e9bdba01c52b9a8eb89c22681b7968da6539f21739ac620fcba1531"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_ce_lr3e-05/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "ef91d182e9d87dba861ddf61a7ea94d65fbffa7ea603ec559fd5e76808d074e2"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_ce_lr3e-05/summary.json",
+      "bytes": 1090,
+      "sha256": "5f1116192cb5fd0ee2d8fe610ed2bd6c02d56b1e90e40ca81d7558cb7214f953"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_temperature_ce_guard_lr0.0003/config.json",
+      "bytes": 368,
+      "sha256": "81f5f5a81e1b8d229243a844d93ef98ec7035f5648dc742f8711edd69491fe39"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_temperature_ce_guard_lr0.0003/metrics.jsonl",
+      "bytes": 61185,
+      "sha256": "d839d69d3fe98739361a15197ea0f6b4699ab9eea3785779820a5c35677e4dcd"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_temperature_ce_guard_lr0.0003/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "e5436ac485605f6e76d1eb87db1b5c5d3b166650c05df1ed04d98cb2747b21f7"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_temperature_ce_guard_lr0.0003/summary.json",
+      "bytes": 1132,
+      "sha256": "b59d21ebaef4b4327cb6e6d3aa6c54e1cca306ef108b45843e59ca62c18d79e6"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_temperature_ce_guard_lr3e-05/config.json",
+      "bytes": 366,
+      "sha256": "58f107c9c16dd2892e1933ac51f2abf956f16b78ba80556b13e823e4928ad740"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_temperature_ce_guard_lr3e-05/metrics.jsonl",
+      "bytes": 60891,
+      "sha256": "5b4b281493824b1875f66bdefa3b93ce64977e66c359a914151c1c2d685767f2"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_temperature_ce_guard_lr3e-05/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "714aacf56051a789044595de5b15455ebf046597a80d0fee6326f2a7a9595a36"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_temperature_ce_guard_lr3e-05/summary.json",
+      "bytes": 1129,
+      "sha256": "4a228e1d027be1699ff5e51b6960c22bbb3c64ae284429b5f8d2bf5190ca9796"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_temperature_ce_lr0.0003/config.json",
+      "bytes": 356,
+      "sha256": "1c8ab39fabdef1174c30e3f62dbcaaff019ceba616cafa426f3253f89a2a7298"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_temperature_ce_lr0.0003/metrics.jsonl",
+      "bytes": 61149,
+      "sha256": "214d6f307158b52dd70d141ded0b6a6bd3ff52178d37c67416e67e2338361131"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_temperature_ce_lr0.0003/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "cc519d9ff45ccaab610e79013d993c778cc42f18660b3b77c542ba5f127b60db"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_temperature_ce_lr0.0003/summary.json",
+      "bytes": 1123,
+      "sha256": "27706f13f4b00516e29d09f22be9c4967aeb29865090426a1f450b4817183945"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_temperature_ce_lr3e-05/config.json",
+      "bytes": 354,
+      "sha256": "2e0b394caec50251eb589cc9a14694430a230c754652b0f813bbfd452611be89"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_temperature_ce_lr3e-05/metrics.jsonl",
+      "bytes": 60937,
+      "sha256": "1815a8786342c9967a1fbcd45618e13591b94ff25c69681c12710c81b9472900"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_temperature_ce_lr3e-05/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "215efc7993db604925cbc4d143735857ccc25f7cb04bbc25419fbf4437504dd3"
+    },
+    {
+      "path": "runs/or_semantics_fit/class_prior_true_temperature_ce_lr3e-05/summary.json",
+      "bytes": 1113,
+      "sha256": "51b499fadd82467f85bb0192d11f69a37ec125b5e1f5995d7371840697024aa4"
+    },
+    {
+      "path": "runs/or_semantics_fit/comparison.pdf",
+      "bytes": 22429,
+      "sha256": "a26ffb3f5613acd62edc440bd4d010462919366b0b8f3adf46bf6239f393a872"
+    },
+    {
+      "path": "runs/or_semantics_fit/comparison.png",
+      "bytes": 119365,
+      "sha256": "f5281c6f1c62dc1f21b0a27ed3f393ec494af60b6a7d7050671d9c946ebd9812"
+    },
+    {
+      "path": "runs/or_semantics_fit/constant_true_witness.json",
+      "bytes": 820,
+      "sha256": "685d9b8a1577ae9fe9344bc3958c8fc887fead85eb2b3fc26dc1f4421cb40b25"
+    },
+    {
+      "path": "runs/or_semantics_fit/constant_true_witness.pt",
+      "bytes": 188639,
+      "sha256": "f5011b897206d14ed931ba4dca4f330e268cee006124b21a901f99ab55be46ef"
+    },
+    {
+      "path": "runs/or_semantics_fit/fit_curves.pdf",
+      "bytes": 22588,
+      "sha256": "0b28c4db5a1a0c70d9e3de1c53fbafdb3330d4b9e0dd4ecc71e0e462ddb43cb3"
+    },
+    {
+      "path": "runs/or_semantics_fit/fit_curves.png",
+      "bytes": 190857,
+      "sha256": "37e62c75092aeaf31483f62b426a61a733ee944b3c47815458a2710ffeaf15d3"
+    },
+    {
+      "path": "runs/or_semantics_fit/plan.json",
+      "bytes": 8506,
+      "sha256": "1ea25aae174c17c78e2d28ca5145c19edf94f3b3d08a43edb7a7c9207fe0a271"
+    },
+    {
+      "path": "runs/or_semantics_fit/report.json",
+      "bytes": 38663,
+      "sha256": "10806fb45e9c1d049180db3b777579b45941ca9a5499a58c504caeba88f52304"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_balanced_mse_lr0.0003/config.json",
+      "bytes": 344,
+      "sha256": "ae5783e53ef9c57ed8788fa015641030398fb59e9b40587da806cc9592a4b766"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_balanced_mse_lr0.0003/metrics.jsonl",
+      "bytes": 55387,
+      "sha256": "0e60227e2dd35e5d1620049321df4cb69790aefd52fc33d44e929b1a200861c1"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_balanced_mse_lr0.0003/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "7f63d26c660e93e4b6fbd8df6f52b6b701bb80752073e7353bdab179cb9a86e9"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_balanced_mse_lr0.0003/summary.json",
+      "bytes": 1048,
+      "sha256": "858341ebc0c1e73d8058988aeee6d0ddd304c07d6f8210f1aac4f3cb7aa50ef7"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_balanced_mse_lr3e-05/config.json",
+      "bytes": 342,
+      "sha256": "c8bb74d3b6ad1ddfac384d4981b533d11db984a38871373a5bf45f70270204b4"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_balanced_mse_lr3e-05/metrics.jsonl",
+      "bytes": 55403,
+      "sha256": "b95d8891d4f5bca892e1544ba73c4d7101ec94186e5d9bde029fc359b2b5d994"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_balanced_mse_lr3e-05/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "fcc69e4e42eaa6e069d396548abe9e725d3918600ca174d9fc5452d80eba961e"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_balanced_mse_lr3e-05/summary.json",
+      "bytes": 1043,
+      "sha256": "c9ffa5712851c2629ed0553f56702779906bf7e4cea00d486ee49f7b5eaad684"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_ce_lr0.0003/config.json",
+      "bytes": 324,
+      "sha256": "984193447f5e8a6e2fe81eaeaf9d1b21ea862f993b4bfc3a3fbd7e1a2d8ba6b3"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_ce_lr0.0003/metrics.jsonl",
+      "bytes": 55130,
+      "sha256": "c1e32bad56532dc032764b2b30e8671b1b46bb5c05175cb7d8f3cef4ad0b0536"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_ce_lr0.0003/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "999f27268b341253c9a2b58fa3178fa30f8d5c837b2322f8b829b9754358910c"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_ce_lr0.0003/summary.json",
+      "bytes": 1024,
+      "sha256": "14f58c08104e08288f899bd27064077945acf441a0e23a247130d6944225ce27"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_ce_lr3e-05/config.json",
+      "bytes": 322,
+      "sha256": "5164ee23b0f087d3500a4a579cb23312d0ef8bc61117c29e2b4a90fd63babb32"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_ce_lr3e-05/metrics.jsonl",
+      "bytes": 55234,
+      "sha256": "59a21b140577e156a925eb052ca1e198ce77afa597cf1d1fddb13a1967accc18"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_ce_lr3e-05/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "9f14790e57480a1a3cf647005e3cdccb09c617d36efeee7921d5f95441e5ac1d"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_ce_lr3e-05/summary.json",
+      "bytes": 1026,
+      "sha256": "a6f974267e102db85dc8ab3a074d0d033febd550bec60b15ca204a04efc34322"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_temperature_ce_guard_lr0.0003/config.json",
+      "bytes": 360,
+      "sha256": "aaccb879cc2a1fb056cf2d3b30817d498b7000d99e4467e1c614f8c964c1a0da"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_temperature_ce_guard_lr0.0003/metrics.jsonl",
+      "bytes": 55075,
+      "sha256": "7ea576197e91986d64febe122c6e8df2cafd7d288832f82eae8254f4a6351840"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_temperature_ce_guard_lr0.0003/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "00d1deba9aa3adbdd0a1aed9a6574a45fc9e46d5eadd1c56a1484a37d9cbf87e"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_temperature_ce_guard_lr0.0003/summary.json",
+      "bytes": 1060,
+      "sha256": "de35443a0d4677c7ee0d42af003037b814c067e619484ad6e096649ef39674da"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_temperature_ce_guard_lr3e-05/config.json",
+      "bytes": 358,
+      "sha256": "0aa028b7a4c9908a8e4657efbe70278e149d500bc50e167fb7b5c6c5e925b022"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_temperature_ce_guard_lr3e-05/metrics.jsonl",
+      "bytes": 55152,
+      "sha256": "1e1454a6687bdeb0be87307d5bf0bf62f8c875323888df7be8c93724fb47588d"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_temperature_ce_guard_lr3e-05/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "bb88a378f0af651bbf9bf2fbb1bc7a7956c97c2f2aa704a68d44233935183823"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_temperature_ce_guard_lr3e-05/summary.json",
+      "bytes": 1061,
+      "sha256": "df65a45f28ae0f413709f9d39f786cefce9ff28b5e5e4a60a203426e5e9dccf5"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_temperature_ce_lr0.0003/config.json",
+      "bytes": 348,
+      "sha256": "cb2dd948668d2fe9f25cca34aa5f01b7ca0085f5078bf1408b21a7940b92a200"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_temperature_ce_lr0.0003/metrics.jsonl",
+      "bytes": 55069,
+      "sha256": "9ed88fedcb67baa7ce0eba26511897285164e0e8aefc94b4ca30abf85da8ee90"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_temperature_ce_lr0.0003/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "5acf798e5a14708a7d1167d05fed1cdb8daeb803400c03c160ec60edabcc31c1"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_temperature_ce_lr0.0003/summary.json",
+      "bytes": 1049,
+      "sha256": "f704d901e3bc4096de24f4ac03ff9794b262cd7164a551a00f54b0175204e9a9"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_temperature_ce_lr3e-05/config.json",
+      "bytes": 346,
+      "sha256": "70d827dc6e55cb78b42894780f9cd0ce182b069e153500aaba058f43002537c7"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_temperature_ce_lr3e-05/metrics.jsonl",
+      "bytes": 55168,
+      "sha256": "0c866be2dbf19080f0c1f1a3ab3559060f64cc1e929c7c21974ec63f75180a15"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_temperature_ce_lr3e-05/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "f6bcb7bb975f6392f0ec124f44617ce51f0af29a8099b805eee4c83bc715aa5a"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_ste_temperature_ce_lr3e-05/summary.json",
+      "bytes": 1048,
+      "sha256": "d4ce3b0724a2a192376251af857336871388ee0c62ed1246c777b025db4ae1a4"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_balanced_mse_lr0.0003/config.json",
+      "bytes": 346,
+      "sha256": "8e943405f5f987cd64e7c4c83eb9c3238abe3e030b0c32522e8d8385648bc79b"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_balanced_mse_lr0.0003/metrics.jsonl",
+      "bytes": 61657,
+      "sha256": "c4566f1f434ff3b6bb9c1a254745d17e27029a090efefffb9e06cc20ed141fb1"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_balanced_mse_lr0.0003/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "be077e4d8944216e37e4f04c0f5ccbc0bab1647605241dbcb2fb11f3081f48c3"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_balanced_mse_lr0.0003/summary.json",
+      "bytes": 1134,
+      "sha256": "3d2708ce545a4c16a3a1a149ca112d829027c3fc7fb37883941892c92c81042b"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_balanced_mse_lr3e-05/config.json",
+      "bytes": 344,
+      "sha256": "ebb3c5c338a5423691476402e556cd981cc915d4f403f72add1d2ef9580a0a4e"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_balanced_mse_lr3e-05/metrics.jsonl",
+      "bytes": 55223,
+      "sha256": "78ea591c3add088e00f4a95577eae833a18a95a7f0f02167f08244a5632e1369"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_balanced_mse_lr3e-05/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "18b177ecb3537696a7788d3227ee8f524841df3ac3b7e7577c75753559a9f69a"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_balanced_mse_lr3e-05/summary.json",
+      "bytes": 1043,
+      "sha256": "425b877906d842be0361d84bd2ed240282b616fe597a9e2a939c6e24ee2bc7ad"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_ce_lr0.0003/config.json",
+      "bytes": 326,
+      "sha256": "e1ccda30c3b1a8d6c55733517fa1a57f777f0a7a337889066b4d66baf5dfb29e"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_ce_lr0.0003/metrics.jsonl",
+      "bytes": 61579,
+      "sha256": "3873b30fffb97a45faedf18ec62aab40c5033316edff01230084b953da55e33e"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_ce_lr0.0003/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "4c37274096e92ecdfa7af19d503c93bf008ee4124ae35b0c6006525973464304"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_ce_lr0.0003/summary.json",
+      "bytes": 1089,
+      "sha256": "8b63c9281aa8ce5c0ade9498fadb9b78283b33f28ba1c0887fb72e93c8df5271"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_ce_lr3e-05/config.json",
+      "bytes": 324,
+      "sha256": "f1f2954f8872492e4388b5188d27fcf2889332b2712fea34eeb402284669f9d5"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_ce_lr3e-05/metrics.jsonl",
+      "bytes": 62676,
+      "sha256": "a370dece1271525ea309c2897dfea8ff6b99847a3c2b5a3845c0e84c4d2278ca"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_ce_lr3e-05/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "3a3bf5631932b9fc16c3bb5c9073070773fc94d822c7f0bc027e99a75be3f479"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_ce_lr3e-05/summary.json",
+      "bytes": 1103,
+      "sha256": "52ec30979e0f96f5e131986c23ad7306c4a5ae3eb54a017947ad0f06ad7c9b26"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_temperature_ce_guard_lr0.0003/config.json",
+      "bytes": 362,
+      "sha256": "c993a8528a67af97c1c68767733ac861481adbb52bab240d50aeb699b87e9edb"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_temperature_ce_guard_lr0.0003/metrics.jsonl",
+      "bytes": 61206,
+      "sha256": "a8bc94d704df20c973f0ef63fc179ed09723b3fab2650c2128c782f50265d728"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_temperature_ce_guard_lr0.0003/step_009000.pt",
+      "bytes": 566600,
+      "sha256": "49e0605212527edc91b506d1c56428bd9f3f6c43596de6e8797fe7f7234da373"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_temperature_ce_guard_lr0.0003/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "a0ddbab30092347274f1351456b1383e53e861c79fb9d5ed28ceb5b6f10dfc66"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_temperature_ce_guard_lr0.0003/summary.json",
+      "bytes": 1127,
+      "sha256": "1314bdcdace150f5528da3a49b76466bf737d5ce15fbba31d2575072c4083023"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_temperature_ce_guard_lr3e-05/config.json",
+      "bytes": 360,
+      "sha256": "a69aba16c36970bd29c266e77afd7c53ccf3b29f85dee0d873163f056c6ffc68"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_temperature_ce_guard_lr3e-05/metrics.jsonl",
+      "bytes": 60854,
+      "sha256": "548c53c4bb71ef35fff7d802dd161589ae42993b62f905a820d61f55f66b9bac"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_temperature_ce_guard_lr3e-05/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "576440d04130629caaa0020e983b72f8ea9a8eb4a52fe6132eb91f595a188063"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_temperature_ce_guard_lr3e-05/summary.json",
+      "bytes": 1122,
+      "sha256": "70e706822852f81e3fa8be74bc411362e4b5e64f43689aaa0b4f1f29e376c1da"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_temperature_ce_lr0.0003/config.json",
+      "bytes": 350,
+      "sha256": "3f327e81d0f7a61e4b8256326f0d82256759498b69598e11f58ddbdf2516523f"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_temperature_ce_lr0.0003/metrics.jsonl",
+      "bytes": 61171,
+      "sha256": "c6d76dcd9ed7913c89248242c432f313c62c097a6d92b09d13bd2241ea6feeaf"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_temperature_ce_lr0.0003/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "0ffee6ba62883d7963633055ad173a15120a20370dc2e8322e56250f512e4fdb"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_temperature_ce_lr0.0003/summary.json",
+      "bytes": 1114,
+      "sha256": "d0695600b5d7b947a9a3417425018742c9cfd01cf7018735c15aa9b2b5a11988"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_temperature_ce_lr3e-05/config.json",
+      "bytes": 348,
+      "sha256": "d76d9fb092a71bce665901bb34a57c5eb3f2d9b7a9e65baa6d183ec6128b75b1"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_temperature_ce_lr3e-05/metrics.jsonl",
+      "bytes": 60900,
+      "sha256": "33d69a11a13395b73230004c4f275ba423857d8a76b31713e5379016bef46ab4"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_temperature_ce_lr3e-05/step_010000.pt",
+      "bytes": 566600,
+      "sha256": "f56d23c39f6824070aeb3373c49aa6a4b1a5f61c537a6f2327a43ec518ef9514"
+    },
+    {
+      "path": "runs/or_semantics_fit/standard_true_temperature_ce_lr3e-05/summary.json",
+      "bytes": 1112,
+      "sha256": "b177efc6c873195c4d4a02ef9bf93787eaf6d910877d3eec3bb7266134a45e9a"
+    },
+    {
       "path": "runs/rule150/capacity.json",
       "bytes": 15965,
       "sha256": "26a4b4af3050c25cdcc75408e5dfd8a0a50ee41e75115889bca97f9fcba92149"
