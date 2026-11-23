@@ -40,6 +40,18 @@ class RestrictedNRN(nn.Module):
         return clamp01(h @ pos + (1 - h) @ neg, self.straight_through).squeeze(-1)
 
 
+class RestrictedCNF(RestrictedNRN):
+    """Signed OR clauses followed by AND heads, with identical parameter slots."""
+    def representations(self, x):
+        pos, neg = signed_parts(self.clause_weights)
+        return clamp01(x @ pos + (1 - x) @ neg, self.straight_through)
+
+    def forward(self, x):
+        h = self.representations(x)
+        pos, neg = signed_parts(self.head_weights)
+        return clamp01(1 - ((1 - h) @ pos + h @ neg), self.straight_through).squeeze(-1)
+
+
 def rule30(x, relevant):
     left, center, right = x[:, relevant].unbind(1)
     return (left.bool() ^ (center.bool() | right.bool())).float()

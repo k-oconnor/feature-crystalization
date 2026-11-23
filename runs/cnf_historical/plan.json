@@ -1,0 +1,129 @@
+{
+  "configs": [
+    {
+      "seed": 2,
+      "scale": 0.006,
+      "lr": 0.0003,
+      "wd": 0.03,
+      "steps": 50000,
+      "out": "runs\\cnf_historical\\run_00",
+      "normal_form": "cnf",
+      "checkpoint_every": 10000
+    },
+    {
+      "seed": 2,
+      "scale": 0.006,
+      "lr": 0.0003,
+      "wd": 5.0,
+      "steps": 50000,
+      "out": "runs\\cnf_historical\\run_01",
+      "normal_form": "cnf",
+      "checkpoint_every": 10000
+    },
+    {
+      "seed": 2,
+      "scale": 0.006,
+      "lr": 0.003,
+      "wd": 0.03,
+      "steps": 50000,
+      "out": "runs\\cnf_historical\\run_02",
+      "normal_form": "cnf",
+      "checkpoint_every": 10000
+    },
+    {
+      "seed": 2,
+      "scale": 0.006,
+      "lr": 0.003,
+      "wd": 5.0,
+      "steps": 50000,
+      "out": "runs\\cnf_historical\\run_03",
+      "normal_form": "cnf",
+      "checkpoint_every": 10000
+    },
+    {
+      "seed": 2,
+      "scale": 0.006,
+      "lr": 0.03,
+      "wd": 0.03,
+      "steps": 50000,
+      "out": "runs\\cnf_historical\\run_04",
+      "normal_form": "cnf",
+      "checkpoint_every": 10000
+    },
+    {
+      "seed": 2,
+      "scale": 0.006,
+      "lr": 0.03,
+      "wd": 5.0,
+      "steps": 50000,
+      "out": "runs\\cnf_historical\\run_05",
+      "normal_form": "cnf",
+      "checkpoint_every": 10000
+    },
+    {
+      "seed": 2,
+      "scale": 0.012,
+      "lr": 0.0003,
+      "wd": 0.03,
+      "steps": 50000,
+      "out": "runs\\cnf_historical\\run_06",
+      "normal_form": "cnf",
+      "checkpoint_every": 10000
+    },
+    {
+      "seed": 2,
+      "scale": 0.012,
+      "lr": 0.0003,
+      "wd": 5.0,
+      "steps": 50000,
+      "out": "runs\\cnf_historical\\run_07",
+      "normal_form": "cnf",
+      "checkpoint_every": 10000
+    },
+    {
+      "seed": 2,
+      "scale": 0.012,
+      "lr": 0.003,
+      "wd": 0.03,
+      "steps": 50000,
+      "out": "runs\\cnf_historical\\run_08",
+      "normal_form": "cnf",
+      "checkpoint_every": 10000
+    },
+    {
+      "seed": 2,
+      "scale": 0.012,
+      "lr": 0.003,
+      "wd": 5.0,
+      "steps": 50000,
+      "out": "runs\\cnf_historical\\run_09",
+      "normal_form": "cnf",
+      "checkpoint_every": 10000
+    },
+    {
+      "seed": 2,
+      "scale": 0.012,
+      "lr": 0.03,
+      "wd": 0.03,
+      "steps": 50000,
+      "out": "runs\\cnf_historical\\run_10",
+      "normal_form": "cnf",
+      "checkpoint_every": 10000
+    },
+    {
+      "seed": 2,
+      "scale": 0.012,
+      "lr": 0.03,
+      "wd": 5.0,
+      "steps": 50000,
+      "out": "runs\\cnf_historical\\run_11",
+      "normal_form": "cnf",
+      "checkpoint_every": 10000
+    }
+  ],
+  "comparison": "Change only DNF to native CNF. Preserve source seeds, initial tensors, split, logit CE, true clamp gradients, AdamW settings and parameter count. Compare archived DNF at the matched 10k budget; CNF receives an additional exploratory 40k.",
+  "selection": "Rerun all 12 original settings; no selection within the historical screen.",
+  "scope": "A 50k fitting screen, not a negative grokking test. Review fitting and stability before longer training and additional seeds.",
+  "archived_controls": "runs/logic_grokking_control/plan.json",
+  "workers": 2
+}

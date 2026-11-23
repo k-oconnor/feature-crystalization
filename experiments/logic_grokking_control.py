@@ -9,14 +9,17 @@ import time
 import torch
 from torch import nn
 from torch.nn import functional as F
-from models.restricted_nrn import RestrictedNRN
+from models.restricted_nrn import RestrictedNRN, RestrictedCNF
 
 
 class LogicClassifier(nn.Module):
-    def __init__(self, scale):
+    def __init__(self, scale, normal_form='dnf'):
         super().__init__()
         self.embedding = nn.Embedding(53, 128)
-        self.logic = RestrictedNRN(inputs=256, clauses=128, outputs=53,
+        if normal_form not in ('dnf', 'cnf'):
+            raise ValueError(normal_form)
+        gate_class = RestrictedCNF if normal_form == 'cnf' else RestrictedNRN
+        self.logic = gate_class(inputs=256, clauses=128, outputs=53,
                                    clause_scale=scale, head_mass=2., straight_through=False)
 
     def features(self, x):
@@ -31,7 +34,8 @@ def run(cfg):
     torch.manual_seed(cfg['seed'])
     # Match upstream's RNG consumption before constructing the embedding.
     torch.randperm(53 * 53)
-    model = LogicClassifier(cfg['scale'])
+    form = cfg.get('normal_form', 'dnf')
+    model = LogicClassifier(cfg['scale'], form)
     split = torch.load('runs/mlp_grokking_control/grokking/split.pt', weights_only=True)
     opt = torch.optim.AdamW(model.parameters(), lr=cfg['lr'], weight_decay=cfg['wd'])
     out = Path(cfg['out'])
@@ -39,7 +43,9 @@ def run(cfg):
     if (out / 'config.json').exists():
         raise FileExistsError(out)
     cfg = dict(cfg, parameters=sum(p.numel() for p in model.parameters()), torch=torch.__version__,
-               architecture='shared sigmoid embedding(53,128), AND(256,128), OR(128,53)',
+               normal_form=form,
+               architecture=('shared sigmoid embedding(53,128), OR(256,128), AND(128,53)' if form == 'cnf'
+                             else 'shared sigmoid embedding(53,128), AND(256,128), OR(128,53)'),
                loss='cross entropy on logit(truth, eps=1e-6)', gradient='true clamp',
                data='exact saved MLP split', batch='full', head_mass=2.)
     (out / 'config.json').write_text(json.dumps(cfg, indent=2))
@@ -75,7 +81,7 @@ def run(cfg):
                     row['hidden_saturation'] = ((h==0)|(h==1)).float().mean().item()
                     row['weight_norm'] = sum(p.square().sum().item() for p in model.parameters())**.5
                 log.write(json.dumps(row)+'\n')
-            if step % 1000 == 0 or step == cfg['steps']:
+            if step % cfg.get('checkpoint_every', 1000) == 0 or step == cfg['steps']:
                 save(step, f'step_{step:06d}.pt')
         result = dict(config=cfg, first_perfect=first, final=row)
         (out/'summary.json').write_text(json.dumps(result, indent=2))
