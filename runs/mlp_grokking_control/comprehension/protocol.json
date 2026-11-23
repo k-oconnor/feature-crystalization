@@ -1,0 +1,25 @@
+{
+  "source": "https://github.com/okitouni/simple-grokking",
+  "revision": "8ff526cb39d1c9d21ecf2892550c9759916104d3",
+  "source_sha256": "3b5be6def0be9a1c7c9bb661dabc2ae661ec0660ee8b0285026064350d5af1b6",
+  "seed": 2,
+  "modulus": 53,
+  "train_count": 1685,
+  "heldout_count": 1124,
+  "parameters": 46517,
+  "steps": 10000,
+  "optimizer": "AdamW",
+  "lr": 0.03,
+  "weight_decay": 5,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "eps": 1e-08,
+  "torch": "2.14.1+cpu",
+  "threads": 2,
+  "device": "cpu",
+  "loss": "cross_entropy",
+  "batch": "full",
+  "changes": "Instrumentation only; metrics evaluated consistently after updates. No upstream dependency versions specified."
+}

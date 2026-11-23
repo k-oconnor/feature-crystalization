@@ -347,6 +347,111 @@
       "sha256": "cc38bc0dbc5586c0f009a87241f8f17678b1e889bf051e631b1b9bdebd8faa7b"
     },
     {
+      "path": "runs/mlp_grokking_control/comprehension/final.pt",
+      "bytes": 570030,
+      "sha256": "8a4bf74c5815d50d1a9945456456685f508746ef1c14c74aa41d11ed714b2c20"
+    },
+    {
+      "path": "runs/mlp_grokking_control/comprehension/first_heldout_1.0.pt",
+      "bytes": 571186,
+      "sha256": "fea984016cc3fa93c5bb44e07fb03bb8fd08ff5f90c584ac36b3e6606d122454"
+    },
+    {
+      "path": "runs/mlp_grokking_control/comprehension/first_train_1.0.pt",
+      "bytes": 571132,
+      "sha256": "69aeb858a2855136ad17669e60695d5e18433a3a09c5df5eb4368b4e3c8b903f"
+    },
+    {
+      "path": "runs/mlp_grokking_control/comprehension/metrics.jsonl",
+      "bytes": 239936,
+      "sha256": "033225e49755831d0bd08cbacc5c6474c12aad889ad4de8a2a073c0ab6c85271"
+    },
+    {
+      "path": "runs/mlp_grokking_control/comprehension/protocol.json",
+      "bytes": 670,
+      "sha256": "651589333b0d5ea62e28ec2df84ea6a80e26124bfe2ec925741eb3400d3b7f42"
+    },
+    {
+      "path": "runs/mlp_grokking_control/comprehension/split.pt",
+      "bytes": 69333,
+      "sha256": "20d9aff0825796fb82be815113a03abe1acb28c1d7db4632c19cf779989791b6"
+    },
+    {
+      "path": "runs/mlp_grokking_control/comprehension/step_000000.pt",
+      "bytes": 195205,
+      "sha256": "1286c6636337dae12ec9edeac4351fd850cc0f5bb828a6f930d85656521e84d7"
+    },
+    {
+      "path": "runs/mlp_grokking_control/comprehension/step_000100.pt",
+      "bytes": 571024,
+      "sha256": "ae30f4391c1f591812248c375954bf11432807875cdc528e0916f1f0841e176b"
+    },
+    {
+      "path": "runs/mlp_grokking_control/comprehension/summary.json",
+      "bytes": 413,
+      "sha256": "4fd30a803aedddf7713a8b82ddf9419da608cd2a1423c58970f187a5ff5845e0"
+    },
+    {
+      "path": "runs/mlp_grokking_control/curves.pdf",
+      "bytes": 28163,
+      "sha256": "2b9dbe836bd1c53cb2e08806fc1bc9ed3041e30bd807a1130d3e6d8aa428ae17"
+    },
+    {
+      "path": "runs/mlp_grokking_control/curves.png",
+      "bytes": 155662,
+      "sha256": "7d2835e89bce3b30b03c664a79bddc41ba52eecbc871e72c2ed102de555ad9c6"
+    },
+    {
+      "path": "runs/mlp_grokking_control/grokking/final.pt",
+      "bytes": 570030,
+      "sha256": "fac7e4bbaf940c5bee08125b2168e28016ef491a1a827436a4b9d1a0e2d31cfa"
+    },
+    {
+      "path": "runs/mlp_grokking_control/grokking/first_heldout_1.0.pt",
+      "bytes": 571186,
+      "sha256": "f7f0e5f1adc36ea7cdf52254d5ff7268b0323c2fe7a03a49db6dbb81d58722ee"
+    },
+    {
+      "path": "runs/mlp_grokking_control/grokking/first_train_1.0.pt",
+      "bytes": 571132,
+      "sha256": "39cdb1ab9d499ab6f09545dbd9840a7b93f5af3bc1e89a2d0608fd7e1606b3c1"
+    },
+    {
+      "path": "runs/mlp_grokking_control/grokking/metrics.jsonl",
+      "bytes": 252209,
+      "sha256": "7756943438c5aa2752772a74d23b6e3da1404186b6aa91be406a8b4c8219bcb4"
+    },
+    {
+      "path": "runs/mlp_grokking_control/grokking/protocol.json",
+      "bytes": 673,
+      "sha256": "cbbd7cfb5ad304e302e899c8b4827e653d1c4ae2e2c81e52167311813188f8ed"
+    },
+    {
+      "path": "runs/mlp_grokking_control/grokking/split.pt",
+      "bytes": 69333,
+      "sha256": "20d9aff0825796fb82be815113a03abe1acb28c1d7db4632c19cf779989791b6"
+    },
+    {
+      "path": "runs/mlp_grokking_control/grokking/step_000000.pt",
+      "bytes": 195205,
+      "sha256": "6de0ebe40e08ee19dae51d84129d01a2a363d56a2be0043f6abb60991129b887"
+    },
+    {
+      "path": "runs/mlp_grokking_control/grokking/step_000100.pt",
+      "bytes": 571024,
+      "sha256": "d15315737e3187373ea63af05f0f4f10ddd9bb34c8349520540eb032539546a5"
+    },
+    {
+      "path": "runs/mlp_grokking_control/grokking/summary.json",
+      "bytes": 420,
+      "sha256": "05029c0b4bc327b57cb3ec8c3e885827a79d94104a05d8f3935eaf114f1d9592"
+    },
+    {
+      "path": "runs/mlp_grokking_control/verification.json",
+      "bytes": 246,
+      "sha256": "a2468a1822b982a26a24331b4a7fe9f4bf94b351756600fe61393e4650c793de"
+    },
+    {
       "path": "runs/rule150/capacity.json",
       "bytes": 15965,
       "sha256": "26a4b4af3050c25cdcc75408e5dfd8a0a50ee41e75115889bca97f9fcba92149"

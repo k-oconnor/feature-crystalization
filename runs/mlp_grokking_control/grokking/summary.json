@@ -1,0 +1,19 @@
+{
+  "first_observed": {
+    "train_0.99": 20,
+    "train_1.0": 20,
+    "heldout_0.99": 4810,
+    "heldout_1.0": 5620
+  },
+  "final": {
+    "step": 10000,
+    "elapsed": 26.733737468719482,
+    "train_loss": 9.918774139805464e-07,
+    "train_errors": 0,
+    "train_accuracy": 1.0,
+    "heldout_loss": 1.2491918823798187e-05,
+    "heldout_errors": 0,
+    "heldout_accuracy": 1.0,
+    "weight_norm": 69.90614764988723
+  }
+}

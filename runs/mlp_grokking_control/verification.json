@@ -1,0 +1,12 @@
+{
+  "upstream_replay_100_updates": "All model tensors bitwise equal to instrumented checkpoint",
+  "evaluation_interval": 10,
+  "grokking": {
+    "train": 20,
+    "heldout": 5620
+  },
+  "comprehension": {
+    "train": 50,
+    "heldout": 270
+  }
+}

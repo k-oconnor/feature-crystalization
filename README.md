@@ -460,6 +460,27 @@ Use `random`, `wsp`, or `shuffled` for the other conditions. Validation requires
 
 ## Other experiments and repository scope
 
+### Published MLP grokking positive control
+
+The absence of delayed generalization in our CA runs does not establish that logic networks cannot grok. Before interpreting that absence, we are reproducing [Ouail Kitouni's minimal MLP example](https://github.com/okitouni/simple-grokking), which accompanies his discussion of [*Towards Understanding Grokking*](https://arxiv.org/abs/2205.10343). This is a reproduction of the author's standalone example, not a claim to reproduce every experiment in that paper.
+
+The task is 53-class prediction of `(a+b) mod 53`: 1,685 training pairs and all 1,124 remaining pairs held out. A shared learned 128-dimensional embedding feeds a `256 -> 128 -> 53` ReLU MLP. We import the unmodified source at revision `8ff526cb39d1c9d21ecf2892550c9759916104d3`, preserving seed 2, the data shuffle before initialization, default initialization, full-batch cross-entropy, and AdamW at learning rate 0.03 for 10,000 updates. The author's two settings differ only in weight decay: 0.03 for delayed generalization and 5 for rapid generalization. Upstream does not pin dependency versions; our protocol records the installed PyTorch version.
+
+The [instrumented runner](experiments/mlp_grokking_control.py) saves the split, optimizer state and weights every 100 updates, with training and held-out metrics every 10. Both metrics are measured after the same update (the original logger mixes pre-update training and post-update validation). An independent execution of the original training loop reproduced every model tensor bitwise at update 100.
+
+**Positive control reproduced.** The 46,517-parameter MLP with weight decay 0.03 first reaches perfect training accuracy at update 20, while held-out accuracy remains 0.09% through update 500. Held-out accuracy reaches 99% at update 4,810 and 100% at 5,620. With weight decay 5, the corresponding first perfect training and held-out observations are updates 50 and 270. Both runs finish at 10,000 updates with zero errors on both sets. These are observations at 10-update resolution for the author's seed 2, not a multi-seed robustness claim. We now have a delayed-generalization positive control against which to design a logic comparison; these results do not yet establish whether logic groks on this task.
+
+![MLP modular-addition positive control: accuracy and cross-entropy for both weight decay settings](runs/mlp_grokking_control/curves.png)
+
+```bash
+git clone https://github.com/okitouni/simple-grokking ext/simple-grokking
+git -C ext/simple-grokking checkout 8ff526cb39d1c9d21ecf2892550c9759916104d3
+python -m pip install tqdm
+python -m experiments.mlp_grokking_control --mode grokking
+python -m experiments.mlp_grokking_control --mode comprehension
+python -m analysis.plot_mlp_grokking_control
+```
+
 **Attempt to induce a generalization gap.** We screened 64 runs across both architectures, two moderate widths, eight initialization seeds, and 16 or 32 training sequences. Every training subset contained all eight local neighborhoods. No run met the declared sustained-gap criterion: perfect training with at least 1% held-out or long-sequence error for five consecutive checks spanning 1,000 updates. At the 250-update evaluation resolution, 61 runs first showed perfect train and monitoring predictions at update 250; the other three did so at 500. One run had a short observed lag from 250 to 500. All final models passed a new 64-by-1,000 sequence validation set without errors. These results cover one nested dataset split and selected initialization schemes, not all possible settings. Consequently, no run qualified for the conditional 200k-update extension. See [protocol and findings](runs/rule30_gap/findings.txt), [all trial results](runs/rule30_gap/results.json), and [learning curves](runs/rule30_gap/gap_screen.png).
 
 - **MLP baseline:** the same shared recurrence with ReLU/sigmoid blocks. A learned 16-parameter Rule30 model is symbolically certified alongside the logic model.
