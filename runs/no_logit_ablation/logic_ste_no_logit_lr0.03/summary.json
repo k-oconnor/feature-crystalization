@@ -1,0 +1,40 @@
+{
+  "config": {
+    "variant": "logic_ste_no_logit",
+    "lr": 0.03,
+    "seed": 2,
+    "steps": 10000,
+    "out": "runs\\no_logit_ablation\\logic_ste_no_logit_lr0.03",
+    "parameters": 46336,
+    "weight_decay": 0.03,
+    "torch": "2.14.1+cpu",
+    "batch": "full",
+    "split": "saved MLP seed-2 split",
+    "metric_interval": 100,
+    "checkpoint_interval": 1000
+  },
+  "first_perfect": {},
+  "best": {
+    "train": 0.024332344213649826,
+    "heldout": 0.02135231316725983
+  },
+  "final": {
+    "step": 10000,
+    "elapsed": 46.78809952735901,
+    "train_loss": 3.9566423892974854,
+    "train_accuracy": 0.022551928783382746,
+    "train_errors": 1647,
+    "hidden_inactive": 0.9796318411827087,
+    "hidden_switching": 0.90625,
+    "output_outside_unit": 0.42018923163414,
+    "prediction_classes": 3,
+    "heldout_loss": 4.00024938583374,
+    "heldout_accuracy": 0.01245551601423489,
+    "heldout_errors": 1110,
+    "grad_norms": {
+      "w": 157.85952758789062,
+      "v": 0.06485407799482346,
+      "embedding.weight": 3.446660041809082
+    }
+  }
+}

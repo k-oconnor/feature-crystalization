@@ -1,0 +1,14 @@
+{
+  "variant": "logic_ste",
+  "lr": 0.03,
+  "seed": 2,
+  "steps": 10000,
+  "out": "runs\\gate_constraint_ablation\\logic_ste_lr0.03",
+  "parameters": 46336,
+  "weight_decay": 0.03,
+  "torch": "2.14.1+cpu",
+  "batch": "full",
+  "split": "saved MLP seed-2 split",
+  "metric_interval": 100,
+  "checkpoint_interval": 1000
+}

@@ -13,6 +13,11 @@ VARIANTS = ['logic', 'logic_ste', 'raw_head', 'free_head_bias',
             'free_both_biases', 'centered_bias', 'mlp', 'bounded_mlp']
 
 
+def transparent_clamp(x):
+    # Exact clamped forward values; identity surrogate derivative.
+    return x.clamp(0, 1).detach() + (x - x.detach())
+
+
 class Ablation(nn.Module):
     def __init__(self, variant, seed=2):
         super().__init__()
@@ -46,10 +51,18 @@ class Ablation(nn.Module):
             bo = self.bo if hasattr(self,'bo') else (-self.v).clamp(min=0).sum(0)
             z = x @ self.w + bh
             h = z.relu()
+            if self.variant == 'logic_no_logit':
+                h = z.clamp(0, 1)
+            elif self.variant == 'logic_ste_no_logit':
+                h = transparent_clamp(z)
             if self.variant == 'logic_ste':
                 h = z + (z.clamp(0,1)-z).detach()
             q = h @ self.v + bo
-        if self.variant in ['logic','logic_ste']:
+        if self.variant == 'logic_no_logit':
+            logits = q.clamp(0, 1)
+        elif self.variant == 'logic_ste_no_logit':
+            logits = transparent_clamp(q)
+        elif self.variant in ['logic','logic_ste']:
             if self.variant == 'logic_ste':
                 # Pass gradients through BOTH gate clipping and logit's epsilon guard.
                 safe = q + (q.clamp(1e-6,1-1e-6)-q).detach()

@@ -1,0 +1,52 @@
+{
+  "configs": [
+    {
+      "variant": "logic_no_logit",
+      "lr": 0.0003,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\no_logit_ablation\\logic_no_logit_lr0.0003"
+    },
+    {
+      "variant": "logic_no_logit",
+      "lr": 0.003,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\no_logit_ablation\\logic_no_logit_lr0.003"
+    },
+    {
+      "variant": "logic_no_logit",
+      "lr": 0.03,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\no_logit_ablation\\logic_no_logit_lr0.03"
+    },
+    {
+      "variant": "logic_ste_no_logit",
+      "lr": 0.0003,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\no_logit_ablation\\logic_ste_no_logit_lr0.0003"
+    },
+    {
+      "variant": "logic_ste_no_logit",
+      "lr": 0.003,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\no_logit_ablation\\logic_ste_no_logit_lr0.003"
+    },
+    {
+      "variant": "logic_ste_no_logit",
+      "lr": 0.03,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\no_logit_ablation\\logic_ste_no_logit_lr0.03"
+    }
+  ],
+  "question": "Does removing logit while retaining AND/OR forward semantics restore fitting?",
+  "fixed": "Original saved split, embedding and gate initialization, tied biases, full-batch AdamW weight decay 0.03.",
+  "loss": "Cross entropy applied directly to [0,1] truth scores, no logit, temperature or output rescaling.",
+  "gradient": "True clamp versus identity straight-through derivative at both gates.",
+  "controls": "runs/gate_constraint_ablation: logic, logic_ste, raw_head at each matched learning rate.",
+  "interpretation": "Bounded scores have a nonzero CE floor; assess classification errors as well as loss. A 10k single-seed screen is not an impossibility test."
+}

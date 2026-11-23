@@ -490,7 +490,7 @@ python -m experiments.logic_grokking_control
 python -m analysis.plot_logic_grokking_control
 ```
 
-**Constraint ablations (running).** The initial 12-condition logic screen completed without learning the task: best recorded training accuracy was 3.74%, and best held-out accuracy was 2.31% (chance 1/53). All six low-weight-decay runs finished with all output truth values saturated. This is a failure to fit, not evidence against grokking or a proof of insufficient capacity.
+**Constraint ablations (first screen complete).** The initial 12-condition logic screen completed without learning the task: best recorded training accuracy was 3.74%, and best held-out accuracy was 2.31% (chance 1/53). All six low-weight-decay runs finished with all output truth values saturated. This is a failure to fit, not evidence against grokking or a proof of insufficient capacity.
 
 For bounded inputs, a signed AND gate can be rewritten exactly as `ReLU(xW + b)`, with `b = 1 - sum(positive W)`: its preactivation cannot exceed one, so its upper clamp is redundant. A signed OR head has preactivation `hV + sum(negative magnitudes of V)`, followed by an upper clamp. Thus ordinary ReLU and our logic share a hidden activation function; substantive restrictions include weight-dependent biases, bounded embeddings, and the output clamp/conversion. Forward identities do not prescribe a derivative at nondifferentiable boundaries.
 
@@ -508,6 +508,16 @@ The logic-derived variants share embedding and gate weights; MLP controls retain
 python -m tests.test_gate_constraint_ablation
 python -m experiments.gate_constraint_ablation
 python -m analysis.plot_gate_constraint_ablation
+```
+
+At learning rate 0.003, removing the output clamp and logit conversion together restored perfect training fit and reached 36.7% held-out accuracy. Freeing the output bias raised held-out accuracy to 56.0%; additionally freeing hidden biases yielded only 0.36%. These are single-seed 10,000-update results. The raw-head variants are not bounded OR outputs, so the follow-up below isolates the logit conversion while retaining logical forward semantics.
+
+**Output-logit isolation (first screen complete).** The [follow-up](experiments/no_logit_ablation.py) retains both logical AND/OR clamps, tied biases, the original initialization and split, and AdamW weight decay 0.03. It removes only the output logit transformation, feeding bounded truth scores directly to cross-entropy. True clamp derivatives and identity straight-through derivatives at both gates are compared at learning rates 0.0003/0.003/0.03 for 10,000 updates. There is no added temperature or output rescaling. The earlier `logic` and `logic_ste` runs provide matched logit controls. Bounded scores cannot drive 53-class cross-entropy to zero (minimum `log(e + 52) - 1`), even with perfect classification; classification error and gate diagnostics are therefore central. [Tests](tests/test_no_logit_ablation.py) check unchanged forward truth values, identical paired initialization, and the intended saturated-gradient contrast. All six runs completed. Without logit, true-gradient runs reached at most 32.76% training accuracy; the best final training accuracy was 28.31%, with 0.53% held-out accuracy at learning rate 0.003. Straight-through runs reached at most 2.43% training accuracy across recorded checkpoints. At learning rate 0.003, the true-gradient model had tied top scores on 89.6% of training examples; reading its pre-clamp scores did not recover fitting (15.2% training accuracy). Removing logit alone was therefore insufficient under these settings. This single-seed screen retains logical forward semantics throughout and does not rule out other initialization or optimization regimes. See [curves](runs/no_logit_ablation/curves.png) and [ranking diagnostics](runs/no_logit_ablation/ranking_diagnostic.json).
+
+```bash
+python -m tests.test_no_logit_ablation
+python -m experiments.no_logit_ablation
+python -m analysis.plot_no_logit_ablation
 ```
 
 **Attempt to induce a generalization gap.** We screened 64 runs across both architectures, two moderate widths, eight initialization seeds, and 16 or 32 training sequences. Every training subset contained all eight local neighborhoods. No run met the declared sustained-gap criterion: perfect training with at least 1% held-out or long-sequence error for five consecutive checks spanning 1,000 updates. At the 250-update evaluation resolution, 61 runs first showed perfect train and monitoring predictions at update 250; the other three did so at 500. One run had a short observed lag from 250 to 500. All final models passed a new 64-by-1,000 sequence validation set without errors. These results cover one nested dataset split and selected initialization schemes, not all possible settings. Consequently, no run qualified for the conditional 200k-update extension. See [protocol and findings](runs/rule30_gap/findings.txt), [all trial results](runs/rule30_gap/results.json), and [learning curves](runs/rule30_gap/gap_screen.png).

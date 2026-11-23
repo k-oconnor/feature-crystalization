@@ -1,0 +1,40 @@
+{
+  "config": {
+    "variant": "logic_ste",
+    "lr": 0.03,
+    "seed": 2,
+    "steps": 10000,
+    "out": "runs\\gate_constraint_ablation\\logic_ste_lr0.03",
+    "parameters": 46336,
+    "weight_decay": 0.03,
+    "torch": "2.14.1+cpu",
+    "batch": "full",
+    "split": "saved MLP seed-2 split",
+    "metric_interval": 100,
+    "checkpoint_interval": 1000
+  },
+  "first_perfect": {},
+  "best": {
+    "train": 0.02492581602373889,
+    "heldout": 0.024021352313167266
+  },
+  "final": {
+    "step": 10000,
+    "elapsed": 61.64851641654968,
+    "train_loss": 3.969247579574585,
+    "train_accuracy": 0.022551928783382746,
+    "train_errors": 1647,
+    "hidden_inactive": 0.9921875,
+    "hidden_switching": 0.0,
+    "output_outside_unit": 0.0,
+    "prediction_classes": 1,
+    "heldout_loss": 3.9936957359313965,
+    "heldout_accuracy": 0.013345195729537407,
+    "heldout_errors": 1109,
+    "grad_norms": {
+      "w": 1.571378469467163,
+      "v": 0.3468295633792877,
+      "embedding.weight": 0.08598686009645462
+    }
+  }
+}
