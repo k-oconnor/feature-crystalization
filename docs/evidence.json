@@ -12,6 +12,11 @@
       "sha256": "c5e5e9864ab741391cee4642d37f7cf50870a0256f52e149f552906b03e30d72"
     },
     {
+      "path": "runs/gate_constraint_ablation/plan.json",
+      "bytes": 4891,
+      "sha256": "401e4c7ca4a0cca9391ed9971c27573507e1ba24d3427bbe506d1f724231d905"
+    },
+    {
       "path": "runs/learn_all_rules/curve_summary.json",
       "bytes": 1962,
       "sha256": "1a6185b1adc7580dbc3c434351b94009ea78e6bcf462dbdc8b82a77778fceba2"
@@ -215,6 +220,191 @@
       "path": "runs/learn_all_rules/mlp_w8/summary.json",
       "bytes": 44179,
       "sha256": "b3f29b66125a0dbc37f19ebef3665a11ea3c7fb31f7b2ca1c2fb288dd85349a4"
+    },
+    {
+      "path": "runs/logic_grokking_control/plan.json",
+      "bytes": 2358,
+      "sha256": "c95afd2b18c8237b4bae3e1ea01e58c39618106d8a433710bc21e8d13bf7749a"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_00/config.json",
+      "bytes": 413,
+      "sha256": "1c1392f726c1cafb411230d89574b4232bc693f701254164f835669e253a77b2"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_00/metrics.jsonl",
+      "bytes": 37501,
+      "sha256": "f38a41434786c357efe09c60cefa724405532bbf652b5875527ab67759e76ba9"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_00/summary.json",
+      "bytes": 916,
+      "sha256": "e2b1997f73fc1d15a7e68b49bb45a06f67a5645f919d073b871e22d3314f1282"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_01/config.json",
+      "bytes": 412,
+      "sha256": "60b248cae5b0d566c47fb2f626dae25e69564154d582c0cae7c05edb76db9052"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_01/metrics.jsonl",
+      "bytes": 39997,
+      "sha256": "058a61ca810b0778550ede39aef993de9cea75cd5cf8c07f9e01d00784353e31"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_01/summary.json",
+      "bytes": 946,
+      "sha256": "080d97d02148093378f2a4a2b0425e3c98b6b4abb6345ec988a24c0dd0376877"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_02/config.json",
+      "bytes": 412,
+      "sha256": "4e6e85dc45d3b6736251df5b49b9d1c44000aafbd571fe87039df1ac7ba417ed"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_02/metrics.jsonl",
+      "bytes": 37111,
+      "sha256": "2a5a3153d5cbdd8ec4720aafce744309f101cb7f738dfa7e79a7e43d213e2a3b"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_02/summary.json",
+      "bytes": 901,
+      "sha256": "2019a32145754ca292d61e2f8bfda66740bd1feeb49b96332946df41756fc264"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_03/config.json",
+      "bytes": 411,
+      "sha256": "d265b8e0e67d3c1796e7f9d9d2a527947111d17ec0f895b119384d640d3ebb98"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_03/metrics.jsonl",
+      "bytes": 37281,
+      "sha256": "973237071886c08053c5c447d036ad3ad1d29ecc877322fee9ec256051be87af"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_03/summary.json",
+      "bytes": 914,
+      "sha256": "85b6def468b97ad760426f9028ebc75ab97bcd561dcfbc65fb7a78d006216442"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_04/config.json",
+      "bytes": 411,
+      "sha256": "a3cc236f5eb9cc42de0d47f48c598ce90e70803b799aa65425dcf5d9f18fc0f8"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_04/metrics.jsonl",
+      "bytes": 35803,
+      "sha256": "5ba7dc929143240b092acb0cc4c45192de2d075262e959c5661810d1cf710158"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_04/summary.json",
+      "bytes": 898,
+      "sha256": "567ce82a97c5c578ccf3d77d64b9429400cde2d7ffa9e6f4196e551979b9094d"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_05/config.json",
+      "bytes": 410,
+      "sha256": "5381a0c2dd9d6ba68940735932be9b05795b25d99769d9dd957fae017e500096"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_05/metrics.jsonl",
+      "bytes": 39531,
+      "sha256": "1a60b3af6432692f54ad921a86640c2b6ed7ea6ae63b6714e708370a6bc96539"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_05/summary.json",
+      "bytes": 933,
+      "sha256": "f55ab2cc7d864ae02b59e096fc68681fccbd201c0855ac3bfc8734175d087fbd"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_06/config.json",
+      "bytes": 413,
+      "sha256": "82fb3eceed29cfcf577a290a7729156abea0548f23047bb5db919b0d4c776e60"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_06/metrics.jsonl",
+      "bytes": 37995,
+      "sha256": "1a7ecdc98ea540ec97b1be82cde202a95316de1775490125079b87588cee483b"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_06/summary.json",
+      "bytes": 916,
+      "sha256": "a87d597eaba317aef75cea242ffa01e2226ee7bcd2e2788ac40a13e4fcc52320"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_07/config.json",
+      "bytes": 412,
+      "sha256": "936cdd07d89b3a6ed96ad820951c92242ec5a45d7a99e31570288fe76cd65346"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_07/metrics.jsonl",
+      "bytes": 39952,
+      "sha256": "e30a9ef7fef8da8b60e716051c2d3312b2bc9c6cc5fd4e3e45b22c8396f09c82"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_07/summary.json",
+      "bytes": 943,
+      "sha256": "2edd5b8fa4008c07cb10dd0a80e6591f31b490d41476f33871eae92a5d86c1f5"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_08/config.json",
+      "bytes": 412,
+      "sha256": "4fb958e662025f23cffa48bdc7cc57dac0066da651686814375f613010287f52"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_08/metrics.jsonl",
+      "bytes": 37368,
+      "sha256": "5dab070910c95f15774a91c1de78a206faee3eb653cfd0af50833e30dcc25a44"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_08/summary.json",
+      "bytes": 900,
+      "sha256": "e2791d8bc9fc82573ac24271a56efbcc938535ceb1688468612efcc361f43650"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_09/config.json",
+      "bytes": 411,
+      "sha256": "611ec1f54953d82fe7089f19483ae270fee360cfa076a008a19ae267ecd438c0"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_09/metrics.jsonl",
+      "bytes": 37247,
+      "sha256": "ecf90cae848cce931175421f520648b1f59524916003d169325be2ec5d80050a"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_09/summary.json",
+      "bytes": 913,
+      "sha256": "82d1d92661982057899bb5fda696164b0cbd317b461e797a9e76b59ef3fefb6d"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_10/config.json",
+      "bytes": 411,
+      "sha256": "217b6433339811c8dadcb7281e94c2b59aa5fac334e17aa29bfd6ebe28222131"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_10/metrics.jsonl",
+      "bytes": 35807,
+      "sha256": "a7041d172a4bab0994f22f2a299d08d7b2cb8aff6e71d252598aed4ccdf8fc5c"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_10/summary.json",
+      "bytes": 899,
+      "sha256": "022d3791c5d362a6a08e23514767c74c86a1081f711292b0eeecff21d796ef13"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_11/config.json",
+      "bytes": 410,
+      "sha256": "f285bd3851cd84e9ecf2133a2111cc0c8cf5991c4f2f85edc14492fc88ded537"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_11/metrics.jsonl",
+      "bytes": 39571,
+      "sha256": "85627ba00954f6f0d7724f2f569bfa67754a744ad5de9924466ff324a411a557"
+    },
+    {
+      "path": "runs/logic_grokking_control/run_11/summary.json",
+      "bytes": 943,
+      "sha256": "fe29b1e865f6f496c986de03f405e6779bd1e6f5a851ce62b738c02e45759b5d"
     },
     {
       "path": "runs/minimal_sequence/capacity.json",

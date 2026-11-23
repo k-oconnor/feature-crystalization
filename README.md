@@ -490,6 +490,26 @@ python -m experiments.logic_grokking_control
 python -m analysis.plot_logic_grokking_control
 ```
 
+**Constraint ablations (running).** The initial 12-condition logic screen completed without learning the task: best recorded training accuracy was 3.74%, and best held-out accuracy was 2.31% (chance 1/53). All six low-weight-decay runs finished with all output truth values saturated. This is a failure to fit, not evidence against grokking or a proof of insufficient capacity.
+
+For bounded inputs, a signed AND gate can be rewritten exactly as `ReLU(xW + b)`, with `b = 1 - sum(positive W)`: its preactivation cannot exceed one, so its upper clamp is redundant. A signed OR head has preactivation `hV + sum(negative magnitudes of V)`, followed by an upper clamp. Thus ordinary ReLU and our logic share a hidden activation function; substantive restrictions include weight-dependent biases, bounded embeddings, and the output clamp/conversion. Forward identities do not prescribe a derivative at nondifferentiable boundaries.
+
+The [paired ablation runner](experiments/gate_constraint_ablation.py) tests eight variants at learning rates 0.0003, 0.003, and 0.03, with weight decay 0.03, seed 2, the original split, and 10,000 updates:
+
+- Original constrained logic and a forward-identical straight-through variant. The latter passes gradients through both the gate clamp and the epsilon guard before logit; it is explicitly a surrogate-gradient experiment.
+- Constrained hidden ReLU with raw affine head scores, removing the output clamp and logit conversion together.
+- Free output bias, followed by free hidden bias. Each starts from the exact same function as its preceding raw-head variant; biases then become independent parameters.
+- The same free-bias network with hidden biases centered on mean training preactivations. This changes initialization only and uses no labels.
+- The original MLP and the same MLP with sigmoid-bounded embeddings. These share every initial parameter and isolate input bounding.
+
+The logic-derived variants share embedding and gate weights; MLP controls retain the upstream MLP initialization. Parameter counts are recorded, including added biases. Diagnostics include the fraction of hidden units that switch across training inputs, inactive activations, output saturation, prediction diversity, and parameter-gradient norms. The [identity checks](tests/test_gate_constraint_ablation.py) verify original logic equivalence on all 2,809 operand pairs, equal initial functions for the bias-release contrasts, and exact upstream MLP initialization. Comparisons measure optimization under the specified settings. Expressivity exclusions require separate proofs or constructive capacity tests; informative contrasts will need additional seeds.
+
+```bash
+python -m tests.test_gate_constraint_ablation
+python -m experiments.gate_constraint_ablation
+python -m analysis.plot_gate_constraint_ablation
+```
+
 **Attempt to induce a generalization gap.** We screened 64 runs across both architectures, two moderate widths, eight initialization seeds, and 16 or 32 training sequences. Every training subset contained all eight local neighborhoods. No run met the declared sustained-gap criterion: perfect training with at least 1% held-out or long-sequence error for five consecutive checks spanning 1,000 updates. At the 250-update evaluation resolution, 61 runs first showed perfect train and monitoring predictions at update 250; the other three did so at 500. One run had a short observed lag from 250 to 500. All final models passed a new 64-by-1,000 sequence validation set without errors. These results cover one nested dataset split and selected initialization schemes, not all possible settings. Consequently, no run qualified for the conditional 200k-update extension. See [protocol and findings](runs/rule30_gap/findings.txt), [all trial results](runs/rule30_gap/results.json), and [learning curves](runs/rule30_gap/gap_screen.png).
 
 - **MLP baseline:** the same shared recurrence with ReLU/sigmoid blocks. A learned 16-parameter Rule30 model is symbolically certified alongside the logic model.

@@ -1,0 +1,182 @@
+{
+  "configs": [
+    {
+      "variant": "logic",
+      "lr": 0.0003,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\logic_lr0.0003"
+    },
+    {
+      "variant": "logic",
+      "lr": 0.003,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\logic_lr0.003"
+    },
+    {
+      "variant": "logic",
+      "lr": 0.03,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\logic_lr0.03"
+    },
+    {
+      "variant": "logic_ste",
+      "lr": 0.0003,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\logic_ste_lr0.0003"
+    },
+    {
+      "variant": "logic_ste",
+      "lr": 0.003,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\logic_ste_lr0.003"
+    },
+    {
+      "variant": "logic_ste",
+      "lr": 0.03,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\logic_ste_lr0.03"
+    },
+    {
+      "variant": "raw_head",
+      "lr": 0.0003,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\raw_head_lr0.0003"
+    },
+    {
+      "variant": "raw_head",
+      "lr": 0.003,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\raw_head_lr0.003"
+    },
+    {
+      "variant": "raw_head",
+      "lr": 0.03,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\raw_head_lr0.03"
+    },
+    {
+      "variant": "free_head_bias",
+      "lr": 0.0003,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\free_head_bias_lr0.0003"
+    },
+    {
+      "variant": "free_head_bias",
+      "lr": 0.003,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\free_head_bias_lr0.003"
+    },
+    {
+      "variant": "free_head_bias",
+      "lr": 0.03,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\free_head_bias_lr0.03"
+    },
+    {
+      "variant": "free_both_biases",
+      "lr": 0.0003,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\free_both_biases_lr0.0003"
+    },
+    {
+      "variant": "free_both_biases",
+      "lr": 0.003,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\free_both_biases_lr0.003"
+    },
+    {
+      "variant": "free_both_biases",
+      "lr": 0.03,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\free_both_biases_lr0.03"
+    },
+    {
+      "variant": "centered_bias",
+      "lr": 0.0003,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\centered_bias_lr0.0003"
+    },
+    {
+      "variant": "centered_bias",
+      "lr": 0.003,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\centered_bias_lr0.003"
+    },
+    {
+      "variant": "centered_bias",
+      "lr": 0.03,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\centered_bias_lr0.03"
+    },
+    {
+      "variant": "mlp",
+      "lr": 0.0003,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\mlp_lr0.0003"
+    },
+    {
+      "variant": "mlp",
+      "lr": 0.003,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\mlp_lr0.003"
+    },
+    {
+      "variant": "mlp",
+      "lr": 0.03,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\mlp_lr0.03"
+    },
+    {
+      "variant": "bounded_mlp",
+      "lr": 0.0003,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\bounded_mlp_lr0.0003"
+    },
+    {
+      "variant": "bounded_mlp",
+      "lr": 0.003,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\bounded_mlp_lr0.003"
+    },
+    {
+      "variant": "bounded_mlp",
+      "lr": 0.03,
+      "seed": 2,
+      "steps": 10000,
+      "out": "runs\\gate_constraint_ablation\\bounded_mlp_lr0.03"
+    }
+  ],
+  "scope": "Single initialization seed and original fixed split; exploratory optimization ablations, not expressivity impossibility proofs.",
+  "contrasts": [
+    "logic vs logic_ste: same forward, surrogate backward including epsilon guard",
+    "logic vs raw_head: remove output clamp/logit; hidden ReLU is exactly original AND",
+    "raw_head vs free_head_bias: identical initial function, untie output bias",
+    "free_head_bias vs free_both_biases: identical initial function, untie hidden bias",
+    "free_both_biases vs centered_bias: change hidden bias initialization only, using training inputs without labels",
+    "mlp vs bounded_mlp: identical initial parameters, sigmoid embedding only"
+  ],
+  "next": "Confirm informative contrasts across initialization seeds; use constructive witnesses to separate capacity from optimization."
+}

@@ -1,0 +1,33 @@
+{
+  "config": {
+    "seed": 2,
+    "scale": 0.006,
+    "lr": 0.03,
+    "wd": 5.0,
+    "steps": 10000,
+    "out": "runs\\logic_grokking_control\\run_05",
+    "parameters": 46336,
+    "torch": "2.14.1+cpu",
+    "architecture": "shared sigmoid embedding(53,128), AND(256,128), OR(128,53)",
+    "loss": "cross entropy on logit(truth, eps=1e-6)",
+    "gradient": "true clamp",
+    "data": "exact saved MLP split",
+    "batch": "full",
+    "head_mass": 2.0
+  },
+  "first_perfect": {},
+  "final": {
+    "step": 10000,
+    "elapsed": 89.23399949073792,
+    "train_loss": 9.861231803894043,
+    "train_accuracy": 0.018397625535726547,
+    "train_errors": 1654,
+    "train_saturation": 0.5094339847564697,
+    "heldout_loss": 10.261032104492188,
+    "heldout_accuracy": 0.01957295462489128,
+    "heldout_errors": 1102,
+    "heldout_saturation": 0.5094339847564697,
+    "hidden_saturation": 0.3984375,
+    "weight_norm": 2.300516689743883
+  }
+}
