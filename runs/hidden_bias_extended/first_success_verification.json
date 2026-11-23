@@ -1,0 +1,29 @@
+{
+  "verified": [
+    {
+      "checkpoint": "runs\\hidden_bias_extended\\tied_relu_lr0.003_s2\\first_heldout_1.0.pt",
+      "sha256": "680e76858594f91a1ff95b67833c9de5734565104dcd73a2c5439124ece6d701",
+      "seed": 2,
+      "step": 21300,
+      "exhaustive_pairs": 2809,
+      "errors": 0
+    },
+    {
+      "checkpoint": "runs\\hidden_bias_extended\\tied_relu_lr0.003_s3\\first_heldout_1.0.pt",
+      "sha256": "9d367a6068463ff8b382b6f1847e9c2f712c9a4911663b960ae2ac7d5e892615",
+      "seed": 3,
+      "step": 14700,
+      "exhaustive_pairs": 2809,
+      "errors": 0
+    },
+    {
+      "checkpoint": "runs\\hidden_bias_extended\\tied_relu_lr0.003_s4\\first_heldout_1.0.pt",
+      "sha256": "d76986e320dfcf137489f55c8861801cf8f39742234b040aa6f1e881562e9cde",
+      "seed": 4,
+      "step": 20600,
+      "exhaustive_pairs": 2809,
+      "errors": 0
+    }
+  ],
+  "scope": "Logical AND hidden layer with free linear head; exhaustive finite-domain check, not a fully logical OR-output model."
+}

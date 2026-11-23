@@ -1152,6 +1152,76 @@
       "sha256": "05cce1768371c65a1febc2ed79864c81cf921ad2777d41db7d1ab40d5a022125"
     },
     {
+      "path": "runs/hidden_bias_extended/first_success_verification.json",
+      "bytes": 990,
+      "sha256": "4442843c00c1975205b8268468c774bf87dafba52b90977695291322baa7cba2"
+    },
+    {
+      "path": "runs/hidden_bias_extended/plan.json",
+      "bytes": 5497,
+      "sha256": "eff83a2ff7ef046d29fa7c61f5487cde1c030b7e5940d7a5fe7496da871cd393"
+    },
+    {
+      "path": "runs/hidden_bias_extended/progress_024000/curves.pdf",
+      "bytes": 25790,
+      "sha256": "3c9f0c5a07857d1e37dc9d8caba4ffd815f595b3f3bb04b45f52abcb62cb83a5"
+    },
+    {
+      "path": "runs/hidden_bias_extended/progress_024000/curves.png",
+      "bytes": 154004,
+      "sha256": "805039212c6da6cdedc8905c12865715e7d4ca63680ed6a632c2c37d232c8888"
+    },
+    {
+      "path": "runs/hidden_bias_extended/progress_024000/free_relu_lr0.003_s2.jsonl",
+      "bytes": 268981,
+      "sha256": "cba158982a245c62e9613007bf273a9ccb1c6c2bde1fa7e2e142d189412066bb"
+    },
+    {
+      "path": "runs/hidden_bias_extended/progress_024000/tied_relu_lr0.003_s2.jsonl",
+      "bytes": 247746,
+      "sha256": "e7a64a26fbed6feca72e9624d6b6a3998343b1e1866af6f6962a2e63ec5f6d0b"
+    },
+    {
+      "path": "runs/hidden_bias_extended/progress_024000/tied_relu_lr0.003_s3.jsonl",
+      "bytes": 246784,
+      "sha256": "7abac805972dc68d4e133b8a77d9286aaeef7b55eb29069d48d9ac8fcb66932c"
+    },
+    {
+      "path": "runs/hidden_bias_extended/progress_024000/tied_relu_lr0.003_s4.jsonl",
+      "bytes": 247188,
+      "sha256": "61ef6e4715e76d383b66cecf4a37c9e69202ac112088bc66513f92b0feaaf057"
+    },
+    {
+      "path": "runs/hidden_bias_extended/tied_relu_lr0.003_s2/config.json",
+      "bytes": 556,
+      "sha256": "f4cc47878a352a0505bb488e9df130a99fb9add99a8c806321f1baafc7d23f1b"
+    },
+    {
+      "path": "runs/hidden_bias_extended/tied_relu_lr0.003_s2/first_heldout_1.0.pt",
+      "bytes": 568534,
+      "sha256": "680e76858594f91a1ff95b67833c9de5734565104dcd73a2c5439124ece6d701"
+    },
+    {
+      "path": "runs/hidden_bias_extended/tied_relu_lr0.003_s3/config.json",
+      "bytes": 556,
+      "sha256": "987b45996c7e61985d9b0675fd7ede042a4846179223022d28f2991c696b7363"
+    },
+    {
+      "path": "runs/hidden_bias_extended/tied_relu_lr0.003_s3/first_heldout_1.0.pt",
+      "bytes": 568534,
+      "sha256": "9d367a6068463ff8b382b6f1847e9c2f712c9a4911663b960ae2ac7d5e892615"
+    },
+    {
+      "path": "runs/hidden_bias_extended/tied_relu_lr0.003_s4/config.json",
+      "bytes": 556,
+      "sha256": "00b5d92486861067aade31313ca30abbb0b2f2e4895759437353ff8913449080"
+    },
+    {
+      "path": "runs/hidden_bias_extended/tied_relu_lr0.003_s4/first_heldout_1.0.pt",
+      "bytes": 568534,
+      "sha256": "d76986e320dfcf137489f55c8861801cf8f39742234b040aa6f1e881562e9cde"
+    },
+    {
       "path": "runs/hidden_bias_factorial/comparison.pdf",
       "bytes": 24743,
       "sha256": "86fc9a134589dfcfa61f018161a2da2c2be9097a7d2933c51559ba535d54ab4a"

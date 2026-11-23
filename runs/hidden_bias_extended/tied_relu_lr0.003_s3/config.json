@@ -1,0 +1,19 @@
+{
+  "activation": "relu",
+  "bias_mode": "tied",
+  "seed": 3,
+  "lr": 0.003,
+  "steps": 100000,
+  "init": "matched_logic",
+  "out": "runs\\hidden_bias_extended\\tied_relu_lr0.003_s3",
+  "parameters": 46389,
+  "torch": "2.14.1+cpu",
+  "batch": "full",
+  "weight_decay": 0.03,
+  "threads": 1,
+  "split": "original seed-2 MLP split",
+  "resume_from": "runs\\hidden_bias_factorial\\tied_relu_lr0.003_s3\\step_010000.pt",
+  "checkpoint_every": 5000,
+  "source_sha256": "aec01e615d41cb9c0d7076bb267908f444d3671980719e78120051dc7d52d776",
+  "resume_step": 10000
+}

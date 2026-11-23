@@ -1,5 +1,6 @@
 """Matched activation-only comparison with free affine layers and raw logits."""
 import argparse
+import hashlib
 from concurrent.futures import ProcessPoolExecutor
 import itertools
 import json
@@ -51,6 +52,35 @@ def run(c, model=None):
     if c['init'] == 'calibrated':
         m.calibrate(d['X_train'])
     opt = torch.optim.AdamW(m.parameters(),lr=c['lr'],weight_decay=.03)
+    first_step = 0
+    history = []
+    first = {}
+    training_wall = training_cpu = elapsed_before = 0.
+    if c.get('resume_from'):
+        source = Path(c['resume_from'])
+        saved = torch.load(source,weights_only=False)
+        for key in ['activation','seed','lr','init','bias_mode']:
+            if c.get(key) != saved['config'].get(key):
+                raise ValueError(f'Resume changed {key}')
+        first_step = saved['step']
+        if c['steps'] <= first_step:
+            raise ValueError('Continuation must exceed the saved step')
+        m.load_state_dict(saved['model'])
+        opt.load_state_dict(saved['optimizer'])
+        torch.set_rng_state(saved['rng'])
+        if any(g['lr'] != c['lr'] or g['weight_decay'] != .03 for g in opt.param_groups):
+            raise ValueError('Unexpected saved optimizer settings')
+        previous = [json.loads(s) for s in (source.parent/'metrics.jsonl').read_text().splitlines()]
+        history = [r for r in previous if r['step'] < first_step]
+        last = next(r for r in previous if r['step']==first_step)
+        training_wall,training_cpu = last['training_wall_seconds'],last['training_cpu_seconds']
+        elapsed_before = last['elapsed']
+        for split in ['train','heldout']:
+            for threshold in [.99,1.]:
+                r=next((r for r in previous if r['step']<=first_step and r[split+'_accuracy']>=threshold),None)
+                if r is not None:
+                    first[f'{split}_{threshold}']={k:r[k] for k in ['step','training_wall_seconds','training_cpu_seconds']}
+        c=dict(c,source_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),resume_step=first_step)
     out = Path(c['out'])
     out.mkdir(parents=True,exist_ok=True)
     if (out/'config.json').exists():
@@ -59,14 +89,14 @@ def run(c, model=None):
              batch='full',weight_decay=.03,threads=1,split='original seed-2 MLP split')
     (out/'config.json').write_text(json.dumps(c,indent=2))
     start = time.perf_counter()
-    training_wall = training_cpu = 0.
-    first = {}
     def save(step,name):
         torch.save(dict(model=m.state_dict(),optimizer=opt.state_dict(),rng=torch.get_rng_state(),
                         step=step,config=c),out/name)
     with (out/'metrics.jsonl').open('w',buffering=1) as f:
-        for step in range(c['steps']+1):
-            if step:
+        for row in history:
+            f.write(json.dumps(row)+'\n')
+        for step in range(first_step,c['steps']+1):
+            if step>first_step:
                 wall, cpu = time.perf_counter(),time.process_time()
                 opt.zero_grad()
                 loss = F.cross_entropy(m(d['X_train']),d['y_train'])
@@ -78,7 +108,7 @@ def run(c, model=None):
                 training_cpu += time.process_time()-cpu
             interval = 10 if step<=1000 else 100
             if step%interval==0 or step==c['steps']:
-                row = dict(step=step,elapsed=time.perf_counter()-start,
+                row = dict(step=step,elapsed=elapsed_before+time.perf_counter()-start,
                            training_wall_seconds=training_wall,training_cpu_seconds=training_cpu)
                 with torch.no_grad():
                     for split in ['train','heldout']:
@@ -112,7 +142,7 @@ def run(c, model=None):
                     row['true_gradient_norm']=t.norm().item()
                     row['surrogate_gradient_norm']=g.norm().item()
                 f.write(json.dumps(row)+'\n')
-            if step%1000==0 or step==c['steps']:
+            if step%c.get('checkpoint_every',1000)==0 or step==c['steps']:
                 save(step,f'step_{step:06d}.pt')
         result=dict(config=c,first_observed=first,final=row)
         (out/'summary.json').write_text(json.dumps(result,indent=2))
