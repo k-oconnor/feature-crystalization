@@ -1,0 +1,21 @@
+{
+  "seed": 3,
+  "split_seed": 0,
+  "steps": 200000,
+  "lr": 0.0003,
+  "wd": 0.03,
+  "clause_scale": 0.006,
+  "head_mass": 2.0,
+  "temperature": 0.1,
+  "guard_coefficient": 1.0,
+  "normal_form": "cnf",
+  "gradient": "true",
+  "batch": "full",
+  "parameters": 100104,
+  "loss": "CE(p/0.1)+mean(relu(-q)^2)",
+  "evaluate_every": 100,
+  "checkpoint_every": 10000,
+  "data_path": "runs\\cnf_mod97\\data.pt",
+  "data_sha256": "e40a92eb110e632e67af32a5aebf2f70da4797a95f508c9e3f330311cdce883e",
+  "out": "runs\\cnf_mod97\\seed_3"
+}

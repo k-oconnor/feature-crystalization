@@ -947,6 +947,31 @@
       "sha256": "c7aee6d831b355e446bb7565ef0af17692b387c18a84712f0eabce0782a101ee"
     },
     {
+      "path": "runs/cnf_mod97/data.pt",
+      "bytes": 7454022,
+      "sha256": "e40a92eb110e632e67af32a5aebf2f70da4797a95f508c9e3f330311cdce883e"
+    },
+    {
+      "path": "runs/cnf_mod97/plan.json",
+      "bytes": 2571,
+      "sha256": "a7ca548c13bb3618d2996c2d7131734fa535a162e96df052e2335756a9042e0d"
+    },
+    {
+      "path": "runs/cnf_mod97/seed_2/config.json",
+      "bytes": 525,
+      "sha256": "14e231d72f2157abf7f8cad16e31f983b72db26cfb3c136564702ad327bf65f0"
+    },
+    {
+      "path": "runs/cnf_mod97/seed_3/config.json",
+      "bytes": 525,
+      "sha256": "f3d533df87fc4125fa66d6c26549587fed848c48b167ee51617cc81a9d9b8227"
+    },
+    {
+      "path": "runs/cnf_mod97/seed_4/config.json",
+      "bytes": 525,
+      "sha256": "c2f690427092f88779feff75841bb2fe3dd1dc04bfc399e9d529521794b4afcc"
+    },
+    {
       "path": "runs/cnf_replication/cnf_native_guard_s3/config.json",
       "bytes": 445,
       "sha256": "2a6a031d282fc703af903d206b57485da88a9a6536401e52ddcd2e018fefdd67"
