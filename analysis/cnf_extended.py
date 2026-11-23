@@ -1,14 +1,20 @@
 """Report observed crossings and retention for the running CNF continuations."""
 import json
+import argparse
 from pathlib import Path
 
 
 def main():
-    root = Path('runs/cnf_extended')
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--root', default='runs/cnf_extended')
+    args = parser.parse_args()
+    root = Path(args.root)
     report = []
     for c in json.loads((root / 'plan.json').read_text())['configs']:
         path = Path(c['out']) / 'metrics.jsonl'
         if not path.exists():
+            report.append(dict(seed=c['seed'], status='waiting_for_source',
+                               target_steps=c['steps'], source=c['resume_from']))
             continue
         rows = []
         for line in path.read_text().splitlines():
