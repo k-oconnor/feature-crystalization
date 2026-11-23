@@ -777,6 +777,196 @@
       "sha256": "30a3f05d133122977ae196ad2edbbad6a30b550b04634078af3f824b0a59adf6"
     },
     {
+      "path": "runs/cnf_comparison/cnf_complement_temperature_ce/config.json",
+      "bytes": 452,
+      "sha256": "ff5a82715060dddb3586643662bb50911ad26c00128300ee6b735d0c36652f05"
+    },
+    {
+      "path": "runs/cnf_comparison/cnf_complement_temperature_ce/first_train.pt",
+      "bytes": 566728,
+      "sha256": "33ff4363c98dc350af11946647630c9696a323dc4fceb8f200b6dfd43f1fea13"
+    },
+    {
+      "path": "runs/cnf_comparison/cnf_complement_temperature_ce/metrics.jsonl",
+      "bytes": 329617,
+      "sha256": "7d72a5dd3fe8a56b785b4ed63675909495755e09eed8bd8e4422a071a4479dd5"
+    },
+    {
+      "path": "runs/cnf_comparison/cnf_complement_temperature_ce/step_050000.pt",
+      "bytes": 566728,
+      "sha256": "01e8739357e628d58c7fe3d3e8a4fc9c52c336b521d86b58c0c4809cffc8a840"
+    },
+    {
+      "path": "runs/cnf_comparison/cnf_complement_temperature_ce/summary.json",
+      "bytes": 1292,
+      "sha256": "0cbb00e83a732e457c30f84842ff297cc7688212dfe2935b3455acee242cc8fb"
+    },
+    {
+      "path": "runs/cnf_comparison/cnf_complement_temperature_ce_guard/config.json",
+      "bytes": 464,
+      "sha256": "2bdfa36560fb795cf3a13bb50292b0e2f406ce197508996ccf94749e6dabd9d7"
+    },
+    {
+      "path": "runs/cnf_comparison/cnf_complement_temperature_ce_guard/first_train.pt",
+      "bytes": 566728,
+      "sha256": "66124536b7f21a4ab91d3637dac89ce1b21d2ecdfd14a1c3b975f81f531b8539"
+    },
+    {
+      "path": "runs/cnf_comparison/cnf_complement_temperature_ce_guard/metrics.jsonl",
+      "bytes": 332289,
+      "sha256": "2ad8619b26703eb57e2c2cdcc6cb02ff7796818bd6405e5810146e77d0a09c0a"
+    },
+    {
+      "path": "runs/cnf_comparison/cnf_complement_temperature_ce_guard/step_050000.pt",
+      "bytes": 566728,
+      "sha256": "3dfc6559ffd471d4edfea86b539b95a3d70e3274833c4618d93a2416034cae36"
+    },
+    {
+      "path": "runs/cnf_comparison/cnf_complement_temperature_ce_guard/summary.json",
+      "bytes": 1302,
+      "sha256": "cc875afc5d179c0ff2a59f0f322b5aa74f3479d13bd6d433e32f028463e186a5"
+    },
+    {
+      "path": "runs/cnf_comparison/cnf_native_temperature_ce/config.json",
+      "bytes": 444,
+      "sha256": "fbb660f9d3d1a1ce6c22fae18f069fb0899fd2965b4c9e3bf15e44f1f61fa564"
+    },
+    {
+      "path": "runs/cnf_comparison/cnf_native_temperature_ce/first_train.pt",
+      "bytes": 566728,
+      "sha256": "56464d2db2dfb5eb314bfb9927789e24f359eb02f2e404149c818b948c071726"
+    },
+    {
+      "path": "runs/cnf_comparison/cnf_native_temperature_ce/metrics.jsonl",
+      "bytes": 319919,
+      "sha256": "f151477c4256907f433eab9b441ebbb9b79a60ed4a78259536d23623ea799aaa"
+    },
+    {
+      "path": "runs/cnf_comparison/cnf_native_temperature_ce/step_050000.pt",
+      "bytes": 566728,
+      "sha256": "170c7fea68dd169b91884eb29b34b76ec7c8eaa9d01f2ed5022d0fc3af9f03c3"
+    },
+    {
+      "path": "runs/cnf_comparison/cnf_native_temperature_ce/summary.json",
+      "bytes": 1275,
+      "sha256": "0101cf1c4fb256a14cd7404ed5ba5917c9bcc1a50c9d712a39ce0affb3a0fd71"
+    },
+    {
+      "path": "runs/cnf_comparison/cnf_native_temperature_ce_guard/config.json",
+      "bytes": 456,
+      "sha256": "9e6ed730d89b4b0fd430ebccf1b1199e2656997b98498541420c01fdbbed5f6b"
+    },
+    {
+      "path": "runs/cnf_comparison/cnf_native_temperature_ce_guard/first_train.pt",
+      "bytes": 566728,
+      "sha256": "98fca0d2a6004ce9e8cf527fc2619b40537c871503c1c178991773a27b602580"
+    },
+    {
+      "path": "runs/cnf_comparison/cnf_native_temperature_ce_guard/metrics.jsonl",
+      "bytes": 319333,
+      "sha256": "502dfae145fb057c7cd77921bb1cc687c2fdd4f7067b45b093b30cc60ddb99c8"
+    },
+    {
+      "path": "runs/cnf_comparison/cnf_native_temperature_ce_guard/step_050000.pt",
+      "bytes": 566728,
+      "sha256": "a1b4a80a9504c59f13c4e2ff3a46446a2bbf200503955e48a20775564e27d7a4"
+    },
+    {
+      "path": "runs/cnf_comparison/cnf_native_temperature_ce_guard/summary.json",
+      "bytes": 1286,
+      "sha256": "bbda5f9f7f420709c524738d0b042f705a3ad4ca8857775a6f4a7b4c2a912b41"
+    },
+    {
+      "path": "runs/cnf_comparison/curves.pdf",
+      "bytes": 59191,
+      "sha256": "63bb0e30e32f8c68345d41f0c28ce4ba86143faa0cfaff754f4a82beb617a89d"
+    },
+    {
+      "path": "runs/cnf_comparison/curves.png",
+      "bytes": 276539,
+      "sha256": "d81a01cf107bd91587cbee4390e0738f5b554b1aedddda0632d650dcab8a01ba"
+    },
+    {
+      "path": "runs/cnf_comparison/plan.json",
+      "bytes": 2701,
+      "sha256": "8732134f8621cec4c9e87577e0c3af0c309dbd2287eb99491acc8f340a6470c3"
+    },
+    {
+      "path": "runs/cnf_comparison/replications.pdf",
+      "bytes": 25956,
+      "sha256": "021ebfce57a06f820754536eefaf51750633a4e86338d6800d4e5c37ba5e53a7"
+    },
+    {
+      "path": "runs/cnf_comparison/replications.png",
+      "bytes": 94163,
+      "sha256": "cbc6c4a61e2fc682a8a295e3cbff2564c63e8fb1e76efc17393607150e33f784"
+    },
+    {
+      "path": "runs/cnf_comparison/report.json",
+      "bytes": 11394,
+      "sha256": "fbe4200cc85fb21c631decb446253f9d169fdd2391a2601cf7162affa0f5e436"
+    },
+    {
+      "path": "runs/cnf_comparison/verification.json",
+      "bytes": 6134,
+      "sha256": "c9fb063ad5d297d64264c8de8059a41e38276c5466375e09fedb518410c7a48f"
+    },
+    {
+      "path": "runs/cnf_replication/cnf_native_guard_s3/config.json",
+      "bytes": 445,
+      "sha256": "2a6a031d282fc703af903d206b57485da88a9a6536401e52ddcd2e018fefdd67"
+    },
+    {
+      "path": "runs/cnf_replication/cnf_native_guard_s3/first_train.pt",
+      "bytes": 566728,
+      "sha256": "6dda08db8abdf1595847740312ac9b4f37b4719c89cb265a4371f6d76e3a846d"
+    },
+    {
+      "path": "runs/cnf_replication/cnf_native_guard_s3/metrics.jsonl",
+      "bytes": 319137,
+      "sha256": "e02c980d6bc45b906c4be86886456a7daa1676e98c6951014551044a37e10335"
+    },
+    {
+      "path": "runs/cnf_replication/cnf_native_guard_s3/step_050000.pt",
+      "bytes": 566728,
+      "sha256": "e95d90dd608a0d7fec3eee35cef3734dbad38ca72e191d369e4a5fcf4a16cb0a"
+    },
+    {
+      "path": "runs/cnf_replication/cnf_native_guard_s3/summary.json",
+      "bytes": 1272,
+      "sha256": "a71341283ee321299f941bae95e6e2682fd8ca8263069e7dd436f00c66779513"
+    },
+    {
+      "path": "runs/cnf_replication/cnf_native_guard_s4/config.json",
+      "bytes": 445,
+      "sha256": "8eb0b3f7b3a26fbf20d6feab678335d1744d5b35b97df2da5bb782e2208a2362"
+    },
+    {
+      "path": "runs/cnf_replication/cnf_native_guard_s4/first_train.pt",
+      "bytes": 566728,
+      "sha256": "78211dc92bbb595c957dbbc7a58a38f3a958765d17d5f86536d0b376044b6d68"
+    },
+    {
+      "path": "runs/cnf_replication/cnf_native_guard_s4/metrics.jsonl",
+      "bytes": 319291,
+      "sha256": "5dcc949620d1cdd5c062e7ee4b12c3b65d18e91544eae0059490bc52967ba279"
+    },
+    {
+      "path": "runs/cnf_replication/cnf_native_guard_s4/step_050000.pt",
+      "bytes": 566728,
+      "sha256": "8c0e770fc926375d2783e883c23d343dc568ec7dda13028ea54484b29d433039"
+    },
+    {
+      "path": "runs/cnf_replication/cnf_native_guard_s4/summary.json",
+      "bytes": 1278,
+      "sha256": "15ca5cb015cc8227b5775c96f5456a33403de6f49cd6b8456d6c22d4b49faab8"
+    },
+    {
+      "path": "runs/cnf_replication/plan.json",
+      "bytes": 1126,
+      "sha256": "272ad69aef3c20dada905e932df93a17a9c912f4767859cf5b2b7596f6637ecd"
+    },
+    {
       "path": "runs/feature_learning/confirmation.json",
       "bytes": 2110,
       "sha256": "2a93f3037fed64c8e597fdf0748f55130257450888b0a0ee6b91f34ff3e96ab1"

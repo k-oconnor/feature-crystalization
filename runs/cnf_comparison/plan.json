@@ -1,0 +1,73 @@
+{
+  "configs": [
+    {
+      "seed": 2,
+      "initialization": "standard",
+      "gradient": "true",
+      "loss": "temperature_ce",
+      "lr": 0.0003,
+      "normal_form": "cnf",
+      "polarity": "native",
+      "output_guard": "below_zero",
+      "steps": 50000,
+      "checkpoint_every": 5000,
+      "out": "runs\\cnf_comparison\\cnf_native_temperature_ce"
+    },
+    {
+      "seed": 2,
+      "initialization": "standard",
+      "gradient": "true",
+      "loss": "temperature_ce",
+      "lr": 0.0003,
+      "normal_form": "cnf",
+      "polarity": "complement",
+      "output_guard": "below_zero",
+      "steps": 50000,
+      "checkpoint_every": 5000,
+      "out": "runs\\cnf_comparison\\cnf_complement_temperature_ce"
+    },
+    {
+      "seed": 2,
+      "initialization": "standard",
+      "gradient": "true",
+      "loss": "temperature_ce_guard",
+      "lr": 0.0003,
+      "normal_form": "cnf",
+      "polarity": "native",
+      "output_guard": "below_zero",
+      "steps": 50000,
+      "checkpoint_every": 5000,
+      "out": "runs\\cnf_comparison\\cnf_native_temperature_ce_guard"
+    },
+    {
+      "seed": 2,
+      "initialization": "standard",
+      "gradient": "true",
+      "loss": "temperature_ce_guard",
+      "lr": 0.0003,
+      "normal_form": "cnf",
+      "polarity": "complement",
+      "output_guard": "below_zero",
+      "steps": 50000,
+      "checkpoint_every": 5000,
+      "out": "runs\\cnf_comparison\\cnf_complement_temperature_ce_guard"
+    }
+  ],
+  "controls": [
+    {
+      "label": "dnf",
+      "source": "runs\\or_semantics_extended\\standard_true_temperature_ce_lr0.0003",
+      "loss": "temperature_ce"
+    },
+    {
+      "label": "dnf",
+      "source": "runs\\or_semantics_extended\\standard_true_temperature_ce_guard_lr0.0003",
+      "loss": "temperature_ce_guard"
+    }
+  ],
+  "task": "Same modulo-53 split, embeddings, 256->128->53 gate widths, 46,336 weights, full-batch AdamW lr0.0003/wd0.03, temperature0.1, true clamp gradients.",
+  "native": "Swap AND->OR for OR->AND with identical initial parameter tensors; high output still means support for class. Output guard reflects to q<0.",
+  "complement": "CNF with hidden W negated, same head V and embedding E, and complemented final truth output. It equals the original DNF in real arithmetic, including the mirrored-guard objective. Label this a control, not native CNF.",
+  "equivalence": "Floating-point arithmetic can break exact trajectory identity. Verify initial forward/loss/gradient equivalence in float64 and report paired trajectory differences.",
+  "controls_note": "Reuse completed original DNF 50k controls rather than rerunning identical training. Single-seed comparison, not a robustness claim."
+}

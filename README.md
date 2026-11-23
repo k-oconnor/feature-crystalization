@@ -596,6 +596,30 @@ python -m analysis.or_semantics_fit --root runs/or_semantics_extended
 python -m analysis.or_constant_capacity
 ```
 
+### CNF versus DNF training dynamics
+
+The [CNF comparison](experiments/cnf_comparison.py) swaps AND-hidden/OR-output (DNF) for OR-hidden/AND-output (CNF), preserving signed gate equations, tied biases, both clamps, sigmoid-bounded embeddings, and all 46,336 parameter slots. Native CNF starts with exactly the same embedding and gate tensors as DNF, and a high output still denotes class support. Both forms use the original seed-2 split, full-batch AdamW at learning rate 0.0003 and weight decay 0.03, temperature-scaled CE with temperature 0.1, true gradients, and 50,000 updates. A second objective adds the boundary-recovery penalty: `relu(q-1)^2` for the OR output, mirrored to `relu(-q)^2` for the AND output. The completed DNF runs from the preceding experiment are reused as archived matched controls.
+
+Two additional CNF runs are De Morgan controls rather than native CNF: negate hidden weights `W`, keep the same embedding and head weights `V`, and complement the final CNF output. Then `1 - CNF(-W,V)` equals `DNF(W,V)` in real arithmetic. The mirrored guard also matches. [Tests](tests/test_cnf_comparison.py) verify native literal-form semantics, identical native initial parameters, exact reproduction of the archived DNF forward computation, and float64 De Morgan forward/loss/mapped-gradient equivalence, including saturation. Float32 training trajectories can diverge through rounding even for this equivalent parameterization; the [analysis](analysis/cnf_comparison.py) explicitly reports those differences.
+
+The paired DNF/CNF comparison uses seed 2. Native CNF is allowed to start with a different function despite identical tensors; the complemented control isolates an equivalent rewrite. Neither comparison changes the dataset or introduces a free output head.
+
+After guarded native CNF seed 2 reached roughly 64% held-out accuracy at update 13,800, [two additional CNF seeds](experiments/cnf_replication.py) were launched with the identical guarded configuration and 50k budget. These are exploratory replications on the same data split, not new paired DNF comparisons. Their selection timing and unchanged settings are recorded in the replication plan.
+
+**Results: all six new runs completed at 50,000 updates.** Native CNF first fitted the training set at update 2,800 with either objective and retained perfect fit thereafter, versus DNF at 28,100 without the guard and 32,600 with it. Final native CNF held-out accuracy was 37.81% without the guard and 79.98% with it; the matched DNF results were 5.96% and 3.29%. The complemented CNF controls fitted at 27,700 and 40,600 and ended at 4.18% and 4.09% held-out accuracy. Their behavior supports separating a native-CNF change from an algebraically equivalent rewrite, although float32 trajectory differences are real and reported rather than assumed away.
+
+Guarded native CNF seeds 2/3/4 fitted at updates 2,800/2,800/2,700 and ended at 79.98%/76.16%/82.47% held-out accuracy. All retained perfect training fit; none reached perfect held-out accuracy within 50k. These are three initialization seeds on the original shared split, not independent data replications or proof of a universal CNF advantage. Both gate equations, clamps, weight-dependent biases, and true clamp gradients remain in place.
+
+The [checkpoint verifier](analysis/verify_cnf_comparison.py) independently evaluates literal-form OR/AND gates in float64 and checks the affine implementation to tight tolerance. Float32 rounding deviations are explicitly reported; there were zero predicted-class disagreements on the train and held-out sets across all six checkpoints. This is a numerical check, not an exact symbolic certificate. [Learning curves](runs/cnf_comparison/curves.png), [guarded replications](runs/cnf_comparison/replications.png), [results](runs/cnf_comparison/report.json), and [verification](runs/cnf_comparison/verification.json).
+
+```bash
+python -m tests.test_cnf_comparison
+python -m experiments.cnf_comparison
+python -m analysis.cnf_comparison
+python -m experiments.cnf_replication
+python -m analysis.verify_cnf_comparison
+```
+
 **Attempt to induce a generalization gap.** We screened 64 runs across both architectures, two moderate widths, eight initialization seeds, and 16 or 32 training sequences. Every training subset contained all eight local neighborhoods. No run met the declared sustained-gap criterion: perfect training with at least 1% held-out or long-sequence error for five consecutive checks spanning 1,000 updates. At the 250-update evaluation resolution, 61 runs first showed perfect train and monitoring predictions at update 250; the other three did so at 500. One run had a short observed lag from 250 to 500. All final models passed a new 64-by-1,000 sequence validation set without errors. These results cover one nested dataset split and selected initialization schemes, not all possible settings. Consequently, no run qualified for the conditional 200k-update extension. See [protocol and findings](runs/rule30_gap/findings.txt), [all trial results](runs/rule30_gap/results.json), and [learning curves](runs/rule30_gap/gap_screen.png).
 
 - **MLP baseline:** the same shared recurrence with ReLU/sigmoid blocks. A learned 16-parameter Rule30 model is symbolically certified alongside the logic model.

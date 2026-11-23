@@ -1,0 +1,161 @@
+{
+  "checkpoints": [
+    {
+      "checkpoint": "runs\\cnf_comparison\\cnf_complement_temperature_ce\\step_050000.pt",
+      "sha256": "01e8739357e628d58c7fe3d3e8a4fc9c52c336b521d86b58c0c4809cffc8a840",
+      "seed": 2,
+      "polarity": "complement",
+      "train": {
+        "examples": 1685,
+        "float32_errors": 0,
+        "literal_float64_errors": 0,
+        "max_float64_equation_difference": 1.63202784619898e-14,
+        "max_float32_reference_difference": 2.2289197292857388e-05,
+        "float32_prediction_disagreements": 0,
+        "min_truth": 0.00030738401484708966,
+        "max_truth": 1.0
+      },
+      "heldout": {
+        "examples": 1124,
+        "float32_errors": 1077,
+        "literal_float64_errors": 1077,
+        "max_float64_equation_difference": 1.8207657603852567e-14,
+        "max_float32_reference_difference": 2.149789233163446e-05,
+        "float32_prediction_disagreements": 0,
+        "min_truth": 0.0003748278771938951,
+        "max_truth": 1.0
+      }
+    },
+    {
+      "checkpoint": "runs\\cnf_comparison\\cnf_complement_temperature_ce_guard\\step_050000.pt",
+      "sha256": "3dfc6559ffd471d4edfea86b539b95a3d70e3274833c4618d93a2416034cae36",
+      "seed": 2,
+      "polarity": "complement",
+      "train": {
+        "examples": 1685,
+        "float32_errors": 0,
+        "literal_float64_errors": 0,
+        "max_float64_equation_difference": 1.7208456881689926e-14,
+        "max_float32_reference_difference": 2.3801048075089426e-05,
+        "float32_prediction_disagreements": 0,
+        "min_truth": 0.0005013041684535091,
+        "max_truth": 1.0
+      },
+      "heldout": {
+        "examples": 1124,
+        "float32_errors": 1078,
+        "literal_float64_errors": 1078,
+        "max_float64_equation_difference": 1.8540724511240114e-14,
+        "max_float32_reference_difference": 2.31911727207601e-05,
+        "float32_prediction_disagreements": 0,
+        "min_truth": 0.0004237064442542682,
+        "max_truth": 1.0
+      }
+    },
+    {
+      "checkpoint": "runs\\cnf_comparison\\cnf_native_temperature_ce\\step_050000.pt",
+      "sha256": "170c7fea68dd169b91884eb29b34b76ec7c8eaa9d01f2ed5022d0fc3af9f03c3",
+      "seed": 2,
+      "polarity": "native",
+      "train": {
+        "examples": 1685,
+        "float32_errors": 0,
+        "literal_float64_errors": 0,
+        "max_float64_equation_difference": 4.3076653355456074e-14,
+        "max_float32_reference_difference": 3.6118752189895353e-05,
+        "float32_prediction_disagreements": 0,
+        "min_truth": 0.0,
+        "max_truth": 0.9996719722525926
+      },
+      "heldout": {
+        "examples": 1124,
+        "float32_errors": 699,
+        "literal_float64_errors": 699,
+        "max_float64_equation_difference": 4.27678725767322e-14,
+        "max_float32_reference_difference": 3.995914492083141e-05,
+        "float32_prediction_disagreements": 0,
+        "min_truth": 0.0,
+        "max_truth": 0.9994648736624144
+      }
+    },
+    {
+      "checkpoint": "runs\\cnf_comparison\\cnf_native_temperature_ce_guard\\step_050000.pt",
+      "sha256": "a1b4a80a9504c59f13c4e2ff3a46446a2bbf200503955e48a20775564e27d7a4",
+      "seed": 2,
+      "polarity": "native",
+      "train": {
+        "examples": 1685,
+        "float32_errors": 0,
+        "literal_float64_errors": 0,
+        "max_float64_equation_difference": 3.352873534367973e-14,
+        "max_float32_reference_difference": 3.257711780857431e-05,
+        "float32_prediction_disagreements": 0,
+        "min_truth": 0.0,
+        "max_truth": 0.9990182789756313
+      },
+      "heldout": {
+        "examples": 1124,
+        "float32_errors": 225,
+        "literal_float64_errors": 225,
+        "max_float64_equation_difference": 3.774758283725532e-14,
+        "max_float32_reference_difference": 2.8197312715194656e-05,
+        "float32_prediction_disagreements": 0,
+        "min_truth": 0.0,
+        "max_truth": 0.9755924521225825
+      }
+    },
+    {
+      "checkpoint": "runs\\cnf_replication\\cnf_native_guard_s3\\step_050000.pt",
+      "sha256": "e95d90dd608a0d7fec3eee35cef3734dbad38ca72e191d369e4a5fcf4a16cb0a",
+      "seed": 3,
+      "polarity": "native",
+      "train": {
+        "examples": 1685,
+        "float32_errors": 0,
+        "literal_float64_errors": 0,
+        "max_float64_equation_difference": 3.6637359812630166e-14,
+        "max_float32_reference_difference": 3.356413373489797e-05,
+        "float32_prediction_disagreements": 0,
+        "min_truth": 0.0,
+        "max_truth": 0.9993541273561461
+      },
+      "heldout": {
+        "examples": 1124,
+        "float32_errors": 268,
+        "literal_float64_errors": 268,
+        "max_float64_equation_difference": 3.83026943495679e-14,
+        "max_float32_reference_difference": 3.175759494303265e-05,
+        "float32_prediction_disagreements": 0,
+        "min_truth": 0.0,
+        "max_truth": 0.9644837447627403
+      }
+    },
+    {
+      "checkpoint": "runs\\cnf_replication\\cnf_native_guard_s4\\step_050000.pt",
+      "sha256": "8c0e770fc926375d2783e883c23d343dc568ec7dda13028ea54484b29d433039",
+      "seed": 4,
+      "polarity": "native",
+      "train": {
+        "examples": 1685,
+        "float32_errors": 0,
+        "literal_float64_errors": 0,
+        "max_float64_equation_difference": 3.6887159993170826e-14,
+        "max_float32_reference_difference": 2.6496993946079073e-05,
+        "float32_prediction_disagreements": 0,
+        "min_truth": 0.0,
+        "max_truth": 0.9991183838001266
+      },
+      "heldout": {
+        "examples": 1124,
+        "float32_errors": 197,
+        "literal_float64_errors": 197,
+        "max_float64_equation_difference": 3.219646771412954e-14,
+        "max_float32_reference_difference": 2.6593905980032417e-05,
+        "float32_prediction_disagreements": 0,
+        "min_truth": 0.0,
+        "max_truth": 0.9814478345777001
+      }
+    }
+  ],
+  "scope": "Independent float64 literal-form CNF verification, including explicit output negation only for De Morgan controls. Float64 affine/literal expressions are compared tightly; float32 deviations and prediction disagreements are reported explicitly. Not an exact symbolic certificate."
+}

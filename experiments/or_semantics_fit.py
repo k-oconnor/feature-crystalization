@@ -58,10 +58,10 @@ def objective(p,q,y,kind):
     return loss
 
 
-def run(c):
+def run(c, model=None, loss_function=objective):
     torch.set_num_threads(1)
     d=torch.load('runs/mlp_grokking_control/grokking/split.pt',weights_only=True)
-    m=SemanticOR(c['gradient'],c['seed'])
+    m=SemanticOR(c['gradient'],c['seed']) if model is None else model
     if c['initialization']=='class_prior':
         m.calibrate_head(d['X_train'])
     opt=torch.optim.AdamW(m.parameters(),lr=c['lr'],weight_decay=.03)
@@ -72,8 +72,8 @@ def run(c):
     if c.get('resume_from'):
         source=Path(c['resume_from'])
         saved=torch.load(source,weights_only=False)
-        for key in ['seed','initialization','gradient','loss','lr']:
-            if c[key]!=saved['config'][key]:
+        for key in ['seed','initialization','gradient','loss','lr','normal_form','polarity']:
+            if c.get(key)!=saved['config'].get(key):
                 raise ValueError(f'Resume changed {key}')
         first_step=saved['step']
         if c['steps']<=first_step:
@@ -107,7 +107,7 @@ def run(c):
             if step>first_step:
                 opt.zero_grad()
                 p,z,h,q=m.stages(d['X_train'])
-                loss=objective(p,q,d['y_train'],c['loss'])
+                loss=loss_function(p,q,d['y_train'],c['loss'])
                 if not torch.isfinite(loss):
                     raise FloatingPointError(f'{out}, {step}')
                 loss.backward()
@@ -119,7 +119,7 @@ def run(c):
                         p,z,h,q=m.stages(d['X_'+split]);y=d['y_'+split]
                         errors=(p.argmax(1)!=y).sum().item()
                         row.update({split+'_errors':errors,split+'_accuracy':1-errors/len(y),
-                                    split+'_loss':objective(p,q,y,c['loss']).item()})
+                                    split+'_loss':loss_function(p,q,y,c['loss']).item()})
                         if errors==0 and split not in first:
                             first[split]=step
                             save(step,'first_'+split+'.pt')
@@ -127,6 +127,8 @@ def run(c):
                             positive=p.gather(1,y[:,None]).squeeze(1)
                             row.update(output_saturation=((p==0)|(p==1)).float().mean().item(),
                                 output_upper=(q>=1).float().mean().item(),
+                                output_lower=(q<=0).float().mean().item(),
+                                output_undershoot=(-q).relu().mean().item(),
                                 output_overshoot=(q-1).relu().mean().item(),
                                 output_mean=p.mean().item(),
                                 positive_truth_mean=positive.mean().item(),

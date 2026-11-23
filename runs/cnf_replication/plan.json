@@ -1,0 +1,33 @@
+{
+  "configs": [
+    {
+      "seed": 3,
+      "initialization": "standard",
+      "gradient": "true",
+      "loss": "temperature_ce_guard",
+      "lr": 0.0003,
+      "normal_form": "cnf",
+      "polarity": "native",
+      "output_guard": "below_zero",
+      "steps": 50000,
+      "checkpoint_every": 5000,
+      "out": "runs\\cnf_replication\\cnf_native_guard_s3"
+    },
+    {
+      "seed": 4,
+      "initialization": "standard",
+      "gradient": "true",
+      "loss": "temperature_ce_guard",
+      "lr": 0.0003,
+      "normal_form": "cnf",
+      "polarity": "native",
+      "output_guard": "below_zero",
+      "steps": 50000,
+      "checkpoint_every": 5000,
+      "out": "runs\\cnf_replication\\cnf_native_guard_s4"
+    }
+  ],
+  "selection": "Exploratory follow-up chosen after guarded native CNF seed 2 reached about 64% held-out accuracy at 13.8k updates.",
+  "purpose": "Check the same CNF learning setup on two additional initialization seeds, retaining the original split.",
+  "scope": "These are CNF replications, not additional seed-matched DNF comparisons. No change to model, loss, optimizer, data or 50k budget."
+}
