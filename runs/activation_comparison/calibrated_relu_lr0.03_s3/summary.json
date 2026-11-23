@@ -1,0 +1,72 @@
+{
+  "config": {
+    "activation": "relu",
+    "seed": 3,
+    "lr": 0.03,
+    "init": "calibrated",
+    "steps": 10000,
+    "out": "runs\\activation_comparison\\calibrated_relu_lr0.03_s3",
+    "parameters": 46517,
+    "torch": "2.14.1+cpu",
+    "batch": "full",
+    "weight_decay": 0.03,
+    "threads": 1,
+    "split": "original seed-2 MLP split"
+  },
+  "first_observed": {
+    "train_0.99": {
+      "step": 20,
+      "training_wall_seconds": 0.08408479997888207,
+      "training_cpu_seconds": 0.09375
+    },
+    "train_1.0": {
+      "step": 20,
+      "training_wall_seconds": 0.08408479997888207,
+      "training_cpu_seconds": 0.09375
+    },
+    "heldout_0.99": {
+      "step": 4300,
+      "training_wall_seconds": 18.197015900426777,
+      "training_cpu_seconds": 18.140625
+    },
+    "heldout_1.0": {
+      "step": 4900,
+      "training_wall_seconds": 20.744842100539245,
+      "training_cpu_seconds": 20.65625
+    }
+  },
+  "final": {
+    "step": 10000,
+    "elapsed": 43.86094620000222,
+    "training_wall_seconds": 42.2145850006782,
+    "training_cpu_seconds": 42.078125,
+    "train_loss": 9.999424719353556e-07,
+    "train_accuracy": 1.0,
+    "train_errors": 0,
+    "hidden_low": 0.484861820936203,
+    "hidden_high": 0.2874443531036377,
+    "hidden_variance": 12.807408332824707,
+    "constant_units": 0,
+    "preactivation_rms": 6.0867462158203125,
+    "heldout_loss": 1.6927318938542157e-05,
+    "heldout_accuracy": 1.0,
+    "heldout_errors": 0,
+    "weight_norms": {
+      "embedding.weight": 61.591678619384766,
+      "fc1.weight": 33.053348541259766,
+      "fc1.bias": 0.589455246925354,
+      "readout.weight": 12.039799690246582,
+      "readout.bias": 0.07568749785423279
+    },
+    "gradient_norms": {
+      "embedding.weight": 2.7981442940472334e-07,
+      "fc1.weight": 5.251453671917261e-07,
+      "fc1.bias": 2.8559949072359814e-08,
+      "readout.weight": 1.5201527503450052e-06,
+      "readout.bias": 1.3524931397057571e-08
+    },
+    "true_surrogate_gradient_cosine": 1.0000001192092896,
+    "true_gradient_norm": 3.824767645710381e-06,
+    "surrogate_gradient_norm": 3.824767645710381e-06
+  }
+}

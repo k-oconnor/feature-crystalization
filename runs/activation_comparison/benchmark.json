@@ -1,0 +1,62 @@
+{
+  "torch": "2.14.1+cpu",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "processor": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+  "threads": 1,
+  "batch": 1685,
+  "warmup": 30,
+  "updates_per_repeat": 300,
+  "rows": [
+    {
+      "activation": "relu",
+      "repeat": 0,
+      "milliseconds_per_update": 4.116880333264514
+    },
+    {
+      "activation": "clipped",
+      "repeat": 0,
+      "milliseconds_per_update": 5.132221333333291
+    },
+    {
+      "activation": "ste_clipped",
+      "repeat": 0,
+      "milliseconds_per_update": 4.0871360000649775
+    },
+    {
+      "activation": "clipped",
+      "repeat": 1,
+      "milliseconds_per_update": 5.073767666666147
+    },
+    {
+      "activation": "ste_clipped",
+      "repeat": 1,
+      "milliseconds_per_update": 4.078444333378381
+    },
+    {
+      "activation": "relu",
+      "repeat": 1,
+      "milliseconds_per_update": 4.054177333309781
+    },
+    {
+      "activation": "ste_clipped",
+      "repeat": 2,
+      "milliseconds_per_update": 4.07902733325803
+    },
+    {
+      "activation": "relu",
+      "repeat": 2,
+      "milliseconds_per_update": 4.048596666640758
+    },
+    {
+      "activation": "clipped",
+      "repeat": 2,
+      "milliseconds_per_update": 5.0679530000585755
+    }
+  ],
+  "median_ms": {
+    "relu": 4.054177333309781,
+    "clipped": 5.073767666666147,
+    "ste_clipped": 4.07902733325803
+  },
+  "scope": "Sequential full-batch CPU training updates, no evaluation or checkpoint IO; machine-specific benchmark, not a universal speed ranking."
+}

@@ -1,0 +1,14 @@
+{
+  "activation": "ste_clipped",
+  "seed": 4,
+  "lr": 0.03,
+  "init": "native",
+  "steps": 10000,
+  "out": "runs\\activation_comparison\\native_ste_clipped_lr0.03_s4",
+  "parameters": 46517,
+  "torch": "2.14.1+cpu",
+  "batch": "full",
+  "weight_decay": 0.03,
+  "threads": 1,
+  "split": "original seed-2 MLP split"
+}

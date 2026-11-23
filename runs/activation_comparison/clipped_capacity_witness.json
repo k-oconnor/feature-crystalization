@@ -1,0 +1,14 @@
+{
+  "source": "runs\\activation_comparison\\native_relu_lr0.03_s2\\step_010000.pt",
+  "source_sha256": "ada83ac07f2a839b5d3cff25809263721af053da43e01e57bbb5018f6ae40099",
+  "pairs": 2809,
+  "parameters": 46517,
+  "scale": 26.12018413543701,
+  "max_absolute_logit_difference": 1.9073486328125e-05,
+  "relu_parameter_norm": 69.90614764988723,
+  "clipped_parameter_norm": 332.1800021578559,
+  "relu_errors": 0,
+  "clipped_errors": 0,
+  "ste_errors": 0,
+  "claim": "Constructed same-width capacity witness on all 2809 modulo-53 inputs. Forward equivalence follows algebraically in real arithmetic; stored float32 model is exhaustively checked. This is not learned clipped generalization."
+}

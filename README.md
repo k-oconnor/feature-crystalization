@@ -520,6 +520,30 @@ python -m experiments.no_logit_ablation
 python -m analysis.plot_no_logit_ablation
 ```
 
+### Bounded neurons without logical constraints
+
+The [activation comparison](experiments/activation_comparison.py) separates the neuron question from symbolic interpretation. All models use the original shared 128-dimensional embedding, a free affine `256 -> 128` hidden layer, and a free linear `128 -> 53` output head: 46,517 parameters, unbounded embeddings, no tied biases, and no output clamp or logit conversion. The only activation choices are ReLU, clipped ReLU on `[0,1]` with its true derivative, and the same clipped forward values with an identity straight-through derivative.
+
+Thirty-six runs cross three paired initialization seeds (2/3/4), learning rates 0.003/0.03, and native versus calibrated initialization. Calibration uses training inputs without labels to give each hidden preactivation mean zero and standard deviation 0.5; exactly the same affine transformation is applied for all activations. Within each seed/initialization group every initial parameter tensor is identical. All runs reuse the original modulo-53 split, full-batch cross-entropy and AdamW weight decay 0.03 for 10,000 updates. This tests initialization robustness on one task/split, not general superiority across datasets.
+
+Metrics include first observed 99%/100% fit, training-only wall/CPU time, held-out accuracy, inactive/upper-saturated activations, constant units, preactivation RMS, weight/gradient norms, and the cosine between true and surrogate gradients on a fixed training probe. Evaluation is every 10 updates through 1,000, then every 100. Checkpoints retain optimizer state every 1,000 updates and at first threshold crossings. Missing fit times are censored, not recorded as successful fits at the budget limit. Concurrent-training wall times are not clean throughput comparisons.
+
+A separate serial CPU benchmark, run before launching the sweep, measured median full-batch update costs of 4.05 ms (ReLU), 5.07 ms (clipped ReLU), and 4.08 ms (straight-through clipped ReLU), using one CPU thread, 30 warmup updates, and three order-rotated blocks of 300 updates. This implementation/machine-specific result measures per-update cost, not time to reach a solution. [Benchmark data](runs/activation_comparison/benchmark.json).
+
+**Results: all 36 runs completed.** ReLU and clipped ReLU each reached and retained perfect training fit in 12/12 runs; straight-through clipping reached it in 0/12, ending at 33.7%–51.9% training accuracy. At learning rate 0.03, all six ReLU runs generalized perfectly by the end of 10,000 updates, while clipped ReLU remained below 1% held-out accuracy in every run across both learning rates. With native initialization and learning rate 0.03, first observed perfect fit occurred at update 20 for all three ReLU seeds and updates 40/40/50 for clipped ReLU. Calibrated initialization did not rescue straight-through fitting. For native initialization at learning rate 0.03, straight-through parameter norms grew to roughly 450–480, versus about 70 for ReLU, and true/surrogate gradient cosine fell to roughly 0.04–0.06. These are finite-budget findings on one split, not a general claim that clipped neurons cannot generalize or that other surrogate gradients cannot work.
+
+[Accuracy curves](runs/activation_comparison/curves.png), [fitting speed](runs/activation_comparison/fit_speed.png), [neuron dynamics](runs/activation_comparison/dynamics.png), and [per-run results](runs/activation_comparison/report.json).
+
+**Capacity witness.** A learned ReLU solution can be converted into a same-width clipped-neuron solution on this finite input domain. Choose `M` larger than every hidden ReLU activation over all 2,809 input pairs; divide hidden weights and biases by `M`, and multiply output weights by `M`. Then `clip(z/M, 0, 1) = ReLU(z)/M`, preserving logits in real arithmetic. The [construction](analysis/clipped_capacity_witness.py) used `M = 26.1202` and exhaustively verified zero errors for both clipped and straight-through forward models. Float32 logits differ by at most 0.0000191. This is a constructed capacity witness, not successful clipped-network training. Rescaling increases the parameter norm from 69.9 to 332.2, so it does not preserve the effect of weight decay; capacity and regularized optimization remain distinct. [Witness and provenance](runs/activation_comparison/clipped_capacity_witness.json).
+
+```bash
+python -m tests.test_activation_comparison
+python -m analysis.benchmark_activations
+python -m experiments.activation_comparison
+python -m analysis.activation_comparison
+python -m analysis.clipped_capacity_witness
+```
+
 **Attempt to induce a generalization gap.** We screened 64 runs across both architectures, two moderate widths, eight initialization seeds, and 16 or 32 training sequences. Every training subset contained all eight local neighborhoods. No run met the declared sustained-gap criterion: perfect training with at least 1% held-out or long-sequence error for five consecutive checks spanning 1,000 updates. At the 250-update evaluation resolution, 61 runs first showed perfect train and monitoring predictions at update 250; the other three did so at 500. One run had a short observed lag from 250 to 500. All final models passed a new 64-by-1,000 sequence validation set without errors. These results cover one nested dataset split and selected initialization schemes, not all possible settings. Consequently, no run qualified for the conditional 200k-update extension. See [protocol and findings](runs/rule30_gap/findings.txt), [all trial results](runs/rule30_gap/results.json), and [learning curves](runs/rule30_gap/gap_screen.png).
 
 - **MLP baseline:** the same shared recurrence with ReLU/sigmoid blocks. A learned 16-parameter Rule30 model is symbolically certified alongside the logic model.

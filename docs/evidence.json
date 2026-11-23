@@ -2,6 +2,781 @@
   "scope": "Selected tracked evidence; SHA256 hashes git-staged bytes after line-ending normalization.",
   "files": [
     {
+      "path": "runs/activation_comparison/benchmark.json",
+      "bytes": 1534,
+      "sha256": "0d6abc25236aa42930b74cba4ae9eb3aea44687114ef2b7644a9538a7e143bad"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.003_s2/config.json",
+      "bytes": 317,
+      "sha256": "590d4aebad937ab790767512a5f2f75a2f9ee9d432bb1647a1807d97eb8b524a"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.003_s2/metrics.jsonl",
+      "bytes": 169519,
+      "sha256": "7dd476221a8413cf003eb6bcdf0c60d39573c41ae6a57f33af9f7f0aa187d18e"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.003_s2/step_010000.pt",
+      "bytes": 570768,
+      "sha256": "7287fb4d5e235a1f0504e44343cd033d9b620b86b146dba7e64bfed4f9ccb7b6"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.003_s2/summary.json",
+      "bytes": 1862,
+      "sha256": "5e9fa59ac2a31a92f36d3a1aba3435e01089b48dd5f2aafade2a96efd4003430"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.003_s3/config.json",
+      "bytes": 317,
+      "sha256": "82291823d56fb3a017b7f32b584528d54f767921d8308fbe5a1d72e11b7c21f1"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.003_s3/metrics.jsonl",
+      "bytes": 169654,
+      "sha256": "1fd172b91eacdd5eedd201a35d0d69368aafef994f69b30fd4d9644464028907"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.003_s3/step_010000.pt",
+      "bytes": 570768,
+      "sha256": "6455dcb28096d178484221612fc7bf3ae21c167c3965782844f62d7042bf6e00"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.003_s3/summary.json",
+      "bytes": 1860,
+      "sha256": "84e4d34d07e07980cc35cc39b432dfc9e8bffacbfcdb1a51e71fd5684bc5283c"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.003_s4/config.json",
+      "bytes": 317,
+      "sha256": "9bb349ac916432e7892b43d307518e8668742dedc669243424dd389a6befadd4"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.003_s4/metrics.jsonl",
+      "bytes": 169655,
+      "sha256": "4da622261fcd5fc10d10e8ba95758a608cb9259523cbae3e6cbec7ae5d23c615"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.003_s4/step_010000.pt",
+      "bytes": 570768,
+      "sha256": "9d72f3b786eb465e87857fe17082f04f565f58baa798404f7f465f453d543587"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.003_s4/summary.json",
+      "bytes": 1854,
+      "sha256": "d6f62b495eec38cc1ae24132bf8af2de25b2a82f58546291c453dcf9b5d2ca15"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.03_s2/config.json",
+      "bytes": 315,
+      "sha256": "2c68842c1995953d382b0b01185d3e23babcac28d1795ae1eb6a70f6d0d2c2ee"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.03_s2/metrics.jsonl",
+      "bytes": 169494,
+      "sha256": "738b14a486e66cfd21680359fd1aa181c934cdba56dfb9f48d9cd31ea77040ff"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.03_s2/step_010000.pt",
+      "bytes": 570768,
+      "sha256": "1f7c3919c152fcb0ca76d6a8eb43dca6effb74e5388b51205ad0a842190b2196"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.03_s2/summary.json",
+      "bytes": 1853,
+      "sha256": "b0443c68d8c0de6d12d01cb4b8e91a4be1c89cf2bcf1eeb9e3783fc566139d41"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.03_s3/config.json",
+      "bytes": 315,
+      "sha256": "b598720ed4b59c506b44e623e5289832595edd1ef248074534f827b4c675ff06"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.03_s3/metrics.jsonl",
+      "bytes": 168377,
+      "sha256": "09e468339bc61504103f6f518ccca2367b2bfb65ef30b7f750d12f85f5437e9e"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.03_s3/step_010000.pt",
+      "bytes": 570768,
+      "sha256": "2ebb4e5ca262d1060360c25f27396da733374d05600ba70cf90e874f673141f5"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.03_s3/summary.json",
+      "bytes": 1858,
+      "sha256": "dbcac22c00c08da09de6f534f317132fd40c16c6f4e5fc0607162306d548f2df"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.03_s4/config.json",
+      "bytes": 315,
+      "sha256": "d33e3b21ab50b3a9d9fc0b773dbbfe5de3d69aa5eeb95aef5b71d14a79ab83c9"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.03_s4/metrics.jsonl",
+      "bytes": 169948,
+      "sha256": "f96e22a5cda0d0d4c97b65ad0d0c82d4204521153f74b8ef840044d855577ce7"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.03_s4/step_010000.pt",
+      "bytes": 570768,
+      "sha256": "d6d9d38185eae104adc0fd7a0626c8926c0d403d12047170f64d7bd673210eee"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_clipped_lr0.03_s4/summary.json",
+      "bytes": 1838,
+      "sha256": "a1b451f866c575cacef3868a6243ea02b540994a3803cd370036ee0fda52259d"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.003_s2/config.json",
+      "bytes": 311,
+      "sha256": "0d8756d19f325516b51f10d081ad79d3c0e3af58670941bc0a1ea5f115aa153b"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.003_s2/metrics.jsonl",
+      "bytes": 168973,
+      "sha256": "52817bd2d26b2383d8442a0d1630f8f24219f6890829bef9c6f879149695f791"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.003_s2/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "db2edc8503b72938157f175ad4a138f95cab900b4352ad1ca4526d9ed394f762"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.003_s2/summary.json",
+      "bytes": 1847,
+      "sha256": "c3f3a29bc51094d80b1088bc5b2ba344930715557781ecdbad8d8ebf71bd6ddd"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.003_s3/config.json",
+      "bytes": 311,
+      "sha256": "74565b15d4e1e29b4060d5c6cb00577c8802040c817f213d4c23ab48bdbd218d"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.003_s3/metrics.jsonl",
+      "bytes": 169515,
+      "sha256": "fd7a95acda63397e67946a8de706b4a9c7cac8545312d475712545c44b33c4ee"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.003_s3/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "e6b9a596574fe8a0f1dabcf2fbd9f95b57a93b8f436fd2bdec1f10c491758a18"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.003_s3/summary.json",
+      "bytes": 1854,
+      "sha256": "804227662547b92a084d7cd6ae50f05c0bb490234c769168d694ba0a0bae8aa5"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.003_s4/config.json",
+      "bytes": 311,
+      "sha256": "ee5877428a43d5442309a936359f52b0c96a400d5aa7052a357564062ffc32f0"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.003_s4/metrics.jsonl",
+      "bytes": 169332,
+      "sha256": "a9839ab983bdadeae5c8a3fa32957e015d423f7b11a6bdc76c50dba7607a5e7a"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.003_s4/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "28982d88efcf93dcfba8ea320e0305c8bed66d478e719f40c3d5e429a2da6ae8"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.003_s4/summary.json",
+      "bytes": 1850,
+      "sha256": "e39a326fa19c01cc7ba5fb3f93cfc6439c9a8ab4c1929c49dad9fdebddf4d787"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.03_s2/config.json",
+      "bytes": 309,
+      "sha256": "db2f65ace496cdfcfcf361708cc0b50c3f78391d5b4ff9099d9264bff73102c4"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.03_s2/metrics.jsonl",
+      "bytes": 169581,
+      "sha256": "0ade622027ec9e166a39c7ca744c9d6afbd27db5e11beaa39bd915310583e0ff"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.03_s2/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "d1a1988eb63b7e52fa7e6c7b85e66249a8aa57ae2864a2426017a997b3654807"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.03_s2/summary.json",
+      "bytes": 2111,
+      "sha256": "78f7f1d9b008f19b54ee3a1f57db35a249ba12ad5b5252d746b76b5a4fed4544"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.03_s3/config.json",
+      "bytes": 309,
+      "sha256": "53ff467ef51d7ddde676e03506e7dd76440cdb78f068392813c748fbd28b86d3"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.03_s3/metrics.jsonl",
+      "bytes": 168946,
+      "sha256": "91956822a2db4719efcd65ce8e0b822451de953560d6220490c5a7dc9337d80f"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.03_s3/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "204f29d61e6f67afaabf2b429bd89a85beff5f9820c6e170807799dbdc9ca0bb"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.03_s3/summary.json",
+      "bytes": 2116,
+      "sha256": "8dc8d0cbfd7c68903329603042b210e64f9b709b3a51a6658fb56a0c897f2968"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.03_s4/config.json",
+      "bytes": 309,
+      "sha256": "f92f8e4e10042688056b9db6f1bbb5a7fc29d7dbf42390ba21116301c0fb92d2"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.03_s4/metrics.jsonl",
+      "bytes": 168390,
+      "sha256": "9856c932ecd613f07682ff70501d7c1496bfbd299b067d4e80732ac2c2950d8d"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.03_s4/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "afd805b1238a5dd26124a30068715b371d4f5b828822671daeeb95d9fdbceffc"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_relu_lr0.03_s4/summary.json",
+      "bytes": 2115,
+      "sha256": "0e7aed03ab8be6abae35b4654c7dbf0753383d4e4bfc7ad18683666d7571fb53"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.003_s2/config.json",
+      "bytes": 325,
+      "sha256": "36084b5805b4cdd4229585f47fa0da44a1ff57b191821367d4775ed550427c2c"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.003_s2/metrics.jsonl",
+      "bytes": 167781,
+      "sha256": "6181d5aacca2a30a076aba281667de936fb836eee655daa5daba03f4829e50bf"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.003_s2/step_010000.pt",
+      "bytes": 570768,
+      "sha256": "ea27eb097028619a64aec2d59fd0c6435b793e971f44dc83630d9603862bed49"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.003_s2/summary.json",
+      "bytes": 1570,
+      "sha256": "468f39dafa4fcc29397dabe1a3034980251644e976ed528f77e90a45cac01ffe"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.003_s3/config.json",
+      "bytes": 325,
+      "sha256": "8e7f8eff6fbd600d042803d4a8bdb721ad574977ec46cb6245c359b919bb4422"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.003_s3/metrics.jsonl",
+      "bytes": 167697,
+      "sha256": "183036ecdf1e4a9fd986a5608b7e9298fc05ea70325633b30a589e73b29b9cf8"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.003_s3/step_010000.pt",
+      "bytes": 570768,
+      "sha256": "585643adcafc7af2c40373d947634bc38a4e064dc8f67f0d1a10ac5f9fe64804"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.003_s3/summary.json",
+      "bytes": 1567,
+      "sha256": "8aa78fac76a1e312e6ef22c194f97061bf09fca40ec85684c1b91024a9a9f36b"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.003_s4/config.json",
+      "bytes": 325,
+      "sha256": "5d534162a0c769aaab476f8ffd38d705069ae9f813e29e0e989498d54aa1a022"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.003_s4/metrics.jsonl",
+      "bytes": 167699,
+      "sha256": "9d5a263486c6fbe9bf37329abe6a40278c917412d36f1d16965ea7b9d17e54e5"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.003_s4/step_010000.pt",
+      "bytes": 570768,
+      "sha256": "573a0c32965b4dae40f5c3e2bf04c724bed9141fd43c98685aff971fdc6b948c"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.003_s4/summary.json",
+      "bytes": 1569,
+      "sha256": "8d0343f8768dbcc9a3cf406fa043809a385f7389ba1ba715702d27af05caf47f"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.03_s2/config.json",
+      "bytes": 323,
+      "sha256": "68ad17cb9bb89f59023af33f7001170e073c7e12e0a855f75212263c13fe2b7b"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.03_s2/metrics.jsonl",
+      "bytes": 167272,
+      "sha256": "205e73dd49786d4b96f50454f56648dcddd8b5c12e6d18450cd11d40bc49d5df"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.03_s2/step_010000.pt",
+      "bytes": 570768,
+      "sha256": "a4c55c546c6fa383a6414cd07f4955876ef632404187789ea1a6fd2a9421cfaf"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.03_s2/summary.json",
+      "bytes": 1566,
+      "sha256": "63f9ebd42b9d7497321df16451cf05447ed213dd48e34d21cfe2d59ae5033b35"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.03_s3/config.json",
+      "bytes": 323,
+      "sha256": "8af3c9fc97a6aa041ac9fcfc4796033fa97d94bd03a8fd90ec7d9d1c0aee5c60"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.03_s3/metrics.jsonl",
+      "bytes": 167215,
+      "sha256": "467f679f87983e0623497f675a168c07afe0591315df2f73646ec3440b271cfe"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.03_s3/step_010000.pt",
+      "bytes": 570768,
+      "sha256": "cda5d9a3cd1dcf690fa42a84b4ece48122d7eafbef71732cea4e24d95d85c3d5"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.03_s3/summary.json",
+      "bytes": 1570,
+      "sha256": "809cdee1f2b1329525d5d6f2f63c47abcbffa30c87727a30386e7ecd8e323d7b"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.03_s4/config.json",
+      "bytes": 323,
+      "sha256": "f52b25e001ed7c50618c2bf1fff3cc5c6cfdc370bc70fe5491f3d841c99a7fa6"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.03_s4/metrics.jsonl",
+      "bytes": 167304,
+      "sha256": "25a9779723ead18cacb9235e655ad574b37938afe3a7e5ffd2aeb81117ebacd0"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.03_s4/step_010000.pt",
+      "bytes": 570768,
+      "sha256": "b97b5cb9445ec02305a2092f7fb152dc82ee91543c341dbb2fc6420c00bd9d80"
+    },
+    {
+      "path": "runs/activation_comparison/calibrated_ste_clipped_lr0.03_s4/summary.json",
+      "bytes": 1566,
+      "sha256": "d62e1d9a5d696fd2c6193a111b2f824b28d6c1682fc5fe3ad80e535c928b0df4"
+    },
+    {
+      "path": "runs/activation_comparison/clipped_capacity_witness.json",
+      "bytes": 686,
+      "sha256": "b7e67dd8221009a1adc36e699df7b7ab93563f3cfc277b53e7292bd547c3ec44"
+    },
+    {
+      "path": "runs/activation_comparison/clipped_capacity_witness.pt",
+      "bytes": 189780,
+      "sha256": "662947f31ae733ce59cf79972cdff01153781e067359b4cf5fc6329324e11d57"
+    },
+    {
+      "path": "runs/activation_comparison/curves.pdf",
+      "bytes": 41531,
+      "sha256": "2059277450fbacb2416638160fcfcd68a1344d7125c9979835f8d2b0686e151e"
+    },
+    {
+      "path": "runs/activation_comparison/curves.png",
+      "bytes": 301668,
+      "sha256": "db159f7d00c4fb79fe42bf3338ae703ef65e52e19dbcf8acaf6ffa0b8b096b9d"
+    },
+    {
+      "path": "runs/activation_comparison/dynamics.pdf",
+      "bytes": 40259,
+      "sha256": "4ca8bb1e6fe8948db73f7ce0d3e0bd88dcf0d1cf559843686882fff7b1616e6e"
+    },
+    {
+      "path": "runs/activation_comparison/dynamics.png",
+      "bytes": 277143,
+      "sha256": "a0aa5975057e543cd2d609cfdf7ed6fcdf20b069f154cdcaf27d90ca3b2d250d"
+    },
+    {
+      "path": "runs/activation_comparison/fit_speed.pdf",
+      "bytes": 20777,
+      "sha256": "ed220ce8c5511392009579084b96d154c782fa2596fbac96568fbefd4bb34ae8"
+    },
+    {
+      "path": "runs/activation_comparison/fit_speed.png",
+      "bytes": 98189,
+      "sha256": "e204b944fe816c6a5c26d2ab495a94244449aa306e68c96c23921a98400d8cbc"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.003_s2/config.json",
+      "bytes": 309,
+      "sha256": "85611d8eef9fe64a4eda2829ef6de7aa046a42c2cff8603fdf49b96749f6a135"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.003_s2/metrics.jsonl",
+      "bytes": 169439,
+      "sha256": "7c374b40f688366c50e8db6b0b1ced44f17911947682dfc3b58d75fa14365a93"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.003_s2/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "5728b222ebdde60b1a7685a10118470698e2cffbece9aa5d4a4657c1cd5c5c31"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.003_s2/summary.json",
+      "bytes": 1850,
+      "sha256": "729cfd3d4c2c32b903b34ccff1552199843fd65dde550782aeb3c83510ba6e14"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.003_s3/config.json",
+      "bytes": 309,
+      "sha256": "d87fa5fa3fa23cd0e6702bfa912d72a716a50f45d976399bf04bbba5cad26d48"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.003_s3/metrics.jsonl",
+      "bytes": 169754,
+      "sha256": "91acf37345435b98ee942e613cb68485d633283c86a1b3f83bd15732a3fca2d8"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.003_s3/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "44d3f9c0d3d0d3fa1f4115dd5c212806795306a06da3f374a83fe2581fa1f63a"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.003_s3/summary.json",
+      "bytes": 1838,
+      "sha256": "d59d0f30ea41a117b2729ac6d940b0e56ef10aba697814a69b2b71645d0b26e6"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.003_s4/config.json",
+      "bytes": 309,
+      "sha256": "802061503d994df8d160fcbc89da04b00f5c9d2e0ad1b1134093575b31a17459"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.003_s4/metrics.jsonl",
+      "bytes": 169744,
+      "sha256": "8b8c6b3fc9e7e32c9293b24ac93b22777dc1269e2732e0a6505b6344eb50e3e5"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.003_s4/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "b6345e3eb506f189f7718a9e978401843c9709521e7f8246e9f5fd2df7f07345"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.003_s4/summary.json",
+      "bytes": 1852,
+      "sha256": "31a1870fe77d0c57bf8d20ecc02c7cd2e1261e16e27dd449fb0b8fdf82750d8a"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.03_s2/config.json",
+      "bytes": 307,
+      "sha256": "9aa0b793407c9af28f2cb77b8eb872a7b0fcba6bc18df235f1a289ef1f89ed6d"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.03_s2/metrics.jsonl",
+      "bytes": 169309,
+      "sha256": "5dd25ff1dba40e0fe5f1c0ec10fec1ff3d8b13c145fcf2f7f999f9975f9b1278"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.03_s2/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "8fbc7618ccf7282fd13d9e06d36dceeee3cdc3f71e56fb0476cb593a98777bbb"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.03_s2/summary.json",
+      "bytes": 1835,
+      "sha256": "f63c0230eae8cec0c1a8ae54c837d2eff513007b8dec9c840f1c368d0980e8bf"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.03_s3/config.json",
+      "bytes": 307,
+      "sha256": "2229566651fc107603ce39cb84e346f63042e2ef9b2ebf56edaa98d571702ed0"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.03_s3/metrics.jsonl",
+      "bytes": 169093,
+      "sha256": "44f1b4478ea3d1c19cf5f75ea4890fc693614d96c2fad1c228f5049d40aef1ac"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.03_s3/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "7ede8837a3c405fabb8f50bed6a91c41ca3b521419cd7f4fc9ad8fb711a1e6cf"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.03_s3/summary.json",
+      "bytes": 1851,
+      "sha256": "04cd190f2eb5e1e9e17ab0a7d1ea6b0be1e7149bf5a9461d8d07d6a330ac816c"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.03_s4/config.json",
+      "bytes": 307,
+      "sha256": "70a937468f9042874175392a90d2da700b7babd242b56f0f4f190527db24b1e3"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.03_s4/metrics.jsonl",
+      "bytes": 170157,
+      "sha256": "875c20ebb8c4f0ab332fd3ee8dd1f924dba99af158bb8408ededb3863feea9a5"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.03_s4/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "23d7fcd6d0aafa2225e8906094dcf8b2e1a23d1827c508cc97275d4a9d379ca2"
+    },
+    {
+      "path": "runs/activation_comparison/native_clipped_lr0.03_s4/summary.json",
+      "bytes": 1846,
+      "sha256": "4f14fdec2d4ae36f60d4231fd6cd9546710c69e8a9926c9b5eed05a1adff9793"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.003_s2/config.json",
+      "bytes": 303,
+      "sha256": "a856f974f121f68dadd6db4d38ff5e248c24c95b963319051652ff7fdcfbc427"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.003_s2/metrics.jsonl",
+      "bytes": 168831,
+      "sha256": "857d78fe61b8a2f4d9043783da143f8f68f38d1a15593c8d39b45a2ead65b9a0"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.003_s2/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "0d74a4f281e51bfca51d6f6b2c8ae1187d9eba8d02401354db91f5a828e9efcc"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.003_s2/summary.json",
+      "bytes": 1844,
+      "sha256": "bad2843b09615a428dca4b4667eed1cac4b4af5bc19f1c22a2dc721a8dd9229f"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.003_s3/config.json",
+      "bytes": 303,
+      "sha256": "425a1971bf92b2c909e3667ed42b6805b878c236f9937fccb1cadb4efbee5b47"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.003_s3/metrics.jsonl",
+      "bytes": 169240,
+      "sha256": "c295ea3187e34a1c9be946e756d338e9396dd30ff84258007139044b0d07052a"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.003_s3/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "b2cd6896780f9a7c9ef941ddb6ce21c41a3ce13046539f108776bb2ca90a14ba"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.003_s3/summary.json",
+      "bytes": 1835,
+      "sha256": "6d4425af1982b9acdc4d81e66043fe55cf1df43efb0268e2d80bee87424907c9"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.003_s4/config.json",
+      "bytes": 303,
+      "sha256": "0cf1ff33d9dc07b184d1117077b381f2f83df6b50e5709325a822c5eb3508207"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.003_s4/metrics.jsonl",
+      "bytes": 170111,
+      "sha256": "f10348a9781775d9424244c5a8bebb3bb0e67ac96567fdb875bec28504a4b15a"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.003_s4/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "99e8d3c5c1efa93b635e73f32b2940e35327b7a8c498827b19235f74b57a29f3"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.003_s4/summary.json",
+      "bytes": 1832,
+      "sha256": "371cd7914605cf4b5eb98f2a453a91e0255d085d807aab21b3bf971743df5bda"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.03_s2/config.json",
+      "bytes": 301,
+      "sha256": "5b8d28fcee3410c9f4820fbd554e5f6b532381af7bd3e6794c881f90fbee4572"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.03_s2/metrics.jsonl",
+      "bytes": 169778,
+      "sha256": "56e3be52d5fbfc6f90a1dbe544d8689ed10e98649eaacd609e6260fe9ad6483e"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.03_s2/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "ada83ac07f2a839b5d3cff25809263721af053da43e01e57bbb5018f6ae40099"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.03_s2/summary.json",
+      "bytes": 2107,
+      "sha256": "0575b2ca6ca1f92e6a44b6bc2f64e47465d3247b5ce6cfb36ca607c45fccbc99"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.03_s3/config.json",
+      "bytes": 301,
+      "sha256": "2d93e38dbd8d28560211b46095d17110edb1cb82918b3481c13699caf42eaffb"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.03_s3/metrics.jsonl",
+      "bytes": 168756,
+      "sha256": "39444b8e1281ce9ad7e455c006814a7c31c7ec2dee25d2763e904f18fcc94803"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.03_s3/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "6d49cb670e4a80576da74ec150a81f0c15ff480b3716e1139d253cba8c1e0573"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.03_s3/summary.json",
+      "bytes": 2101,
+      "sha256": "a385665a7c437b57f485ca8e8268976a54b8b6f6c5c25ca6fb4d1896aae0ab13"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.03_s4/config.json",
+      "bytes": 301,
+      "sha256": "f70976c45b9bc7d7bdc69d51a06aa2c9535ab5a17bad5f95dc3e9c9db0dd55f4"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.03_s4/metrics.jsonl",
+      "bytes": 168729,
+      "sha256": "19487bf03bccd0a4736799beeb994d6ed29f4182b1d3f8a8e58cc4a114005782"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.03_s4/step_010000.pt",
+      "bytes": 570704,
+      "sha256": "5b51c63e45b181147db1d7d839398d108d776b07f02183759cce7c9ba2d6336f"
+    },
+    {
+      "path": "runs/activation_comparison/native_relu_lr0.03_s4/summary.json",
+      "bytes": 2104,
+      "sha256": "f3d3e01012ada7f2165274d6039a7ce1c38d7c18d1a097e4e3742f239149d5df"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.003_s2/config.json",
+      "bytes": 317,
+      "sha256": "df00fb47437f662401be86f35bd130c141886704844f089c189f4227f888314e"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.003_s2/metrics.jsonl",
+      "bytes": 167754,
+      "sha256": "6989e9eefdf4115dce989e30152114c10d58489e68039a8d6f43c6a09bf3ac9e"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.003_s2/step_010000.pt",
+      "bytes": 570768,
+      "sha256": "0c5a1528b625db19a926b922a3769b9cbd542c39e60bd25fc08314d64235f5ef"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.003_s2/summary.json",
+      "bytes": 1566,
+      "sha256": "4e947eb0f99567eae3d53248929fc67dbf90776e33e09ab157bdfe982bf05821"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.003_s3/config.json",
+      "bytes": 317,
+      "sha256": "bd5f0ab61bfdbe3d1484a10cb25164c13f3aeeff515d72146cfc36f039e5ad68"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.003_s3/metrics.jsonl",
+      "bytes": 167686,
+      "sha256": "285451755f2f12e30a52c589461c592458f66d9c06a2dfb32455e32d1cdf5537"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.003_s3/step_010000.pt",
+      "bytes": 570768,
+      "sha256": "2035c113e5950959dba2cfa7a3ea8cbaf2dc627ca51eda2f9306dde8270b9d1c"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.003_s3/summary.json",
+      "bytes": 1562,
+      "sha256": "583f3830b783c26578197425985b6090389bfbf2a17cec6d8de149520e6b087c"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.003_s4/config.json",
+      "bytes": 317,
+      "sha256": "bb934839d38f15c4711325a04b63dd8d487a61b99f1a72cbfb719ae3c7c4c969"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.003_s4/metrics.jsonl",
+      "bytes": 167748,
+      "sha256": "043370fc5b8b9dbb1cf2c504b63d6e822f346e68ec7ea7137cd28b45af519da4"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.003_s4/step_010000.pt",
+      "bytes": 570768,
+      "sha256": "d463675635b38f2f55c030fa836b53ba8514121d07aac01ec319a47cff32f966"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.003_s4/summary.json",
+      "bytes": 1580,
+      "sha256": "d95995e91ccb906f277f12e821513565584662e9ece868aba3c737e7a6a49bd3"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.03_s2/config.json",
+      "bytes": 315,
+      "sha256": "04a986258e8f6b51cfa74995a9d3c72397d0adb8077c39dee46bdcba13beef06"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.03_s2/metrics.jsonl",
+      "bytes": 167257,
+      "sha256": "9838006e7b2b25d8ab6d598dc13a2f357869ec316bcecc09e8c95fe642d030a1"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.03_s2/step_010000.pt",
+      "bytes": 570768,
+      "sha256": "dbde4a8701d3662930bc7c8ede85912988d1dc4043824f00e6eea7555df90eeb"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.03_s2/summary.json",
+      "bytes": 1562,
+      "sha256": "d38983a6629d3b5abbab986381be1b637d4f7efd6d947efc313a0bc2dc795910"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.03_s3/config.json",
+      "bytes": 315,
+      "sha256": "824d9263f26640de16e7093817cc0b4a974b63574a118dd1d0e7131b374870c2"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.03_s3/metrics.jsonl",
+      "bytes": 167316,
+      "sha256": "76048c0094070f02dcd80cc5391c00db268422967a66b5032cb0fdb313bb9f22"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.03_s3/step_010000.pt",
+      "bytes": 570768,
+      "sha256": "25c5e852ffb40bda709da2a2036c53a4eddd1fc5d9297d8023883250b878848e"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.03_s3/summary.json",
+      "bytes": 1558,
+      "sha256": "a28fd4830347bca766fa9bd570acd36ece6edb679d65f3a436ea5689b52ccb6b"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.03_s4/config.json",
+      "bytes": 315,
+      "sha256": "799caeccb6ee1ab52849c1bb5acfd65f3ef995879e5894e607abb451fa99832e"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.03_s4/metrics.jsonl",
+      "bytes": 167418,
+      "sha256": "00f68d3e9e46cb7c905274b3ada36e843b63b2c979893b8dffd11410808caee8"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.03_s4/step_010000.pt",
+      "bytes": 570768,
+      "sha256": "8dbe8c9cba2b5c4faa0ba80ac427a2681e554f1eb90118a2df9d9cd536f96606"
+    },
+    {
+      "path": "runs/activation_comparison/native_ste_clipped_lr0.03_s4/summary.json",
+      "bytes": 1560,
+      "sha256": "bcbaaccad361ed8d9cd0ad38c1f28c932473f1c5960bdb3372c3bf32a4f3f9aa"
+    },
+    {
+      "path": "runs/activation_comparison/plan.json",
+      "bytes": 8046,
+      "sha256": "a776cb6fd7ea90cf4329978143ac5bec7e1aa7e43a129999fddad7be0d130771"
+    },
+    {
+      "path": "runs/activation_comparison/report.json",
+      "bytes": 68805,
+      "sha256": "30a3f05d133122977ae196ad2edbbad6a30b550b04634078af3f824b0a59adf6"
+    },
+    {
       "path": "runs/feature_learning/confirmation.json",
       "bytes": 2110,
       "sha256": "2a93f3037fed64c8e597fdf0748f55130257450888b0a0ee6b91f34ff3e96ab1"

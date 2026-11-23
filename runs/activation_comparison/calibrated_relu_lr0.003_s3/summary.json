@@ -1,0 +1,62 @@
+{
+  "config": {
+    "activation": "relu",
+    "seed": 3,
+    "lr": 0.003,
+    "init": "calibrated",
+    "steps": 10000,
+    "out": "runs\\activation_comparison\\calibrated_relu_lr0.003_s3",
+    "parameters": 46517,
+    "torch": "2.14.1+cpu",
+    "batch": "full",
+    "weight_decay": 0.03,
+    "threads": 1,
+    "split": "original seed-2 MLP split"
+  },
+  "first_observed": {
+    "train_0.99": {
+      "step": 60,
+      "training_wall_seconds": 0.25156980007886887,
+      "training_cpu_seconds": 0.234375
+    },
+    "train_1.0": {
+      "step": 60,
+      "training_wall_seconds": 0.25156980007886887,
+      "training_cpu_seconds": 0.234375
+    }
+  },
+  "final": {
+    "step": 10000,
+    "elapsed": 43.95337590001873,
+    "training_wall_seconds": 42.326379098027246,
+    "training_cpu_seconds": 41.921875,
+    "train_loss": 2.47558773480705e-06,
+    "train_accuracy": 1.0,
+    "train_errors": 0,
+    "hidden_low": 0.49138540029525757,
+    "hidden_high": 0.39540523290634155,
+    "hidden_variance": 7.108330726623535,
+    "constant_units": 0,
+    "preactivation_rms": 4.467051029205322,
+    "heldout_loss": 6.8189849853515625,
+    "heldout_accuracy": 0.1841637010676157,
+    "heldout_errors": 917,
+    "weight_norms": {
+      "embedding.weight": 72.4262466430664,
+      "fc1.weight": 34.653175354003906,
+      "fc1.bias": 1.5316150188446045,
+      "readout.weight": 22.754741668701172,
+      "readout.bias": 0.42637836933135986
+    },
+    "gradient_norms": {
+      "embedding.weight": 5.351113259166596e-07,
+      "fc1.weight": 1.2499659760578652e-06,
+      "fc1.bias": 6.52333369544067e-08,
+      "readout.weight": 1.8409214135317598e-06,
+      "readout.bias": 1.3219301209232981e-08
+    },
+    "true_surrogate_gradient_cosine": 1.0000001192092896,
+    "true_gradient_norm": 8.518528375134338e-06,
+    "surrogate_gradient_norm": 8.518528375134338e-06
+  }
+}

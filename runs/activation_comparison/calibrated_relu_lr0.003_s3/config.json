@@ -1,0 +1,14 @@
+{
+  "activation": "relu",
+  "seed": 3,
+  "lr": 0.003,
+  "init": "calibrated",
+  "steps": 10000,
+  "out": "runs\\activation_comparison\\calibrated_relu_lr0.003_s3",
+  "parameters": 46517,
+  "torch": "2.14.1+cpu",
+  "batch": "full",
+  "weight_decay": 0.03,
+  "threads": 1,
+  "split": "original seed-2 MLP split"
+}

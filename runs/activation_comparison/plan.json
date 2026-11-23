@@ -1,0 +1,297 @@
+{
+  "configs": [
+    {
+      "activation": "relu",
+      "seed": 2,
+      "lr": 0.003,
+      "init": "native",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\native_relu_lr0.003_s2"
+    },
+    {
+      "activation": "clipped",
+      "seed": 2,
+      "lr": 0.003,
+      "init": "native",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\native_clipped_lr0.003_s2"
+    },
+    {
+      "activation": "ste_clipped",
+      "seed": 2,
+      "lr": 0.003,
+      "init": "native",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\native_ste_clipped_lr0.003_s2"
+    },
+    {
+      "activation": "relu",
+      "seed": 2,
+      "lr": 0.03,
+      "init": "native",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\native_relu_lr0.03_s2"
+    },
+    {
+      "activation": "clipped",
+      "seed": 2,
+      "lr": 0.03,
+      "init": "native",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\native_clipped_lr0.03_s2"
+    },
+    {
+      "activation": "ste_clipped",
+      "seed": 2,
+      "lr": 0.03,
+      "init": "native",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\native_ste_clipped_lr0.03_s2"
+    },
+    {
+      "activation": "relu",
+      "seed": 3,
+      "lr": 0.003,
+      "init": "native",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\native_relu_lr0.003_s3"
+    },
+    {
+      "activation": "clipped",
+      "seed": 3,
+      "lr": 0.003,
+      "init": "native",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\native_clipped_lr0.003_s3"
+    },
+    {
+      "activation": "ste_clipped",
+      "seed": 3,
+      "lr": 0.003,
+      "init": "native",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\native_ste_clipped_lr0.003_s3"
+    },
+    {
+      "activation": "relu",
+      "seed": 3,
+      "lr": 0.03,
+      "init": "native",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\native_relu_lr0.03_s3"
+    },
+    {
+      "activation": "clipped",
+      "seed": 3,
+      "lr": 0.03,
+      "init": "native",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\native_clipped_lr0.03_s3"
+    },
+    {
+      "activation": "ste_clipped",
+      "seed": 3,
+      "lr": 0.03,
+      "init": "native",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\native_ste_clipped_lr0.03_s3"
+    },
+    {
+      "activation": "relu",
+      "seed": 4,
+      "lr": 0.003,
+      "init": "native",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\native_relu_lr0.003_s4"
+    },
+    {
+      "activation": "clipped",
+      "seed": 4,
+      "lr": 0.003,
+      "init": "native",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\native_clipped_lr0.003_s4"
+    },
+    {
+      "activation": "ste_clipped",
+      "seed": 4,
+      "lr": 0.003,
+      "init": "native",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\native_ste_clipped_lr0.003_s4"
+    },
+    {
+      "activation": "relu",
+      "seed": 4,
+      "lr": 0.03,
+      "init": "native",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\native_relu_lr0.03_s4"
+    },
+    {
+      "activation": "clipped",
+      "seed": 4,
+      "lr": 0.03,
+      "init": "native",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\native_clipped_lr0.03_s4"
+    },
+    {
+      "activation": "ste_clipped",
+      "seed": 4,
+      "lr": 0.03,
+      "init": "native",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\native_ste_clipped_lr0.03_s4"
+    },
+    {
+      "activation": "relu",
+      "seed": 2,
+      "lr": 0.003,
+      "init": "calibrated",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\calibrated_relu_lr0.003_s2"
+    },
+    {
+      "activation": "clipped",
+      "seed": 2,
+      "lr": 0.003,
+      "init": "calibrated",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\calibrated_clipped_lr0.003_s2"
+    },
+    {
+      "activation": "ste_clipped",
+      "seed": 2,
+      "lr": 0.003,
+      "init": "calibrated",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\calibrated_ste_clipped_lr0.003_s2"
+    },
+    {
+      "activation": "relu",
+      "seed": 2,
+      "lr": 0.03,
+      "init": "calibrated",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\calibrated_relu_lr0.03_s2"
+    },
+    {
+      "activation": "clipped",
+      "seed": 2,
+      "lr": 0.03,
+      "init": "calibrated",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\calibrated_clipped_lr0.03_s2"
+    },
+    {
+      "activation": "ste_clipped",
+      "seed": 2,
+      "lr": 0.03,
+      "init": "calibrated",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\calibrated_ste_clipped_lr0.03_s2"
+    },
+    {
+      "activation": "relu",
+      "seed": 3,
+      "lr": 0.003,
+      "init": "calibrated",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\calibrated_relu_lr0.003_s3"
+    },
+    {
+      "activation": "clipped",
+      "seed": 3,
+      "lr": 0.003,
+      "init": "calibrated",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\calibrated_clipped_lr0.003_s3"
+    },
+    {
+      "activation": "ste_clipped",
+      "seed": 3,
+      "lr": 0.003,
+      "init": "calibrated",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\calibrated_ste_clipped_lr0.003_s3"
+    },
+    {
+      "activation": "relu",
+      "seed": 3,
+      "lr": 0.03,
+      "init": "calibrated",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\calibrated_relu_lr0.03_s3"
+    },
+    {
+      "activation": "clipped",
+      "seed": 3,
+      "lr": 0.03,
+      "init": "calibrated",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\calibrated_clipped_lr0.03_s3"
+    },
+    {
+      "activation": "ste_clipped",
+      "seed": 3,
+      "lr": 0.03,
+      "init": "calibrated",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\calibrated_ste_clipped_lr0.03_s3"
+    },
+    {
+      "activation": "relu",
+      "seed": 4,
+      "lr": 0.003,
+      "init": "calibrated",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\calibrated_relu_lr0.003_s4"
+    },
+    {
+      "activation": "clipped",
+      "seed": 4,
+      "lr": 0.003,
+      "init": "calibrated",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\calibrated_clipped_lr0.003_s4"
+    },
+    {
+      "activation": "ste_clipped",
+      "seed": 4,
+      "lr": 0.003,
+      "init": "calibrated",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\calibrated_ste_clipped_lr0.003_s4"
+    },
+    {
+      "activation": "relu",
+      "seed": 4,
+      "lr": 0.03,
+      "init": "calibrated",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\calibrated_relu_lr0.03_s4"
+    },
+    {
+      "activation": "clipped",
+      "seed": 4,
+      "lr": 0.03,
+      "init": "calibrated",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\calibrated_clipped_lr0.03_s4"
+    },
+    {
+      "activation": "ste_clipped",
+      "seed": 4,
+      "lr": 0.03,
+      "init": "calibrated",
+      "steps": 10000,
+      "out": "runs\\activation_comparison\\calibrated_ste_clipped_lr0.03_s4"
+    }
+  ],
+  "hypothesis": "Bounded forward activations and identity surrogate derivatives may alter fit, generalization and weight growth independently of logic semantics.",
+  "matched": "Same 46,517-parameter embedding/affine/ReLU-width/linear-head architecture; free biases, unbounded embedding, raw output logits; identical initial tensors within each seed/init group.",
+  "calibration": "Training inputs only: each hidden preactivation mean zero, standard deviation 0.5, same transformation for all activations.",
+  "timing": "Concurrent runs: training wall and process CPU times exclude evaluation/checkpointing. Use separate isolated benchmark for per-update cost.",
+  "interpretation": "Three paired initialization seeds, one shared data split and one task. Censored first-fit times remain missing rather than treating budget as success."
+}
