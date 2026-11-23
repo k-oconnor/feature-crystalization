@@ -481,6 +481,15 @@ python -m experiments.mlp_grokking_control --mode comprehension
 python -m analysis.plot_mlp_grokking_control
 ```
 
+**Logic comparison (running).** The [logic runner](experiments/logic_grokking_control.py) reuses the exact saved modulo-53 split and shared 128-dimensional embedding initialization. Sigmoid bounds embedding values before a 256-input, 128-clause AND layer and 53 OR heads; truth outputs convert to logits for cross-entropy. This gives 46,336 trainable parameters versus the MLP's 46,517. It uses true clamp gradients, full-batch AdamW, and no connectivity search or supervised initialization. The representation interface and output transformation differ explicitly from the MLP; this is an architecture comparison, not an otherwise identical computation.
+
+The first screen crosses clause initialization scales 0.006/0.012, learning rates 0.0003/0.003/0.03, and weight decays 0.03/5, with seed 2 and 10,000 updates per setting. Signed head weights have initial mass 2. Metrics include hidden/output saturation so optimization failure can be distinguished from fitting without generalization. Checkpoints retain optimizer state every 1,000 updates. This budget is a learnability screen, not a negative grokking result. Held-out monitoring is exploratory; promising configurations need independent seeds and splits.
+
+```bash
+python -m experiments.logic_grokking_control
+python -m analysis.plot_logic_grokking_control
+```
+
 **Attempt to induce a generalization gap.** We screened 64 runs across both architectures, two moderate widths, eight initialization seeds, and 16 or 32 training sequences. Every training subset contained all eight local neighborhoods. No run met the declared sustained-gap criterion: perfect training with at least 1% held-out or long-sequence error for five consecutive checks spanning 1,000 updates. At the 250-update evaluation resolution, 61 runs first showed perfect train and monitoring predictions at update 250; the other three did so at 500. One run had a short observed lag from 250 to 500. All final models passed a new 64-by-1,000 sequence validation set without errors. These results cover one nested dataset split and selected initialization schemes, not all possible settings. Consequently, no run qualified for the conditional 200k-update extension. See [protocol and findings](runs/rule30_gap/findings.txt), [all trial results](runs/rule30_gap/results.json), and [learning curves](runs/rule30_gap/gap_screen.png).
 
 - **MLP baseline:** the same shared recurrence with ReLU/sigmoid blocks. A learned 16-parameter Rule30 model is symbolically certified alongside the logic model.

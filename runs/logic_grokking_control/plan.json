@@ -1,0 +1,103 @@
+{
+  "configs": [
+    {
+      "seed": 2,
+      "scale": 0.006,
+      "lr": 0.0003,
+      "wd": 0.03,
+      "steps": 10000,
+      "out": "runs\\logic_grokking_control\\run_00"
+    },
+    {
+      "seed": 2,
+      "scale": 0.006,
+      "lr": 0.0003,
+      "wd": 5.0,
+      "steps": 10000,
+      "out": "runs\\logic_grokking_control\\run_01"
+    },
+    {
+      "seed": 2,
+      "scale": 0.006,
+      "lr": 0.003,
+      "wd": 0.03,
+      "steps": 10000,
+      "out": "runs\\logic_grokking_control\\run_02"
+    },
+    {
+      "seed": 2,
+      "scale": 0.006,
+      "lr": 0.003,
+      "wd": 5.0,
+      "steps": 10000,
+      "out": "runs\\logic_grokking_control\\run_03"
+    },
+    {
+      "seed": 2,
+      "scale": 0.006,
+      "lr": 0.03,
+      "wd": 0.03,
+      "steps": 10000,
+      "out": "runs\\logic_grokking_control\\run_04"
+    },
+    {
+      "seed": 2,
+      "scale": 0.006,
+      "lr": 0.03,
+      "wd": 5.0,
+      "steps": 10000,
+      "out": "runs\\logic_grokking_control\\run_05"
+    },
+    {
+      "seed": 2,
+      "scale": 0.012,
+      "lr": 0.0003,
+      "wd": 0.03,
+      "steps": 10000,
+      "out": "runs\\logic_grokking_control\\run_06"
+    },
+    {
+      "seed": 2,
+      "scale": 0.012,
+      "lr": 0.0003,
+      "wd": 5.0,
+      "steps": 10000,
+      "out": "runs\\logic_grokking_control\\run_07"
+    },
+    {
+      "seed": 2,
+      "scale": 0.012,
+      "lr": 0.003,
+      "wd": 0.03,
+      "steps": 10000,
+      "out": "runs\\logic_grokking_control\\run_08"
+    },
+    {
+      "seed": 2,
+      "scale": 0.012,
+      "lr": 0.003,
+      "wd": 5.0,
+      "steps": 10000,
+      "out": "runs\\logic_grokking_control\\run_09"
+    },
+    {
+      "seed": 2,
+      "scale": 0.012,
+      "lr": 0.03,
+      "wd": 0.03,
+      "steps": 10000,
+      "out": "runs\\logic_grokking_control\\run_10"
+    },
+    {
+      "seed": 2,
+      "scale": 0.012,
+      "lr": 0.03,
+      "wd": 5.0,
+      "steps": 10000,
+      "out": "runs\\logic_grokking_control\\run_11"
+    }
+  ],
+  "purpose": "Exploratory learnability screen, not a negative test of grokking at 10k steps.",
+  "comparison": "Same split, targets, shared embedding dimensions, full batch, AdamW; logic needs bounded inputs and truth-to-logit output conversion.",
+  "selection": "Heldout is monitored for exploration; not an untouched final test. Confirm promising settings across fresh seeds/splits."
+}
