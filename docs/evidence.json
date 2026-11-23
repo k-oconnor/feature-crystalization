@@ -867,6 +867,11 @@
       "sha256": "502dfae145fb057c7cd77921bb1cc687c2fdd4f7067b45b093b30cc60ddb99c8"
     },
     {
+      "path": "runs/cnf_comparison/cnf_native_temperature_ce_guard/step_045000.pt",
+      "bytes": 566728,
+      "sha256": "d53eaa432f16d707a6f15dcec4924d8d8e7f0d27e701aa19485ee5acdebb6517"
+    },
+    {
       "path": "runs/cnf_comparison/cnf_native_temperature_ce_guard/step_050000.pt",
       "bytes": 566728,
       "sha256": "a1b4a80a9504c59f13c4e2ff3a46446a2bbf200503955e48a20775564e27d7a4"
@@ -910,6 +915,26 @@
       "path": "runs/cnf_comparison/verification.json",
       "bytes": 6134,
       "sha256": "c9fb063ad5d297d64264c8de8059a41e38276c5466375e09fedb518410c7a48f"
+    },
+    {
+      "path": "runs/cnf_extended/cnf_native_guard_s2/config.json",
+      "bytes": 645,
+      "sha256": "a27145cf6dff1949bc64759eb9a1b8cde4963ff9193324198ce19de892275f31"
+    },
+    {
+      "path": "runs/cnf_extended/cnf_native_guard_s3/config.json",
+      "bytes": 634,
+      "sha256": "322527e3c4d002c378dbde73ccb757a06ab97c1e47ae0cfbe3ff9a6acd694d53"
+    },
+    {
+      "path": "runs/cnf_extended/cnf_native_guard_s4/config.json",
+      "bytes": 634,
+      "sha256": "59093f3d163dda120e8445fd4d457ea120fc4491f56c7a3b1c4aef7666ad9649"
+    },
+    {
+      "path": "runs/cnf_extended/plan.json",
+      "bytes": 2450,
+      "sha256": "a75624961757db3904f08e477685b50451bc51573a9808e530835328a114ade1"
     },
     {
       "path": "runs/cnf_replication/cnf_native_guard_s3/config.json",

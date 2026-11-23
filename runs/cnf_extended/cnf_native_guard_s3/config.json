@@ -1,0 +1,22 @@
+{
+  "seed": 3,
+  "initialization": "standard",
+  "gradient": "true",
+  "loss": "temperature_ce_guard",
+  "lr": 0.0003,
+  "normal_form": "cnf",
+  "polarity": "native",
+  "output_guard": "below_zero",
+  "steps": 500000,
+  "checkpoint_every": 10000,
+  "out": "runs\\cnf_extended\\cnf_native_guard_s3",
+  "parameters": 46336,
+  "torch": "2.14.1+cpu",
+  "weight_decay": 0.03,
+  "batch": "full",
+  "temperature": 0.1,
+  "overshoot_coefficient": 1.0,
+  "resume_from": "runs\\cnf_replication\\cnf_native_guard_s3\\step_050000.pt",
+  "source_sha256": "e95d90dd608a0d7fec3eee35cef3734dbad38ca72e191d369e4a5fcf4a16cb0a",
+  "resume_step": 50000
+}
